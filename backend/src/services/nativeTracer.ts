@@ -60,10 +60,21 @@ async function fileExists(path: string): Promise<boolean> {
 
 async function findOnPath(command: string): Promise<string | null> {
   try {
-    const finder = process.platform === 'win32' ? 'where' : 'which';
-    const { stdout } = await execFileAsync(finder, [command], {
+    if (process.platform === 'win32') {
+      const { stdout } = await execFileAsync('where', [command], {
+        timeout: 5000,
+        windowsHide: true,
+      });
+      const first = stdout
+        .split(/\r?\n/)
+        .map((line) => line.trim())
+        .filter(Boolean)[0];
+      return first || null;
+    }
+    // POSIX: `command -v` is a shell builtin, so this works even when the
+    // `which` binary is absent (e.g. slim Docker images).
+    const { stdout } = await execFileAsync('sh', ['-c', `command -v "${command}"`], {
       timeout: 5000,
-      windowsHide: true,
     });
     const first = stdout
       .split(/\r?\n/)

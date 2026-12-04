@@ -22,6 +22,10 @@ import aiRouter from './routes/ai';
 dotenv.config();
 
 const app = express();
+
+// Render/Vercel-style proxies set X-Forwarded-For; trusting the first hop
+// keeps express-rate-limit from erroring and identifies clients correctly.
+app.set('trust proxy', 1);
 const PORT = env.PORT;
 
 // Security middleware

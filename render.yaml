@@ -1,14 +1,13 @@
 services:
   - type: web_service
-    name: abtalks-backend
-    env: node
+    name: coding-platform-backend
+    runtime: docker
     branch: main
     plan: free
-    buildCommand: apt-get update -qq && apt-get install -y -qq gdb && npm install --include=dev && npm run build
-    startCommand: npm start
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
-    rootDir: backend
     autoDeploy: true
-    healthCheckPath: /api/health
