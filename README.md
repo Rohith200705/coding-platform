@@ -1,14 +1,22 @@
-﻿# ABTalks - Start Your Coding Journey
+﻿# Coding Platform - Start Your Coding Journey
 
 **60 Days. Build. Understand. Grow.**
 
-ABTalks is a mobile-first competitive coding and developer-growth platform. Write code, see it execute step-by-step, prove your skills, and build a public developer journey.
+Coding Platform is a mobile-first competitive coding and developer-growth platform. Write code, see it execute step-by-step, prove your skills, and build a public developer journey.
+
+**Live:** [Frontend (Vercel)](https://coding-platform-wheat-theta.vercel.app) · [Backend (Render)](https://coding-platform-backend-r3m1.onrender.com) · [GitHub](https://github.com/Rohith200705/coding-platform)
 
 ## Features
 
 - **Daily Coding Challenges** - 60-day structured journey with curated problems
-- **Code Visualization** - Step through Python execution with live variables and output
-- **Multi-Language Support** - Python, JavaScript, C++
+- **Code Visualization** - Step through Python, C and C++ execution with live variables and output (GDB Python tracer)
+- **Multi-Language Support** - Python, C, C++, Java, JavaScript (plus theory tracks for Go, Rust, C#)
+- **AI Debug Assistant** - Get pointed fixes for failing code (≤4 sentences)
+- **AI Progressive Hints** - 3-level hints that never reveal the full solution
+- **Console Panel** - Interactive terminal with custom stdin for any language
+- **Quick Quiz** - Knowledge checks on every viewport
+- **Full-Screen Loading** - Progress overlay on navigation and every action
+- **Web Course** - HTML/CSS/JS/React/TypeScript with live preview
 - **GitHub Automation** - Auto-commit solutions, update README
 - **Achievement System** - Earn XP, streaks, and unlock achievements
 - **LinkedIn Integration** - Auto-publish achievements
@@ -121,6 +129,19 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000)
+
+## Deployment
+
+The app deploys automatically from the `main` branch:
+
+| Service | URL | Notes |
+|---------|-----|-------|
+| Frontend | [Vercel](https://coding-platform-wheat-theta.vercel.app) | Next.js; `NEXT_PUBLIC_API_URL` points at the backend |
+| Backend | [Render](https://coding-platform-backend-r3m1.onrender.com) | Docker image (`backend/Dockerfile`) with gcc, g++, gdb+Python, JDK |
+
+- **Backend env vars** are set in Render's dashboard (MongoDB URI, JWT secret, AI key, CORS `FRONTEND_URL`).
+- **Auto-deploy**: pushing to `main` redeploys both services (`render.yaml` + Vercel Git integration).
+- The Docker image installs the full local toolchain so code execution and C/C++ step-by-step visualization work in production.
 
 ## Routes
 
