@@ -399,7 +399,9 @@ try:
         except gdb.error as exc:
             message = str(exc)
             low = message.lower()
-            if "not being run" in low or "exit" in low:
+            # Normal termination paths: inferior gone, or no frame left to
+            # step from. Anything else is a real failure worth reporting.
+            if "not being run" in low or "exit" in low or "no frame" in low:
                 break
             result["error"] = message.splitlines()[0] if message else "execution stopped"
             break
