@@ -1,0 +1,2130 @@
+[
+  {
+    "day": 1,
+    "title": "Hello World in C++",
+    "slug": "cpp-hello-world",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "iostream"
+    ],
+    "description": "Write a C++ program that prints Hello, World! to stdout.",
+    "tutorial": "Use #include <iostream> and std::cout.\n\nKey Concept: C++ uses iostream for input/output. std::cout << prints to stdout.",
+    "inputDescription": "No input.",
+    "outputDescription": "Output exactly: Hello, World!",
+    "examples": [
+      {
+        "input": "",
+        "output": "Hello, World!",
+        "explanation": "Print the greeting."
+      }
+    ],
+    "constraints": [
+      "Output must match exactly"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Hello, World!"
+      }
+    ],
+    "solvedPercentage": 95,
+    "order": 1
+  },
+  {
+    "day": 2,
+    "title": "Variables and Data Types",
+    "slug": "cpp-variables-types",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "variables"
+    ],
+    "description": "Declare variables of different types and print their sizes in bytes.",
+    "tutorial": "Use sizeof operator and cout to print sizes of int, char, float, double, and bool.\n\nKey Concept: C++ has fundamental types with platform-dependent sizes.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print the size of int, char, float, double, and bool each on a new line.",
+    "examples": [
+      {
+        "input": "",
+        "output": "4\n1\n4\n8\n1",
+        "explanation": "Typical sizes on a 64-bit system."
+      }
+    ],
+    "constraints": [
+      "Output one size per line"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "4\n1\n4\n8\n1"
+      }
+    ],
+    "solvedPercentage": 90,
+    "order": 2
+  },
+  {
+    "day": 3,
+    "title": "Input with cin",
+    "slug": "cpp-cin-input",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "iostream"
+    ],
+    "description": "Read an integer and a string from stdin and print them.",
+    "tutorial": "Use cin >> for formatted input. For strings with spaces, use std::getline.\n\nKey Concept: cin >> skips whitespace; getline reads entire lines.",
+    "inputDescription": "First line: an integer. Second line: a word.",
+    "outputDescription": "Print the integer, then the word on separate lines.",
+    "examples": [
+      {
+        "input": "42\nhello",
+        "output": "42\nhello",
+        "explanation": "Read and echo input."
+      }
+    ],
+    "constraints": [
+      "Input is well-formed"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "42\nhello",
+        "expectedOutput": "42\nhello"
+      }
+    ],
+    "solvedPercentage": 88,
+    "order": 3
+  },
+  {
+    "day": 4,
+    "title": "Arithmetic Operators",
+    "slug": "cpp-arithmetic-operators",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "operators"
+    ],
+    "description": "Read two integers and print their sum, difference, product, quotient, and remainder.",
+    "tutorial": "Use +, -, *, /, % operators.\n\nKey Concept: Integer division truncates toward zero. % is the modulo operator.",
+    "inputDescription": "Two integers a and b on separate lines (b != 0).",
+    "outputDescription": "Print sum, difference, product, quotient, remainder each on a new line.",
+    "examples": [
+      {
+        "input": "10\n3",
+        "output": "13\n7\n30\n3\n1",
+        "explanation": "Standard arithmetic operations."
+      }
+    ],
+    "constraints": [
+      "b is not zero"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10\n3",
+        "expectedOutput": "13\n7\n30\n3\n1"
+      }
+    ],
+    "solvedPercentage": 92,
+    "order": 4
+  },
+  {
+    "day": 5,
+    "title": "If-Else Conditionals",
+    "slug": "cpp-conditionals",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "conditionals"
+    ],
+    "description": "Read an integer and print whether it is positive, negative, or zero.",
+    "tutorial": "Use if, else if, else for branching.\n\nKey Concept: Conditionals control program flow based on boolean expressions.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print positive, negative, or zero.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "positive",
+        "explanation": "5 > 0 so it is positive."
+      }
+    ],
+    "constraints": [
+      "None"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "positive"
+      },
+      {
+        "input": "-3",
+        "expectedOutput": "negative"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "zero"
+      }
+    ],
+    "solvedPercentage": 91,
+    "order": 5
+  },
+  {
+    "day": 6,
+    "title": "For Loop Pattern",
+    "slug": "cpp-for-loop-pattern",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "loops"
+    ],
+    "description": "Print a right triangle of stars with n rows.",
+    "tutorial": "Use nested for loops. Outer loop for rows, inner loop for columns.\n\nKey Concept: Loops repeat code blocks. Nested loops handle 2D patterns.",
+    "inputDescription": "An integer n (1 <= n <= 20).",
+    "outputDescription": "Print a triangle with i stars on row i.",
+    "examples": [
+      {
+        "input": "4",
+        "output": "*\n**\n***\n****",
+        "explanation": "Each row i has i stars."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 20"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4",
+        "expectedOutput": "*\n**\n***\n****"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 6
+  },
+  {
+    "day": 7,
+    "title": "While Loop Sum",
+    "slug": "cpp-while-loop-sum",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "loops"
+    ],
+    "description": "Read integers until 0 is entered, then print their sum.",
+    "tutorial": "Use a while loop that breaks when input is 0.\n\nKey Concept: While loops continue while a condition is true. break exits early.",
+    "inputDescription": "Multiple integers, one per line, ending with 0.",
+    "outputDescription": "Print the sum of all numbers before the 0.",
+    "examples": [
+      {
+        "input": "3\n5\n2\n0",
+        "output": "10",
+        "explanation": "3 + 5 + 2 = 10."
+      }
+    ],
+    "constraints": [
+      "Sum fits in int"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n5\n2\n0",
+        "expectedOutput": "10"
+      }
+    ],
+    "solvedPercentage": 87,
+    "order": 7
+  },
+  {
+    "day": 8,
+    "title": "Array Basics",
+    "slug": "cpp-array-basics",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "arrays"
+    ],
+    "description": "Read n integers into an array and print them in reverse order.",
+    "tutorial": "Declare a fixed-size array and iterate backwards.\n\nKey Concept: Arrays are contiguous memory blocks with zero-based indexing.",
+    "inputDescription": "First line: n. Next n lines: integers.",
+    "outputDescription": "Print the array elements in reverse order, space-separated.",
+    "examples": [
+      {
+        "input": "4\n1\n2\n3\n4",
+        "output": "4 3 2 1",
+        "explanation": "Reversed array."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 100"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n1\n2\n3\n4",
+        "expectedOutput": "4 3 2 1"
+      }
+    ],
+    "solvedPercentage": 82,
+    "order": 8
+  },
+  {
+    "day": 9,
+    "title": "String Basics",
+    "slug": "cpp-string-basics",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "strings"
+    ],
+    "description": "Read a string and print its length and each character on a new line.",
+    "tutorial": "Use std::string and its size() method.\n\nKey Concept: std::string manages character arrays with methods like size(), operator[].",
+    "inputDescription": "A single word (no spaces).",
+    "outputDescription": "First line: length. Then each character on its own line.",
+    "examples": [
+      {
+        "input": "hello",
+        "output": "5\nh\ne\nl\nl\no",
+        "explanation": "Length 5, then each char."
+      }
+    ],
+    "constraints": [
+      "String length <= 1000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "hello",
+        "expectedOutput": "5\nh\ne\nl\nl\no"
+      }
+    ],
+    "solvedPercentage": 84,
+    "order": 9
+  },
+  {
+    "day": 10,
+    "title": "Functions and References",
+    "slug": "cpp-functions-references",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "functions",
+      "references"
+    ],
+    "description": "Write a function that swaps two integers using references.",
+    "tutorial": "Use & to pass by reference. Changes inside the function affect the original.\n\nKey Concept: References allow functions to modify their arguments directly.",
+    "inputDescription": "Two integers a and b.",
+    "outputDescription": "Print b then a (swapped).",
+    "examples": [
+      {
+        "input": "3\n7",
+        "output": "7\n3",
+        "explanation": "Values are swapped."
+      }
+    ],
+    "constraints": [
+      "None"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n7",
+        "expectedOutput": "7\n3"
+      }
+    ],
+    "solvedPercentage": 80,
+    "order": 10
+  },
+  {
+    "day": 11,
+    "title": "Classes and Objects",
+    "slug": "cpp-classes-objects",
+    "difficulty": "easy",
+    "topics": [
+      "oop",
+      "classes"
+    ],
+    "description": "Create a Rectangle class with width and height, and a method to compute area.",
+    "tutorial": "Define a class with private members and public methods.\n\nKey Concept: Classes encapsulate data and behavior. Objects are instances of classes.",
+    "inputDescription": "Two integers: width and height.",
+    "outputDescription": "Print the area.",
+    "examples": [
+      {
+        "input": "5\n3",
+        "output": "15",
+        "explanation": "5 * 3 = 15."
+      }
+    ],
+    "constraints": [
+      "1 <= width, height <= 1000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n3",
+        "expectedOutput": "15"
+      }
+    ],
+    "solvedPercentage": 78,
+    "order": 11
+  },
+  {
+    "day": 12,
+    "title": "Constructors",
+    "slug": "cpp-constructors",
+    "difficulty": "easy",
+    "topics": [
+      "oop",
+      "constructors"
+    ],
+    "description": "Create a Student class with default and parameterized constructors.",
+    "tutorial": "Define multiple constructors with different parameter lists.\n\nKey Concept: Constructors initialize objects. Overloading allows multiple constructors.",
+    "inputDescription": "A name and grade (or nothing for default).",
+    "outputDescription": "Print student info.",
+    "examples": [
+      {
+        "input": "Alice\n95",
+        "output": "Name: Alice, Grade: 95",
+        "explanation": "Parameterized constructor."
+      }
+    ],
+    "constraints": [
+      "Name length <= 50"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Name: Alice, Grade: 95"
+      }
+    ],
+    "solvedPercentage": 76,
+    "order": 12
+  },
+  {
+    "day": 13,
+    "title": "Single Inheritance",
+    "slug": "cpp-single-inheritance",
+    "difficulty": "easy",
+    "topics": [
+      "oop",
+      "inheritance"
+    ],
+    "description": "Create an Animal base class and a Dog derived class that barks.",
+    "tutorial": "Use : public BaseClass for inheritance.\n\nKey Concept: Inheritance allows derived classes to reuse and extend base class code.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print Animal sound and Dog bark.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Animal makes a sound\nDog barks: Woof!",
+        "explanation": "Base and derived class methods."
+      }
+    ],
+    "constraints": [
+      "None"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Animal makes a sound\nDog barks: Woof!"
+      }
+    ],
+    "solvedPercentage": 75,
+    "order": 13
+  },
+  {
+    "day": 14,
+    "title": "Polymorphism with Virtual Functions",
+    "slug": "cpp-polymorphism",
+    "difficulty": "medium",
+    "topics": [
+      "oop",
+      "polymorphism"
+    ],
+    "description": "Create a Shape base class with virtual area() and derived Circle and Rectangle classes.",
+    "tutorial": "Use virtual keyword for runtime polymorphism. Override in derived classes.\n\nKey Concept: Virtual functions enable dynamic dispatch - the correct function is called based on the actual object type.",
+    "inputDescription": "Type (circle/rectangle) and dimensions.",
+    "outputDescription": "Print the area rounded to 2 decimal places.",
+    "examples": [
+      {
+        "input": "circle\n5",
+        "output": "78.54",
+        "explanation": "Area of circle with radius 5."
+      }
+    ],
+    "constraints": [
+      "Radius and dimensions are positive"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <cmath>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "circle\n5",
+        "expectedOutput": "78.54"
+      },
+      {
+        "input": "rectangle\n4\n6",
+        "expectedOutput": "24.00"
+      }
+    ],
+    "solvedPercentage": 65,
+    "order": 14
+  },
+  {
+    "day": 15,
+    "title": "Templates Introduction",
+    "slug": "cpp-templates-intro",
+    "difficulty": "medium",
+    "topics": [
+      "oop",
+      "templates"
+    ],
+    "description": "Write a template function that returns the maximum of two values.",
+    "tutorial": "Use template <typename T> to make generic functions.\n\nKey Concept: Templates enable writing code that works with any type. Compilation generates type-specific versions.",
+    "inputDescription": "Two values of the same type (int or double).",
+    "outputDescription": "Print the maximum value.",
+    "examples": [
+      {
+        "input": "3\n7",
+        "output": "7",
+        "explanation": "Max of 3 and 7 is 7."
+      }
+    ],
+    "constraints": [
+      "Values are comparable"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n7",
+        "expectedOutput": "7"
+      }
+    ],
+    "solvedPercentage": 62,
+    "order": 15
+  },
+  {
+    "day": 16,
+    "title": "STL Vectors",
+    "slug": "cpp-stl-vectors",
+    "difficulty": "easy",
+    "topics": [
+      "oop",
+      "stl",
+      "vectors"
+    ],
+    "description": "Use a vector to store n integers and print them in sorted order.",
+    "tutorial": "Use #include <vector> and #include <algorithm> with sort().\n\nKey Concept: std::vector is a dynamic array that can grow and shrink. sort() from algorithm sorts elements.",
+    "inputDescription": "First line: n. Next n lines: integers.",
+    "outputDescription": "Print sorted integers, space-separated.",
+    "examples": [
+      {
+        "input": "5\n3\n1\n4\n1\n5",
+        "output": "1 1 3 4 5",
+        "explanation": "Sorted vector elements."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 1000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n3\n1\n4\n1\n5",
+        "expectedOutput": "1 1 3 4 5"
+      }
+    ],
+    "solvedPercentage": 79,
+    "order": 16
+  },
+  {
+    "day": 17,
+    "title": "STL String Operations",
+    "slug": "cpp-stl-strings",
+    "difficulty": "easy",
+    "topics": [
+      "oop",
+      "stl",
+      "strings"
+    ],
+    "description": "Reverse a string and check if it is a palindrome.",
+    "tutorial": "Use string's rbegin() and rend() or reverse() from algorithm.\n\nKey Concept: Strings support iterators and STL algorithms.",
+    "inputDescription": "A string (lowercase, no spaces).",
+    "outputDescription": "Print the reversed string on first line, palindrome status on second.",
+    "examples": [
+      {
+        "input": "racecar",
+        "output": "racecar\nPalindrome",
+        "explanation": "Racecar reversed is itself."
+      }
+    ],
+    "constraints": [
+      "String length <= 1000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "racecar",
+        "expectedOutput": "racecar\nPalindrome"
+      },
+      {
+        "input": "hello",
+        "expectedOutput": "olleh\nNot Palindrome"
+      }
+    ],
+    "solvedPercentage": 81,
+    "order": 17
+  },
+  {
+    "day": 18,
+    "title": "Operator Overloading",
+    "slug": "cpp-operator-overloading",
+    "difficulty": "medium",
+    "topics": [
+      "oop",
+      "operator-overloading"
+    ],
+    "description": "Overload the + operator for a Vector2D class.",
+    "tutorial": "Define operator+ as a member or friend function.\n\nKey Concept: Operator overloading lets you define custom behavior for operators on your types.",
+    "inputDescription": "Two pairs of x,y coordinates.",
+    "outputDescription": "Print the sum vector components.",
+    "examples": [
+      {
+        "input": "1 2\n3 4",
+        "output": "4 6",
+        "explanation": "(1,2) + (3,4) = (4,6)."
+      }
+    ],
+    "constraints": [
+      "Coordinates are integers"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1 2\n3 4",
+        "expectedOutput": "4 6"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 18
+  },
+  {
+    "day": 19,
+    "title": "Destructors",
+    "slug": "cpp-destructors",
+    "difficulty": "medium",
+    "topics": [
+      "oop",
+      "destructors"
+    ],
+    "description": "Create a Resource class that prints a message when constructed and destroyed.",
+    "tutorial": "Define a destructor with ~ClassName(). It runs when object goes out of scope.\n\nKey Concept: Destructors clean up resources. They are called automatically in reverse order of construction.",
+    "inputDescription": "Number of objects to create.",
+    "outputDescription": "Print construction and destruction messages.",
+    "examples": [
+      {
+        "input": "2",
+        "output": "Resource created\nResource created\nResource destroyed\nResource destroyed",
+        "explanation": "LIFO destruction order."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 10"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "2\nx",
+        "expectedOutput": "Resource created\nResource created\nResource destroyed\nResource destroyed"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 19
+  },
+  {
+    "day": 20,
+    "title": "Copy Constructors",
+    "slug": "cpp-copy-constructors",
+    "difficulty": "medium",
+    "topics": [
+      "oop",
+      "copy-constructors"
+    ],
+    "description": "Implement a copy constructor for a DynamicArray class that manages its own memory.",
+    "tutorial": "Define a copy constructor that deep-copies resources.\n\nKey Concept: The copy constructor creates a new object as a copy of an existing one. Default shallow copy can cause issues with pointers.",
+    "inputDescription": "Size and values for the original array.",
+    "outputDescription": "Print original and copied array contents.",
+    "examples": [
+      {
+        "input": "3\n10 20 30",
+        "output": "Original: 10 20 30\nCopy: 10 20 30",
+        "explanation": "Deep copy preserves data."
+      }
+    ],
+    "constraints": [
+      "Array size <= 100"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n10 20 30",
+        "expectedOutput": "Original: 10 20 30\nCopy: 10 20 30"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 20
+  },
+  {
+    "day": 21,
+    "title": "STL Maps",
+    "slug": "cpp-stl-maps",
+    "difficulty": "easy",
+    "topics": [
+      "stl",
+      "maps"
+    ],
+    "description": "Count the frequency of each character in a string using a map.",
+    "tutorial": "Use std::map<char, int> to store character counts.\n\nKey Concept: Maps store key-value pairs sorted by key. Insertion and lookup are O(log n).",
+    "inputDescription": "A string.",
+    "outputDescription": "Print each character and its frequency, sorted by character.",
+    "examples": [
+      {
+        "input": "hello",
+        "output": "e: 1\nh: 1\nl: 2\no: 1",
+        "explanation": "Character frequencies in sorted order."
+      }
+    ],
+    "constraints": [
+      "String length <= 10000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <string>\n#include <map>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "hello",
+        "expectedOutput": "e: 1\nh: 1\nl: 2\no: 1"
+      }
+    ],
+    "solvedPercentage": 74,
+    "order": 21
+  },
+  {
+    "day": 22,
+    "title": "STL Sets",
+    "slug": "cpp-stl-sets",
+    "difficulty": "easy",
+    "topics": [
+      "stl",
+      "sets"
+    ],
+    "description": "Find unique elements from a list using a set.",
+    "tutorial": "Use std::set which automatically removes duplicates and sorts.\n\nKey Concept: Sets store unique elements in sorted order. Insert is O(log n).",
+    "inputDescription": "First line: n. Next n lines: integers.",
+    "outputDescription": "Print unique elements in ascending order, space-separated.",
+    "examples": [
+      {
+        "input": "6\n1\n2\n2\n3\n3\n3",
+        "output": "1 2 3",
+        "explanation": "Unique values from input."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 10000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <set>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "6\n1\n2\n2\n3\n3\n3",
+        "expectedOutput": "1 2 3"
+      }
+    ],
+    "solvedPercentage": 73,
+    "order": 22
+  },
+  {
+    "day": 23,
+    "title": "STL Stacks",
+    "slug": "cpp-stl-stacks",
+    "difficulty": "easy",
+    "topics": [
+      "stl",
+      "stacks"
+    ],
+    "description": "Implement a bracket matcher using a stack.",
+    "tutorial": "Use std::stack to push opening brackets and pop on closing brackets.\n\nKey Concept: Stacks are LIFO (Last In First Out). Ideal for matching nested structures.",
+    "inputDescription": "A string containing brackets.",
+    "outputDescription": "Print Balanced or Not Balanced.",
+    "examples": [
+      {
+        "input": "({[]})",
+        "output": "Balanced",
+        "explanation": "All brackets match correctly."
+      }
+    ],
+    "constraints": [
+      "String length <= 10000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <stack>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "({[]})",
+        "expectedOutput": "Balanced"
+      },
+      {
+        "input": "([)]",
+        "expectedOutput": "Not Balanced"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 23
+  },
+  {
+    "day": 24,
+    "title": "STL Queues",
+    "slug": "cpp-stl-queues",
+    "difficulty": "easy",
+    "topics": [
+      "stl",
+      "queues"
+    ],
+    "description": "Simulate a ticket queue using std::queue.",
+    "tutorial": "Use std::queue with push(), pop(), front(), and empty().\n\nKey Concept: Queues are FIFO (First In First Out). Ideal for ordered processing.",
+    "inputDescription": "Number of operations: enqueue values and dequeue commands.",
+    "outputDescription": "Print dequeued values in order.",
+    "examples": [
+      {
+        "input": "5\nenq 10\nenq 20\ndeq\ndeq\nenq 30",
+        "output": "10\n20",
+        "explanation": "Dequeue returns in FIFO order."
+      }
+    ],
+    "constraints": [
+      "At least one dequeue operation"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <queue>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\nenq 10\nenq 20\ndeq\ndeq\nenq 30",
+        "expectedOutput": "10\n20"
+      }
+    ],
+    "solvedPercentage": 71,
+    "order": 24
+  },
+  {
+    "day": 25,
+    "title": "Priority Queues",
+    "slug": "cpp-priority-queues",
+    "difficulty": "medium",
+    "topics": [
+      "stl",
+      "priority-queues"
+    ],
+    "description": "Use a priority queue to find the k-th largest element.",
+    "tutorial": "Use std::priority_queue which is a max-heap by default.\n\nKey Concept: Priority queues always give access to the highest priority element. Heap operations are O(log n).",
+    "inputDescription": "First line: n and k. Next n lines: integers.",
+    "outputDescription": "Print the k-th largest element.",
+    "examples": [
+      {
+        "input": "6\n2\n3\n1\n5\n6\n2\n4",
+        "output": "5",
+        "explanation": "Sorted: 6,5,4,3,2,1. 2nd largest is 5."
+      }
+    ],
+    "constraints": [
+      "1 <= k <= n <= 10000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "6\n2\n3\n1\n5\n6\n2\n4",
+        "expectedOutput": "5"
+      }
+    ],
+    "solvedPercentage": 56,
+    "order": 25
+  },
+  {
+    "day": 26,
+    "title": "STL Algorithms - Sort",
+    "slug": "cpp-stl-algorithms-sort",
+    "difficulty": "easy",
+    "topics": [
+      "stl",
+      "algorithms"
+    ],
+    "description": "Sort an array of integers using std::sort and custom comparator.",
+    "tutorial": "Use sort() with a lambda for custom ordering.\n\nKey Concept: STL algorithms work with iterators. Lambdas provide inline function objects.",
+    "inputDescription": "First line: n. Next n lines: integers.",
+    "outputDescription": "Print sorted in ascending order, then descending order.",
+    "examples": [
+      {
+        "input": "4\n3\n1\n4\n2",
+        "output": "1 2 3 4\n4 3 2 1",
+        "explanation": "Two sort orders."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 10000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n3\n1\n4\n2",
+        "expectedOutput": "1 2 3 4\n4 3 2 1"
+      }
+    ],
+    "solvedPercentage": 72,
+    "order": 26
+  },
+  {
+    "day": 27,
+    "title": "Iterators",
+    "slug": "cpp-iterators",
+    "difficulty": "medium",
+    "topics": [
+      "stl",
+      "iterators"
+    ],
+    "description": "Use iterators to traverse and modify a vector.",
+    "tutorial": "Use begin(), end(), and iterator arithmetic.\n\nKey Concept: Iterators are like pointers that generalize access to container elements.",
+    "inputDescription": "First line: n. Next n lines: integers.",
+    "outputDescription": "Print doubled values using iterators.",
+    "examples": [
+      {
+        "input": "3\n1\n2\n3",
+        "output": "2 4 6",
+        "explanation": "Each element doubled via iterator."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 1000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n1\n2\n3",
+        "expectedOutput": "2 4 6"
+      }
+    ],
+    "solvedPercentage": 60,
+    "order": 27
+  },
+  {
+    "day": 28,
+    "title": "Lambda Functions",
+    "slug": "cpp-lambda-functions",
+    "difficulty": "medium",
+    "topics": [
+      "stl",
+      "lambda-functions"
+    ],
+    "description": "Use lambdas to sort a vector of pairs by second element.",
+    "tutorial": "Define lambdas with [] capture list and () parameters.\n\nKey Concept: Lambdas are anonymous functions that can capture surrounding variables.",
+    "inputDescription": "First line: n. Next n lines: name score pairs.",
+    "outputDescription": "Print names sorted by score descending.",
+    "examples": [
+      {
+        "input": "3\nAlice 90\nBob 85\nCharlie 95",
+        "output": "Charlie\nAlice\nBob",
+        "explanation": "Sorted by score descending."
+      }
+    ],
+    "constraints": [
+      "All names are unique"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\nAlice 90\nBob 85\nCharlie 95",
+        "expectedOutput": "Charlie\nAlice\nBob"
+      }
+    ],
+    "solvedPercentage": 57,
+    "order": 28
+  },
+  {
+    "day": 29,
+    "title": "Smart Pointers",
+    "slug": "cpp-smart-pointers",
+    "difficulty": "medium",
+    "topics": [
+      "stl",
+      "smart-pointers"
+    ],
+    "description": "Use unique_ptr to manage a dynamically allocated object.",
+    "tutorial": "Use std::unique_ptr which automatically deletes the object when it goes out of scope.\n\nKey Concept: Smart pointers prevent memory leaks by automating memory management. unique_ptr has exclusive ownership.",
+    "inputDescription": "An integer value.",
+    "outputDescription": "Print the value managed by unique_ptr.",
+    "examples": [
+      {
+        "input": "42",
+        "output": "Value: 42",
+        "explanation": "unique_ptr manages the integer."
+      }
+    ],
+    "constraints": [
+      "None"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <memory>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "42",
+        "expectedOutput": "Value: 42"
+      }
+    ],
+    "solvedPercentage": 54,
+    "order": 29
+  },
+  {
+    "day": 30,
+    "title": "Move Semantics",
+    "slug": "cpp-move-semantics",
+    "difficulty": "hard",
+    "topics": [
+      "stl",
+      "move-semantics"
+    ],
+    "description": "Implement move constructor and move assignment for a Buffer class.",
+    "tutorial": "Use && for rvalue references and std::move to transfer ownership.\n\nKey Concept: Move semantics avoid expensive copies by transferring resource ownership. Rvalue references enable move operations.",
+    "inputDescription": "Size of buffer.",
+    "outputDescription": "Print buffer contents after move.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "Buffer moved: 5 elements",
+        "explanation": "Resources transferred via move."
+      }
+    ],
+    "constraints": [
+      "Buffer size >= 0"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <cstring>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "Buffer moved: 5 elements"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 30
+  },
+  {
+    "day": 31,
+    "title": "Linked List Implementation",
+    "slug": "cpp-linked-list",
+    "difficulty": "medium",
+    "topics": [
+      "data-structures",
+      "linked-lists"
+    ],
+    "description": "Implement a singly linked list with insert, delete, and search operations.",
+    "tutorial": "Define Node struct with data and next pointer. Manage head pointer.\n\nKey Concept: Linked lists store elements in nodes that are not contiguous in memory. Each node points to the next.",
+    "inputDescription": "Commands: insert value, delete value, search value, display.",
+    "outputDescription": "Print results of search and display commands.",
+    "examples": [
+      {
+        "input": "insert 1\ninsert 2\ninsert 3\ndisplay\nsearch 2\ndelete 2\ndisplay",
+        "output": "1 2 3\nFound\n1 3",
+        "explanation": "Linked list operations."
+      }
+    ],
+    "constraints": [
+      "Values are integers"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "insert 1\ninsert 2\ninsert 3\ndisplay\nsearch 2\ndelete 2\ndisplay",
+        "expectedOutput": "1 2 3\nFound\n1 3"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 31
+  },
+  {
+    "day": 32,
+    "title": "Binary Tree Traversal",
+    "slug": "cpp-binary-tree",
+    "difficulty": "medium",
+    "topics": [
+      "data-structures",
+      "trees"
+    ],
+    "description": "Implement in-order, pre-order, and post-order traversals of a binary tree.",
+    "tutorial": "Define TreeNode with left and right children. Use recursion for traversals.\n\nKey Concept: Trees are hierarchical data structures. Traversals visit nodes in specific orders.",
+    "inputDescription": "Tree nodes as level-order values (-1 for null).",
+    "outputDescription": "Print in-order, pre-order, post-order traversals.",
+    "examples": [
+      {
+        "input": "1 2 3 -1 -1 4 -1",
+        "output": "2 1 4 3\n1 2 3 4\n2 4 3 1",
+        "explanation": "Three standard traversals."
+      }
+    ],
+    "constraints": [
+      "Tree has at most 1000 nodes"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <queue>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "7\n1 2 3 -1 -1 4 -1",
+        "expectedOutput": "2 1 4 3\n1 2 3 4\n2 4 3 1"
+      }
+    ],
+    "solvedPercentage": 50,
+    "order": 32
+  },
+  {
+    "day": 33,
+    "title": "Graph BFS",
+    "slug": "cpp-graph-bfs",
+    "difficulty": "medium",
+    "topics": [
+      "data-structures",
+      "graphs"
+    ],
+    "description": "Implement BFS traversal of an undirected graph.",
+    "tutorial": "Use adjacency list and a queue for BFS.\n\nKey Concept: BFS explores all neighbors at current depth before moving to next level. Useful for shortest path in unweighted graphs.",
+    "inputDescription": "Number of vertices, edges, then edge pairs.",
+    "outputDescription": "Print BFS order starting from vertex 0.",
+    "examples": [
+      {
+        "input": "5\n4\n0 1\n0 2\n1 3\n2 4",
+        "output": "0 1 2 3 4",
+        "explanation": "BFS from vertex 0."
+      }
+    ],
+    "constraints": [
+      "Vertices are 0-indexed"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <queue>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n4\n0 1\n0 2\n1 3\n2 4",
+        "expectedOutput": "0 1 2 3 4"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 33
+  },
+  {
+    "day": 34,
+    "title": "Hash Map Implementation",
+    "slug": "cpp-hash-map",
+    "difficulty": "medium",
+    "topics": [
+      "data-structures",
+      "hash-maps"
+    ],
+    "description": "Implement a simple hash map using separate chaining.",
+    "tutorial": "Use a vector of linked lists for collision handling.\n\nKey Concept: Hash maps provide O(1) average lookup. Hash functions map keys to bucket indices.",
+    "inputDescription": "Commands: put key value, get key, remove key.",
+    "outputDescription": "Print results of get commands.",
+    "examples": [
+      {
+        "input": "put 1 10\nput 2 20\nget 1\nget 2\nremove 1\nget 1",
+        "output": "10\n20\nNot Found",
+        "explanation": "Hash map operations."
+      }
+    ],
+    "constraints": [
+      "Keys are integers"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <list>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "put 1 10\nput 2 20\nget 1\nget 2\nremove 1\nget 1",
+        "expectedOutput": "10\n20\nNot Found"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 34
+  },
+  {
+    "day": 35,
+    "title": "Merge Sort",
+    "slug": "cpp-merge-sort",
+    "difficulty": "medium",
+    "topics": [
+      "data-structures",
+      "sorting"
+    ],
+    "description": "Implement the merge sort algorithm.",
+    "tutorial": "Divide array into halves, recursively sort, then merge.\n\nKey Concept: Merge sort is O(n log n) divide-and-conquer. Stable sort that uses O(n) extra space.",
+    "inputDescription": "First line: n. Next n lines: integers.",
+    "outputDescription": "Print sorted array.",
+    "examples": [
+      {
+        "input": "6\n38\n27\n43\n3\n9\n82",
+        "output": "3 9 27 38 43 82",
+        "explanation": "Merge sort result."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 10000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "6\n38\n27\n43\n3\n9\n82",
+        "expectedOutput": "3 9 27 38 43 82"
+      }
+    ],
+    "solvedPercentage": 47,
+    "order": 35
+  },
+  {
+    "day": 36,
+    "title": "Binary Search",
+    "slug": "cpp-binary-search",
+    "difficulty": "easy",
+    "topics": [
+      "data-structures",
+      "searching"
+    ],
+    "description": "Implement binary search on a sorted array.",
+    "tutorial": "Compare target with mid element and narrow search range.\n\nKey Concept: Binary search is O(log n). Requires sorted input.",
+    "inputDescription": "First line: n and target. Next n lines: sorted integers.",
+    "outputDescription": "Print index of target or -1 if not found.",
+    "examples": [
+      {
+        "input": "5 3\n1\n2\n3\n4\n5",
+        "output": "2",
+        "explanation": "Element 3 is at index 2."
+      }
+    ],
+    "constraints": [
+      "Array is sorted"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 3\n1\n2\n3\n4\n5",
+        "expectedOutput": "2"
+      }
+    ],
+    "solvedPercentage": 68,
+    "order": 36
+  },
+  {
+    "day": 37,
+    "title": "Recursion - Factorial",
+    "slug": "cpp-recursion-factorial",
+    "difficulty": "easy",
+    "topics": [
+      "data-structures",
+      "recursion"
+    ],
+    "description": "Calculate factorial using recursion.",
+    "tutorial": "Define base case (n <= 1 returns 1) and recursive case.\n\nKey Concept: Recursion breaks problems into smaller subproblems. Each call must have a base case.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print n! (factorial).",
+    "examples": [
+      {
+        "input": "5",
+        "output": "120",
+        "explanation": "5! = 5*4*3*2*1 = 120."
+      }
+    ],
+    "constraints": [
+      "0 <= n <= 20"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "120"
+      }
+    ],
+    "solvedPercentage": 80,
+    "order": 37
+  },
+  {
+    "day": 38,
+    "title": "Backtracking - N-Queens",
+    "slug": "cpp-backtracking-nqueens",
+    "difficulty": "hard",
+    "topics": [
+      "data-structures",
+      "backtracking"
+    ],
+    "description": "Solve the N-Queens problem using backtracking.",
+    "tutorial": "Place queens row by row, checking column and diagonal conflicts.\n\nKey Concept: Backtracking explores all possibilities and prunes invalid paths early.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print number of solutions.",
+    "examples": [
+      {
+        "input": "4",
+        "output": "2",
+        "explanation": "4-Queens has 2 solutions."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 12"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4",
+        "expectedOutput": "2"
+      }
+    ],
+    "solvedPercentage": 30,
+    "order": 38
+  },
+  {
+    "day": 39,
+    "title": "Divide and Conquer - Closest Pair",
+    "slug": "cpp-divide-conquer-closest",
+    "difficulty": "hard",
+    "topics": [
+      "data-structures",
+      "divide-and-conquer"
+    ],
+    "description": "Find the closest pair of points using divide and conquer.",
+    "tutorial": "Divide points by x-coordinate, find closest in each half, then check strip.\n\nKey Concept: Divide and conquer reduces problem size recursively, combining results efficiently.",
+    "inputDescription": "Number of points, then x y coordinates.",
+    "outputDescription": "Print the minimum distance with 4 decimal places.",
+    "examples": [
+      {
+        "input": "4\n0 0\n0 1\n1 0\n1 1",
+        "output": "1.0000",
+        "explanation": "Minimum distance is 1.0."
+      }
+    ],
+    "constraints": [
+      "2 <= n <= 10000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <cmath>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n0 0\n0 1\n1 0\n1 1",
+        "expectedOutput": "1.0000"
+      }
+    ],
+    "solvedPercentage": 28,
+    "order": 39
+  },
+  {
+    "day": 40,
+    "title": "Greedy - Activity Selection",
+    "slug": "cpp-greedy-activity",
+    "difficulty": "medium",
+    "topics": [
+      "data-structures",
+      "greedy"
+    ],
+    "description": "Solve the activity selection problem using greedy approach.",
+    "tutorial": "Sort activities by end time, then select non-overlapping ones.\n\nKey Concept: Greedy algorithms make locally optimal choices. Sort by end time ensures maximum activities.",
+    "inputDescription": "Number of activities, then start and end times.",
+    "outputDescription": "Print maximum number of non-overlapping activities.",
+    "examples": [
+      {
+        "input": "4\n1 2\n3 4\n0 6\n5 7",
+        "output": "3",
+        "explanation": "Activities (1,2), (3,4), (5,7) can be selected."
+      }
+    ],
+    "constraints": [
+      "Start < End"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n1 2\n3 4\n0 6\n5 7",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 51,
+    "order": 40
+  },
+  {
+    "day": 41,
+    "title": "Advanced Templates",
+    "slug": "cpp-advanced-templates",
+    "difficulty": "hard",
+    "topics": [
+      "advanced",
+      "templates"
+    ],
+    "description": "Implement a generic Stack class using templates with type constraints.",
+    "tutorial": "Use template specialization and SFINAE for type constraints.\n\nKey Concept: Advanced templates enable compile-time polymorphism and type-safe generic programming.",
+    "inputDescription": "Commands: push value, pop, top, size.",
+    "outputDescription": "Print results of top and size commands.",
+    "examples": [
+      {
+        "input": "push 1\npush 2\ntop\npop\ntop\nsize",
+        "output": "2\n1\n1",
+        "explanation": "Stack operations."
+      }
+    ],
+    "constraints": [
+      "Stack doesn't overflow"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <stdexcept>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "push 1\npush 2\ntop\npop\ntop\nsize",
+        "expectedOutput": "2\n1\n1"
+      }
+    ],
+    "solvedPercentage": 32,
+    "order": 41
+  },
+  {
+    "day": 42,
+    "title": "Exception Handling",
+    "slug": "cpp-exception-handling",
+    "difficulty": "medium",
+    "topics": [
+      "advanced",
+      "exceptions"
+    ],
+    "description": "Implement safe integer division with custom exceptions.",
+    "tutorial": "Use try-catch blocks and throw custom exception classes.\n\nKey Concept: Exceptions handle runtime errors gracefully. catch blocks handle specific error types.",
+    "inputDescription": "Two integers a and b.",
+    "outputDescription": "Print a/b or error message.",
+    "examples": [
+      {
+        "input": "10\n0",
+        "output": "Error: Division by zero",
+        "explanation": "Custom exception for division by zero."
+      }
+    ],
+    "constraints": [
+      "b can be zero"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <stdexcept>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10\n0",
+        "expectedOutput": "Error: Division by zero"
+      },
+      {
+        "input": "10\n2",
+        "expectedOutput": "5"
+      }
+    ],
+    "solvedPercentage": 62,
+    "order": 42
+  },
+  {
+    "day": 43,
+    "title": "RAII Resource Management",
+    "slug": "cpp-raii",
+    "difficulty": "medium",
+    "topics": [
+      "advanced",
+      "raii"
+    ],
+    "description": "Implement a FileHandler class using RAII to manage file operations.",
+    "tutorial": "Open file in constructor, close in destructor. Use try-finally or smart pointers.\n\nKey Concept: RAII (Resource Acquisition Is Initialization) ties resource lifetime to object lifetime. Prevents resource leaks.",
+    "inputDescription": "A filename and content to write.",
+    "outputDescription": "Write content to file and confirm.",
+    "examples": [
+      {
+        "input": "test.txt\nHello RAII",
+        "output": "File written successfully",
+        "explanation": "RAII manages file handle."
+      }
+    ],
+    "constraints": [
+      "Filename is valid"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <fstream>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "test.txt\nHello RAII",
+        "expectedOutput": "File written successfully"
+      }
+    ],
+    "solvedPercentage": 49,
+    "order": 43
+  },
+  {
+    "day": 44,
+    "title": "Singleton Pattern",
+    "slug": "cpp-singleton-pattern",
+    "difficulty": "medium",
+    "topics": [
+      "advanced",
+      "design-patterns"
+    ],
+    "description": "Implement the Singleton design pattern for a Logger class.",
+    "tutorial": "Use private constructor and static instance method.\n\nKey Concept: Singleton ensures only one instance of a class exists. Useful for global resources.",
+    "inputDescription": "Log messages.",
+    "outputDescription": "Print logged messages with timestamps.",
+    "examples": [
+      {
+        "input": "First log\nSecond log",
+        "output": "[LOG] First log\n[LOG] Second log",
+        "explanation": "Singleton logger."
+      }
+    ],
+    "constraints": [
+      "Messages don't contain newlines"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <string>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "First log\nSecond log\n",
+        "expectedOutput": "[LOG] First log\n[LOG] Second log"
+      }
+    ],
+    "solvedPercentage": 53,
+    "order": 44
+  },
+  {
+    "day": 45,
+    "title": "Multithreading Basics",
+    "slug": "cpp-multithreading",
+    "difficulty": "hard",
+    "topics": [
+      "advanced",
+      "multithreading"
+    ],
+    "description": "Use std::thread to parallelize array sum computation.",
+    "tutorial": "Create threads that each sum a portion of the array.\n\nKey Concept: Multithreading enables concurrent execution. Threads share process memory but have separate stacks.",
+    "inputDescription": "Number of threads and array elements.",
+    "outputDescription": "Print the total sum.",
+    "examples": [
+      {
+        "input": "2\n4\n1\n2\n3\n4",
+        "output": "10",
+        "explanation": "Two threads sum portions: 1+2=3, 3+4=7, total=10."
+      }
+    ],
+    "constraints": [
+      "Number of threads <= number of elements"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <thread>\n#include <numeric>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "2\n4\n1\n2\n3\n4",
+        "expectedOutput": "10"
+      }
+    ],
+    "solvedPercentage": 25,
+    "order": 45
+  },
+  {
+    "day": 46,
+    "title": "File I/O",
+    "slug": "cpp-file-io",
+    "difficulty": "easy",
+    "topics": [
+      "advanced",
+      "file-io"
+    ],
+    "description": "Read numbers from a file and compute their sum and average.",
+    "tutorial": "Use ifstream for input and ofstream for output.\n\nKey Concept: File I/O streams provide sequential access to files. Check is_open() and eof() for error handling.",
+    "inputDescription": "A filename.",
+    "outputDescription": "Print count, sum, and average of numbers in the file.",
+    "examples": [
+      {
+        "input": "numbers.txt (containing: 10 20 30)",
+        "output": "Count: 3\nSum: 60\nAverage: 20",
+        "explanation": "File processing."
+      }
+    ],
+    "constraints": [
+      "File exists and contains integers"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <fstream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "numbers.txt",
+        "expectedOutput": "Count: 3\nSum: 60\nAverage: 20"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 46
+  },
+  {
+    "day": 47,
+    "title": "Networking Basics - TCP Client",
+    "slug": "cpp-networking-tcp",
+    "difficulty": "hard",
+    "topics": [
+      "advanced",
+      "networking"
+    ],
+    "description": "Create a simple TCP client that connects to a server and sends a message.",
+    "tutorial": "Use POSIX sockets (socket, connect, send, recv).\n\nKey Concept: TCP provides reliable, ordered communication. Sockets are endpoints for network communication.",
+    "inputDescription": "Server IP, port, and message.",
+    "outputDescription": "Print server response or error.",
+    "examples": [
+      {
+        "input": "127.0.0.1\n8080\nHello Server",
+        "output": "Connected\nResponse received",
+        "explanation": "TCP client connection."
+      }
+    ],
+    "constraints": [
+      "Server is running"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <string>\n#include <cstring>\n#include <winsock2.h>\n#include <sys/socket.h>\n#include <arpa/inet.h>\n#include <unistd.h>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "127.0.0.1\n8080\nHello",
+        "expectedOutput": "Connected\nResponse received"
+      }
+    ],
+    "solvedPercentage": 20,
+    "order": 47
+  },
+  {
+    "day": 48,
+    "title": "Memory Management",
+    "slug": "cpp-memory-management",
+    "difficulty": "medium",
+    "topics": [
+      "advanced",
+      "memory"
+    ],
+    "description": "Demonstrate manual memory management with new/delete and detect memory leaks.",
+    "tutorial": "Use new for allocation and delete for deallocation. Track allocations.\n\nKey Concept: C++ gives manual control over memory. Mismatched new/delete causes leaks or undefined behavior.",
+    "inputDescription": "Number of allocations.",
+    "outputDescription": "Print allocated and freed memory blocks.",
+    "examples": [
+      {
+        "input": "3",
+        "output": "Allocated block 1\nAllocated block 2\nAllocated block 3\nFreed block 3\nFreed block 2\nFreed block 1",
+        "explanation": "LIFO deallocation."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 100"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3",
+        "expectedOutput": "Allocated block 1\nAllocated block 2\nAllocated block 3\nFreed block 3\nFreed block 2\nFreed block 1"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 48
+  },
+  {
+    "day": 49,
+    "title": "Optimization Techniques",
+    "slug": "cpp-optimization",
+    "difficulty": "medium",
+    "topics": [
+      "advanced",
+      "optimization"
+    ],
+    "description": "Optimize a slow algorithm by eliminating redundant computation.",
+    "tutorial": "Use memoization or precomputation to avoid recalculating values.\n\nKey Concept: Algorithm optimization often involves trading space for time. Memoization caches results.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print nth Fibonacci number.",
+    "examples": [
+      {
+        "input": "10",
+        "output": "55",
+        "explanation": "10th Fibonacci number."
+      }
+    ],
+    "constraints": [
+      "0 <= n <= 50"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10",
+        "expectedOutput": "55"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 49
+  },
+  {
+    "day": 50,
+    "title": "Unit Testing",
+    "slug": "cpp-unit-testing",
+    "difficulty": "easy",
+    "topics": [
+      "advanced",
+      "testing"
+    ],
+    "description": "Write unit tests for a math library using assertions.",
+    "tutorial": "Use assert macro or a simple test framework.\n\nKey Concept: Unit tests verify individual components. They catch bugs early and enable safe refactoring.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print test results.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Test 1: PASS\nTest 2: PASS\nTest 3: PASS",
+        "explanation": "All tests pass."
+      }
+    ],
+    "constraints": [
+      "None"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <cassert>\n#include <cmath>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Test 1: PASS\nTest 2: PASS\nTest 3: PASS"
+      }
+    ],
+    "solvedPercentage": 72,
+    "order": 50
+  },
+  {
+    "day": 51,
+    "title": "Competitive Programming - Two Pointers",
+    "slug": "cpp-two-pointers",
+    "difficulty": "medium",
+    "topics": [
+      "competitive",
+      "two-pointers"
+    ],
+    "description": "Find a pair of elements in a sorted array that sum to a target.",
+    "tutorial": "Use two pointers from both ends, moving inward based on comparison.\n\nKey Concept: Two pointers reduce O(n^2) to O(n) for sorted arrays by eliminating impossible pairs.",
+    "inputDescription": "First line: n and target. Next n lines: sorted integers.",
+    "outputDescription": "Print indices of the two elements (0-indexed) or -1 -1.",
+    "examples": [
+      {
+        "input": "5 9\n1\n2\n4\n5\n7",
+        "output": "1 3",
+        "explanation": "2 + 7 = 9 at indices 1 and 3."
+      }
+    ],
+    "constraints": [
+      "Array is sorted"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 9\n1\n2\n4\n5\n7",
+        "expectedOutput": "1 3"
+      }
+    ],
+    "solvedPercentage": 59,
+    "order": 51
+  },
+  {
+    "day": 52,
+    "title": "Advanced STL - Bitset",
+    "slug": "cpp-advanced-stl-bitset",
+    "difficulty": "medium",
+    "topics": [
+      "competitive",
+      "advanced-stl"
+    ],
+    "description": "Use std::bitset to solve a bit manipulation problem.",
+    "tutorial": "Use bitset for fixed-size bit operations.\n\nKey Concept: bitset provides efficient bitwise operations with fixed size. Useful for state compression.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print binary representation and count of set bits.",
+    "examples": [
+      {
+        "input": "13",
+        "output": "1101\n3",
+        "explanation": "13 in binary is 1101, has 3 set bits."
+      }
+    ],
+    "constraints": [
+      "0 <= n <= 100000"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <bitset>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "13",
+        "expectedOutput": "1101\n3"
+      }
+    ],
+    "solvedPercentage": 50,
+    "order": 52
+  },
+  {
+    "day": 53,
+    "title": "Custom Allocators",
+    "slug": "cpp-custom-allocators",
+    "difficulty": "hard",
+    "topics": [
+      "competitive",
+      "custom-allocators"
+    ],
+    "description": "Implement a simple memory pool allocator.",
+    "tutorial": "Pre-allocate a large block and hand out pieces.\n\nKey Concept: Custom allocators control memory layout and can reduce allocation overhead for specific patterns.",
+    "inputDescription": "Number of allocations and deallocations.",
+    "outputDescription": "Print allocation addresses.",
+    "examples": [
+      {
+        "input": "3\nalloc\nalloc\nfree\nalloc",
+        "output": "Allocated at 0\nAllocated at 64\nFreed 64\nAllocated at 64",
+        "explanation": "Pool reuses freed blocks."
+      }
+    ],
+    "constraints": [
+      "Valid operations"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <cstring>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\nalloc\nalloc\nfree\nalloc",
+        "expectedOutput": "Allocated at 0\nAllocated at 64\nFreed 64\nAllocated at 64"
+      }
+    ],
+    "solvedPercentage": 18,
+    "order": 53
+  },
+  {
+    "day": 54,
+    "title": "Template Metaprogramming",
+    "slug": "cpp-template-metaprogramming",
+    "difficulty": "hard",
+    "topics": [
+      "competitive",
+      "template-meta"
+    ],
+    "description": "Compute factorial at compile time using template metaprogramming.",
+    "tutorial": "Use recursive template specialization.\n\nKey Concept: Template metaprogramming performs computations at compile time using the template system.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print compile-time computed factorial.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Factorial<5> = 120",
+        "explanation": "Computed at compile time."
+      }
+    ],
+    "constraints": [
+      "n <= 20"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Factorial<5> = 120"
+      }
+    ],
+    "solvedPercentage": 22,
+    "order": 54
+  },
+  {
+    "day": 55,
+    "title": "C++17 Features - Optional",
+    "slug": "cpp17-optional",
+    "difficulty": "medium",
+    "topics": [
+      "competitive",
+      "cpp17"
+    ],
+    "description": "Use std::optional to handle values that might not exist.",
+    "tutorial": "Use optional<T> for return values that may be absent.\n\nKey Concept: std::optional explicitly represents the possibility of no value. Avoids null pointers and sentinel values.",
+    "inputDescription": "A key and value to store.",
+    "outputDescription": "Print retrieved value or 'Not Found'.",
+    "examples": [
+      {
+        "input": "name Alice\nget name\nget age",
+        "output": "Alice\nNot Found",
+        "explanation": "Optional returns value or nothing."
+      }
+    ],
+    "constraints": [
+      "Keys are single words"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <optional>\n#include <string>\n#include <map>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "set name Alice\nget name\nget age",
+        "expectedOutput": "Alice\nNot Found"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 55
+  },
+  {
+    "day": 56,
+    "title": "C++20 Features - Concepts",
+    "slug": "cpp20-concepts",
+    "difficulty": "medium",
+    "topics": [
+      "competitive",
+      "cpp20"
+    ],
+    "description": "Use C++20 concepts to constrain template parameters.",
+    "tutorial": "Define concepts with requires clause.\n\nKey Concept: Concepts make template errors more readable and enforce type requirements at compile time.",
+    "inputDescription": "Two numbers.",
+    "outputDescription": "Print their sum.",
+    "examples": [
+      {
+        "input": "3 7",
+        "output": "10",
+        "explanation": "Concept-constrained addition."
+      }
+    ],
+    "constraints": [
+      "Types are arithmetic"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <concepts>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 7",
+        "expectedOutput": "10"
+      }
+    ],
+    "solvedPercentage": 40,
+    "order": 56
+  },
+  {
+    "day": 57,
+    "title": "Performance Profiling",
+    "slug": "cpp-performance-profiling",
+    "difficulty": "medium",
+    "topics": [
+      "advanced",
+      "performance"
+    ],
+    "description": "Identify and fix a performance bottleneck using profiling.",
+    "tutorial": "Use chrono for timing and optimize hot paths.\n\nKey Concept: Measure before optimizing. Profile to find actual bottlenecks, not assumed ones.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print execution time and result.",
+    "examples": [
+      {
+        "input": "1000000",
+        "output": "Result: 1783293662\nTime: 0.5ms",
+        "explanation": "Optimized computation."
+      }
+    ],
+    "constraints": [
+      "n > 0"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <chrono>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1000000",
+        "expectedOutput": "Result: 500000500000\nTime: 0ms"
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 57
+  },
+  {
+    "day": 58,
+    "title": "Code Design - SOLID Principles",
+    "slug": "cpp-solid-principles",
+    "difficulty": "medium",
+    "topics": [
+      "advanced",
+      "design"
+    ],
+    "description": "Refactor code to follow SOLID principles.",
+    "tutorial": "Apply Single Responsibility, Open/Closed, and Dependency Inversion.\n\nKey Concept: SOLID principles guide maintainable, extensible OOP design.",
+    "inputDescription": "A shape type and dimensions.",
+    "outputDescription": "Print area calculated through proper interfaces.",
+    "examples": [
+      {
+        "input": "circle\n5",
+        "output": "78.54",
+        "explanation": "Area via interface."
+      }
+    ],
+    "constraints": [
+      "Valid shape type"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <memory>\n#include <cmath>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "circle\n5",
+        "expectedOutput": "78.54"
+      }
+    ],
+    "solvedPercentage": 44,
+    "order": 58
+  },
+  {
+    "day": 59,
+    "title": "System Design - Cache Implementation",
+    "slug": "cpp-system-design-cache",
+    "difficulty": "hard",
+    "topics": [
+      "advanced",
+      "system-design"
+    ],
+    "description": "Implement an LRU cache with O(1) get and put operations.",
+    "tutorial": "Use a hash map with a doubly linked list for LRU ordering.\n\nKey Concept: LRU cache evicts least recently used items. Combining hashmap and linked list achieves O(1) operations.",
+    "inputDescription": "Commands: put key value, get key.",
+    "outputDescription": "Print results of get commands.",
+    "examples": [
+      {
+        "input": "put 1 10\nput 2 20\nget 1\nput 3 30\nget 2",
+        "output": "10\n-1",
+        "explanation": "LRU cache with capacity 2."
+      }
+    ],
+    "constraints": [
+      "Cache capacity is 2"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <unordered_map>\n#include <list>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "put 1 10\nput 2 20\nget 1\nput 3 30\nget 2",
+        "expectedOutput": "10\n-1"
+      }
+    ],
+    "solvedPercentage": 27,
+    "order": 59
+  },
+  {
+    "day": 60,
+    "title": "Final Project - Mini STL",
+    "slug": "cpp-final-project-mini-stl",
+    "difficulty": "hard",
+    "topics": [
+      "advanced",
+      "project",
+      "stl"
+    ],
+    "description": "Implement a mini STL with vector, map, and algorithm utilities.",
+    "tutorial": "Combine templates, RAII, iterators, and move semantics.\n\nKey Concept: Building a mini STL demonstrates mastery of C++ core concepts and STL design patterns.",
+    "inputDescription": "Operations on each container.",
+    "outputDescription": "Print operation results.",
+    "examples": [
+      {
+        "input": "vector_push 1\nvector_push 2\nvector_size\nmap_put a 1\nmap_get a",
+        "output": "2\n1",
+        "explanation": "Mini STL operations."
+      }
+    ],
+    "constraints": [
+      "Valid operations"
+    ],
+    "starterCode": {
+      "cpp": "#include <iostream>\n#include <vector>\n#include <map>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "vector_push 1\nvector_push 2\nvector_size\nmap_put a 1\nmap_get a",
+        "expectedOutput": "2\n1"
+      }
+    ],
+    "solvedPercentage": 23,
+    "order": 60
+  }
+]

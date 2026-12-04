@@ -1,0 +1,2475 @@
+[
+  {
+    "day": 1,
+    "title": "Hello World",
+    "slug": "py-hello-world",
+    "difficulty": "easy",
+    "topics": [
+      "basics"
+    ],
+    "description": "Write a program that prints \"Hello, World!\" to the console.",
+    "tutorial": "The `print()` function outputs text to the console. Everything inside the parentheses is displayed. Text must be wrapped in quotes.\n\n**Key Concept:** `print()` is your primary tool for displaying output. It adds a newline automatically.",
+    "inputDescription": "No input is required.",
+    "outputDescription": "Output exactly: Hello, World!",
+    "examples": [
+      {
+        "input": "",
+        "output": "Hello, World!",
+        "explanation": "Print the greeting string."
+      }
+    ],
+    "constraints": [
+      "Output must match exactly."
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Hello, World!"
+      }
+    ],
+    "solvedPercentage": 95,
+    "order": 1
+  },
+  {
+    "day": 2,
+    "title": "Add Two Numbers",
+    "slug": "py-add-two",
+    "difficulty": "easy",
+    "topics": [
+      "arithmetic",
+      "input"
+    ],
+    "description": "Read two integers and print their sum.",
+    "tutorial": "Use `input().split()` to read space-separated values and `map(int, ...)` to convert to integers.\n\n**Key Concept:** `a, b = map(int, input().split())` reads two space-separated integers in one line.",
+    "inputDescription": "A line with two space-separated integers A and B.\n- Constraints: -1000 ≤ A, B ≤ 1000",
+    "outputDescription": "A single integer: A + B.",
+    "examples": [
+      {
+        "input": "3 5",
+        "output": "8",
+        "explanation": "3 + 5 = 8"
+      },
+      {
+        "input": "-1 1",
+        "output": "0",
+        "explanation": "-1 + 1 = 0"
+      }
+    ],
+    "constraints": [
+      "-1000 ≤ A, B ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 5",
+        "expectedOutput": "8"
+      },
+      {
+        "input": "-1 1",
+        "expectedOutput": "0"
+      },
+      {
+        "input": "100 200",
+        "expectedOutput": "300"
+      }
+    ],
+    "solvedPercentage": 92,
+    "order": 2
+  },
+  {
+    "day": 3,
+    "title": "Even or Odd",
+    "slug": "py-even-odd",
+    "difficulty": "easy",
+    "topics": [
+      "conditionals",
+      "modulo"
+    ],
+    "description": "Read an integer and print \"Even\" or \"Odd\".",
+    "tutorial": "The modulo operator `%` returns the remainder of division. `n % 2 == 0` means even.\n\n**Key Concept:** Modulo is essential for checking divisibility and cycling through values.",
+    "inputDescription": "A single integer N.\n- Constraints: -10000 ≤ N ≤ 10000",
+    "outputDescription": "\"Even\" or \"Odd\".",
+    "examples": [
+      {
+        "input": "4",
+        "output": "Even",
+        "explanation": "4 % 2 = 0, even."
+      },
+      {
+        "input": "7",
+        "output": "Odd",
+        "explanation": "7 % 2 = 1, odd."
+      }
+    ],
+    "constraints": [
+      "-10000 ≤ N ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4",
+        "expectedOutput": "Even"
+      },
+      {
+        "input": "7",
+        "expectedOutput": "Odd"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "Even"
+      }
+    ],
+    "solvedPercentage": 90,
+    "order": 3
+  },
+  {
+    "day": 4,
+    "title": "Maximum of Three",
+    "slug": "py-max-three",
+    "difficulty": "easy",
+    "topics": [
+      "conditionals"
+    ],
+    "description": "Read three integers and print the largest.",
+    "tutorial": "Use `if/elif/else` comparisons or Python's built-in `max()`.\n\n**Key Concept:** Comparison operators (`<`, `>`) return boolean values. `max(a,b,c)` is Pythonic.",
+    "inputDescription": "Three space-separated integers.",
+    "outputDescription": "The maximum integer.",
+    "examples": [
+      {
+        "input": "10 20 15",
+        "output": "20",
+        "explanation": "20 is the largest."
+      }
+    ],
+    "constraints": [
+      "-10000 ≤ values ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10 20 15",
+        "expectedOutput": "20"
+      },
+      {
+        "input": "5 5 5",
+        "expectedOutput": "5"
+      },
+      {
+        "input": "-1 -5 -2",
+        "expectedOutput": "-1"
+      }
+    ],
+    "solvedPercentage": 88,
+    "order": 4
+  },
+  {
+    "day": 5,
+    "title": "Sum of Array",
+    "slug": "py-sum-array",
+    "difficulty": "easy",
+    "topics": [
+      "arrays",
+      "loops"
+    ],
+    "description": "Given N integers, find their sum.",
+    "tutorial": "Use a `for` loop to iterate and accumulate. Python has `sum()` built-in.\n\n**Key Concept:** Accumulation pattern: init to 0, add each element. Foundational for algorithms.",
+    "inputDescription": "Line 1: N\nLine 2: N integers.\n- 1 ≤ N ≤ 100",
+    "outputDescription": "The sum.",
+    "examples": [
+      {
+        "input": "5\n1 2 3 4 5",
+        "output": "15",
+        "explanation": "1+2+3+4+5 = 15"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 100"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n1 2 3 4 5",
+        "expectedOutput": "15"
+      },
+      {
+        "input": "1\n42",
+        "expectedOutput": "42"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 5
+  },
+  {
+    "day": 6,
+    "title": "Reverse a String",
+    "slug": "py-reverse-str",
+    "difficulty": "easy",
+    "topics": [
+      "strings"
+    ],
+    "description": "Read a string and print it reversed.",
+    "tutorial": "Python slicing `s[::-1]` reverses a string elegantly.\n\n**Key Concept:** Slicing `[start:stop:step]` with step=-1 reverses.",
+    "inputDescription": "A single string.\n- 1 ≤ |S| ≤ 1000",
+    "outputDescription": "The reversed string.",
+    "examples": [
+      {
+        "input": "hello",
+        "output": "olleh",
+        "explanation": "Reversed."
+      }
+    ],
+    "constraints": [
+      "1 ≤ |S| ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <algorithm>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "hello",
+        "expectedOutput": "olleh"
+      },
+      {
+        "input": "abc",
+        "expectedOutput": "cba"
+      }
+    ],
+    "solvedPercentage": 87,
+    "order": 6
+  },
+  {
+    "day": 7,
+    "title": "Count Vowels",
+    "slug": "py-count-vowels",
+    "difficulty": "easy",
+    "topics": [
+      "strings",
+      "loops"
+    ],
+    "description": "Count vowels (a,e,i,o,u) in a string (case-insensitive).",
+    "tutorial": "Convert to lowercase, iterate and check membership in a set of vowels.\n\n**Key Concept:** Sets give O(1) membership testing.",
+    "inputDescription": "A single string.\n- 1 ≤ |S| ≤ 1000",
+    "outputDescription": "Count of vowels.",
+    "examples": [
+      {
+        "input": "Hello World",
+        "output": "3",
+        "explanation": "e, o, o."
+      }
+    ],
+    "constraints": [
+      "1 ≤ |S| ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "Hello World",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "AEIOU",
+        "expectedOutput": "5"
+      },
+      {
+        "input": "rhythm",
+        "expectedOutput": "0"
+      }
+    ],
+    "solvedPercentage": 83,
+    "order": 7
+  },
+  {
+    "day": 8,
+    "title": "Find Largest Element",
+    "slug": "py-find-largest",
+    "difficulty": "easy",
+    "topics": [
+      "arrays"
+    ],
+    "description": "Find the largest element in an array.",
+    "tutorial": "Initialize `largest` with first element, compare each subsequent element.\n\n**Key Concept:** Scan-and-compare runs in O(n).",
+    "inputDescription": "Line 1: N\nLine 2: N integers.",
+    "outputDescription": "The largest element.",
+    "examples": [
+      {
+        "input": "5\n3 7 2 9 4",
+        "output": "9",
+        "explanation": "9 is max."
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 100"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n3 7 2 9 4",
+        "expectedOutput": "9"
+      },
+      {
+        "input": "1\n-5",
+        "expectedOutput": "-5"
+      }
+    ],
+    "solvedPercentage": 82,
+    "order": 8
+  },
+  {
+    "day": 9,
+    "title": "Factorial",
+    "slug": "py-factorial",
+    "difficulty": "easy",
+    "topics": [
+      "math",
+      "recursion"
+    ],
+    "description": "Compute N! (factorial).",
+    "tutorial": "Iterative: result=1, multiply by each 1..N. Recursive: base N<=1 returns 1.\n\n**Key Concept:** Recursion needs a base case. Factorial is the classic intro to recursion.",
+    "inputDescription": "A non-negative integer N.\n- 0 ≤ N ≤ 20",
+    "outputDescription": "N!",
+    "examples": [
+      {
+        "input": "5",
+        "output": "120",
+        "explanation": "5! = 120"
+      },
+      {
+        "input": "0",
+        "output": "1",
+        "explanation": "0! = 1"
+      }
+    ],
+    "constraints": [
+      "0 ≤ N ≤ 20"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "120"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "1"
+      },
+      {
+        "input": "10",
+        "expectedOutput": "3628800"
+      }
+    ],
+    "solvedPercentage": 80,
+    "order": 9
+  },
+  {
+    "day": 10,
+    "title": "FizzBuzz",
+    "slug": "py-fizzbuzz",
+    "difficulty": "easy",
+    "topics": [
+      "loops",
+      "conditionals"
+    ],
+    "description": "Print 1..N. Multiples of 3: \"Fizz\", 5: \"Buzz\", both: \"FizzBuzz\".",
+    "tutorial": "Check combined condition first (n%15==0), then individual. Order matters!\n\n**Key Concept:** Always check most-specific conditions first.",
+    "inputDescription": "A single integer N.\n- 1 ≤ N ≤ 100",
+    "outputDescription": "N lines of FizzBuzz.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "1\n2\nFizz\n4\nBuzz",
+        "explanation": "Standard FizzBuzz."
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 100"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "1\n2\nFizz\n4\nBuzz"
+      },
+      {
+        "input": "15",
+        "expectedOutput": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz"
+      }
+    ],
+    "solvedPercentage": 78,
+    "order": 10
+  },
+  {
+    "day": 11,
+    "title": "Palindrome Check",
+    "slug": "py-palindrome",
+    "difficulty": "easy",
+    "topics": [
+      "strings"
+    ],
+    "description": "Check if a string is a palindrome (ignoring case).",
+    "tutorial": "Clean the string (lowercase, remove non-alphanumeric), compare with reverse.\n\n**Key Concept:** Data cleaning before comparison is a common pattern.",
+    "inputDescription": "A single string.\n- 1 ≤ |S| ≤ 1000",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "racecar",
+        "output": "true",
+        "explanation": "Same forwards and backwards."
+      },
+      {
+        "input": "hello",
+        "output": "false"
+      }
+    ],
+    "constraints": [
+      "1 ≤ |S| ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <algorithm>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "racecar",
+        "expectedOutput": "true"
+      },
+      {
+        "input": "hello",
+        "expectedOutput": "false"
+      }
+    ],
+    "solvedPercentage": 75,
+    "order": 11
+  },
+  {
+    "day": 12,
+    "title": "GCD of Two Numbers",
+    "slug": "py-gcd",
+    "difficulty": "easy",
+    "topics": [
+      "math"
+    ],
+    "description": "Find the Greatest Common Divisor using Euclidean Algorithm.",
+    "tutorial": "GCD(a,b) = GCD(b, a%b). Repeat until b=0.\n\n**Key Concept:** Euclidean Algorithm: O(log(min(a,b))) time.",
+    "inputDescription": "Two positive integers.",
+    "outputDescription": "The GCD.",
+    "examples": [
+      {
+        "input": "12 8",
+        "output": "4"
+      },
+      {
+        "input": "7 13",
+        "output": "1"
+      }
+    ],
+    "constraints": [
+      "1 ≤ A, B ≤ 10^9"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "12 8",
+        "expectedOutput": "4"
+      },
+      {
+        "input": "7 13",
+        "expectedOutput": "1"
+      },
+      {
+        "input": "100 25",
+        "expectedOutput": "25"
+      }
+    ],
+    "solvedPercentage": 72,
+    "order": 12
+  },
+  {
+    "day": 13,
+    "title": "Prime Check",
+    "slug": "py-prime",
+    "difficulty": "easy",
+    "topics": [
+      "math"
+    ],
+    "description": "Check if a number is prime.",
+    "tutorial": "Check divisibility from 2 to √n.\n\n**Key Concept:** √n optimization reduces O(n) to O(√n).",
+    "inputDescription": "An integer N.\n- 1 ≤ N ≤ 10^9",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "7",
+        "output": "true"
+      },
+      {
+        "input": "4",
+        "output": "false"
+      },
+      {
+        "input": "1",
+        "output": "false"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 10^9"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <cmath>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "7",
+        "expectedOutput": "true"
+      },
+      {
+        "input": "4",
+        "expectedOutput": "false"
+      },
+      {
+        "input": "2",
+        "expectedOutput": "true"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 13
+  },
+  {
+    "day": 14,
+    "title": "Fibonacci Number",
+    "slug": "py-fibonacci",
+    "difficulty": "easy",
+    "topics": [
+      "math",
+      "recursion"
+    ],
+    "description": "Return the N-th Fibonacci number.",
+    "tutorial": "Iterative: track last two values. F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2).\n\n**Key Concept:** Iterative is O(n) vs recursive O(2^n).",
+    "inputDescription": "A non-negative integer N.\n- 0 ≤ N ≤ 50",
+    "outputDescription": "The N-th Fibonacci number.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "5"
+      },
+      {
+        "input": "0",
+        "output": "0"
+      },
+      {
+        "input": "10",
+        "output": "55"
+      }
+    ],
+    "constraints": [
+      "0 ≤ N ≤ 50"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "0",
+        "expectedOutput": "0"
+      },
+      {
+        "input": "1",
+        "expectedOutput": "1"
+      },
+      {
+        "input": "5",
+        "expectedOutput": "5"
+      },
+      {
+        "input": "10",
+        "expectedOutput": "55"
+      }
+    ],
+    "solvedPercentage": 74,
+    "order": 14
+  },
+  {
+    "day": 15,
+    "title": "Power of Two",
+    "slug": "py-power-two",
+    "difficulty": "easy",
+    "topics": [
+      "math",
+      "bit-manipulation"
+    ],
+    "description": "Check if N is a power of two.",
+    "tutorial": "Bit trick: n > 0 && (n & (n-1)) == 0.\n\n**Key Concept:** Bit manipulation. Powers of two have exactly one bit set.",
+    "inputDescription": "An integer N.\n- 0 ≤ N ≤ 2^31",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "16",
+        "output": "true"
+      },
+      {
+        "input": "18",
+        "output": "false"
+      },
+      {
+        "input": "1",
+        "output": "true"
+      }
+    ],
+    "constraints": [
+      "0 ≤ N ≤ 2^31"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "16",
+        "expectedOutput": "true"
+      },
+      {
+        "input": "18",
+        "expectedOutput": "false"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "false"
+      }
+    ],
+    "solvedPercentage": 71,
+    "order": 15
+  },
+  {
+    "day": 16,
+    "title": "Two Sum",
+    "slug": "py-two-sum",
+    "difficulty": "medium",
+    "topics": [
+      "arrays",
+      "hashmap"
+    ],
+    "description": "Find two indices whose values sum to target.",
+    "tutorial": "Hash map: store seen values. For each num, check if target-num exists.\n\n**Key Concept:** Hash map transforms O(n²) brute force to O(n).",
+    "inputDescription": "Line 1: N\nLine 2: N integers\nLine 3: target",
+    "outputDescription": "Two space-separated indices.",
+    "examples": [
+      {
+        "input": "4\n2 7 11 15\n9",
+        "output": "0 1",
+        "explanation": "2+7=9"
+      }
+    ],
+    "constraints": [
+      "2 ≤ N ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <unordered_map>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n2 7 11 15\n9",
+        "expectedOutput": "0 1"
+      },
+      {
+        "input": "3\n3 2 4\n6",
+        "expectedOutput": "1 2"
+      }
+    ],
+    "solvedPercentage": 65,
+    "order": 16
+  },
+  {
+    "day": 17,
+    "title": "Container With Most Water",
+    "slug": "py-container-water",
+    "difficulty": "medium",
+    "topics": [
+      "two-pointers",
+      "arrays"
+    ],
+    "description": "Find two lines that form container holding most water.",
+    "tutorial": "Two pointers from ends. Move shorter pointer inward.\n\n**Key Concept:** Greedy: always move the limiting constraint.",
+    "inputDescription": "Line 1: N\nLine 2: N heights.",
+    "outputDescription": "Maximum area.",
+    "examples": [
+      {
+        "input": "9\n1 8 6 2 5 4 8 3 7",
+        "output": "49"
+      }
+    ],
+    "constraints": [
+      "2 ≤ N ≤ 100000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "9\n1 8 6 2 5 4 8 3 7",
+        "expectedOutput": "49"
+      }
+    ],
+    "solvedPercentage": 50,
+    "order": 17
+  },
+  {
+    "day": 18,
+    "title": "Longest Substring Without Repeating",
+    "slug": "py-longest-sub",
+    "difficulty": "medium",
+    "topics": [
+      "sliding-window",
+      "strings"
+    ],
+    "description": "Length of longest substring without repeating chars.",
+    "tutorial": "Sliding window + hash map. Track last seen index. Move left past repeat.\n\n**Key Concept:** Sliding window for subarray/substring problems.",
+    "inputDescription": "A string.\n- 0 ≤ |S| ≤ 50000",
+    "outputDescription": "Length.",
+    "examples": [
+      {
+        "input": "abcabcbb",
+        "output": "3",
+        "explanation": "\"abc\"."
+      },
+      {
+        "input": "bbbbb",
+        "output": "1"
+      }
+    ],
+    "constraints": [
+      "0 ≤ |S| ≤ 50000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <unordered_map>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "abcabcbb",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "bbbbb",
+        "expectedOutput": "1"
+      },
+      {
+        "input": "pwwkew",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 46,
+    "order": 18
+  },
+  {
+    "day": 19,
+    "title": "Minimum Window Substring",
+    "slug": "py-min-window",
+    "difficulty": "medium",
+    "topics": [
+      "sliding-window",
+      "strings"
+    ],
+    "description": "Min window in s containing all chars of t.",
+    "tutorial": "Sliding window: expand right, shrink left when all required chars included.\n\n**Key Concept:** Variable-size sliding window with satisfaction tracking.",
+    "inputDescription": "Two strings.",
+    "outputDescription": "Min window substring.",
+    "examples": [
+      {
+        "input": "ADOBECODEBANC\nABC",
+        "output": "BANC"
+      }
+    ],
+    "constraints": [
+      "1 ≤ |s|,|t| ≤ 100000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <unordered_map>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "ADOBECODEBANC\nABC",
+        "expectedOutput": "BANC"
+      }
+    ],
+    "solvedPercentage": 38,
+    "order": 19
+  },
+  {
+    "day": 20,
+    "title": "Binary Search",
+    "slug": "py-bin-search",
+    "difficulty": "medium",
+    "topics": [
+      "binary-search",
+      "arrays"
+    ],
+    "description": "Find target in sorted array. Return index or -1.",
+    "tutorial": "Compare with mid. If target < mid, search left. Else right.\n\n**Key Concept:** Binary search: O(log n). Requires sorted input.",
+    "inputDescription": "N and target, then N sorted integers.",
+    "outputDescription": "Index or -1.",
+    "examples": [
+      {
+        "input": "6 8\n1 3 5 7 8 10",
+        "output": "4"
+      },
+      {
+        "input": "5 6\n1 2 3 4 5",
+        "output": "-1"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 100000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "6 8\n1 3 5 7 8 10",
+        "expectedOutput": "4"
+      },
+      {
+        "input": "5 6\n1 2 3 4 5",
+        "expectedOutput": "-1"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 20
+  },
+  {
+    "day": 21,
+    "title": "Search Rotated Array",
+    "slug": "py-search-rotated",
+    "difficulty": "medium",
+    "topics": [
+      "binary-search",
+      "arrays"
+    ],
+    "description": "Search in a rotated sorted array in O(log n).",
+    "tutorial": "Modified binary search: one half is always sorted. Determine which half.\n\n**Key Concept:** Binary search mastery on non-standard arrays.",
+    "inputDescription": "N and target, then rotated sorted array.",
+    "outputDescription": "Index or -1.",
+    "examples": [
+      {
+        "input": "7 3\n4 5 6 7 0 1 2",
+        "output": "4"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 5000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "7 3\n4 5 6 7 0 1 2",
+        "expectedOutput": "4"
+      }
+    ],
+    "solvedPercentage": 40,
+    "order": 21
+  },
+  {
+    "day": 22,
+    "title": "Median Two Sorted Arrays",
+    "slug": "py-median-two",
+    "difficulty": "medium",
+    "topics": [
+      "binary-search",
+      "arrays"
+    ],
+    "description": "Find median of two sorted arrays in O(log(min(m,n))).",
+    "tutorial": "Binary search on smaller array. Partition so left has (m+n+1)/2 elements.\n\n**Key Concept:** Binary search on partition point.",
+    "inputDescription": "Two sorted arrays.",
+    "outputDescription": "Median (float).",
+    "examples": [
+      {
+        "input": "2\n1 3\n1\n2",
+        "output": "2.0"
+      }
+    ],
+    "constraints": [
+      "0 ≤ m, n ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "2\n1 3\n1\n2",
+        "expectedOutput": "2.0"
+      }
+    ],
+    "solvedPercentage": 36,
+    "order": 22
+  },
+  {
+    "day": 23,
+    "title": "Valid Parentheses",
+    "slug": "py-valid-parens",
+    "difficulty": "medium",
+    "topics": [
+      "stacks"
+    ],
+    "description": "Check if parentheses string is valid.",
+    "tutorial": "Stack: push opening brackets, pop on closing. Check match. Stack must be empty at end.\n\n**Key Concept:** Stacks handle nested structures naturally.",
+    "inputDescription": "A string of ()[]{}.\n- 0 ≤ |S| ≤ 10000",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "()[]{}",
+        "output": "true"
+      },
+      {
+        "input": "(]",
+        "output": "false"
+      }
+    ],
+    "constraints": [
+      "0 ≤ |S| ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <stack>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "()[]{}",
+        "expectedOutput": "true"
+      },
+      {
+        "input": "(]",
+        "expectedOutput": "false"
+      },
+      {
+        "input": "([{}])",
+        "expectedOutput": "true"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 23
+  },
+  {
+    "day": 24,
+    "title": "Evaluate Expression",
+    "slug": "py-eval-expr",
+    "difficulty": "medium",
+    "topics": [
+      "stacks",
+      "math"
+    ],
+    "description": "Evaluate math expression with +,-,*,/ and parentheses.",
+    "tutorial": "Two stacks: numbers and operators. Handle precedence.\n\n**Key Concept:** Expression evaluation via stack-based approach.",
+    "inputDescription": "A math expression string.",
+    "outputDescription": "Integer result.",
+    "examples": [
+      {
+        "input": "3+2*2",
+        "output": "7"
+      },
+      {
+        "input": "(3+2)*2",
+        "output": "10"
+      }
+    ],
+    "constraints": [
+      "1 ≤ |S| ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <stack>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3+2*2",
+        "expectedOutput": "7"
+      },
+      {
+        "input": "(3+2)*2",
+        "expectedOutput": "10"
+      }
+    ],
+    "solvedPercentage": 41,
+    "order": 24
+  },
+  {
+    "day": 25,
+    "title": "Reverse Linked List",
+    "slug": "py-reverse-ll",
+    "difficulty": "medium",
+    "topics": [
+      "linked-lists"
+    ],
+    "description": "Reverse an array (simulating linked list reversal).",
+    "tutorial": "Three pointers: prev, current, next. Reverse each link.\n\n**Key Concept:** Pointer manipulation. Save next before modifying current.",
+    "inputDescription": "Space-separated integers.",
+    "outputDescription": "Reversed array.",
+    "examples": [
+      {
+        "input": "1 2 3 4 5",
+        "output": "5 4 3 2 1"
+      }
+    ],
+    "constraints": [
+      "0 ≤ nodes ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1 2 3 4 5",
+        "expectedOutput": "5 4 3 2 1"
+      }
+    ],
+    "solvedPercentage": 54,
+    "order": 25
+  },
+  {
+    "day": 26,
+    "title": "Merge Sorted Arrays",
+    "slug": "py-merge-sorted",
+    "difficulty": "medium",
+    "topics": [
+      "two-pointers",
+      "arrays",
+      "linked-lists"
+    ],
+    "description": "Merge two sorted arrays into one sorted array.",
+    "tutorial": "Two pointers: compare and append smaller. Append rest when one exhausted.\n\n**Key Concept:** Two-pointer for sorted sequences: O(m+n).",
+    "inputDescription": "Size1, array1, size2, array2.",
+    "outputDescription": "Merged sorted array.",
+    "examples": [
+      {
+        "input": "3\n1 3 5\n3\n2 4 6",
+        "output": "1 2 3 4 5 6"
+      }
+    ],
+    "constraints": [
+      "0 ≤ m, n ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n1 3 5\n3\n2 4 6",
+        "expectedOutput": "1 2 3 4 5 6"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 26
+  },
+  {
+    "day": 27,
+    "title": "Product Except Self",
+    "slug": "py-product-self",
+    "difficulty": "medium",
+    "topics": [
+      "arrays",
+      "prefix-sum"
+    ],
+    "description": "Product of all elements except self, no division.",
+    "tutorial": "Two-pass: prefix products then suffix products.\n\n**Key Concept:** Prefix/suffix decomposition. O(n) time, O(1) extra space.",
+    "inputDescription": "N and array.",
+    "outputDescription": "Product array.",
+    "examples": [
+      {
+        "input": "4\n1 2 3 4",
+        "output": "24 12 8 6"
+      }
+    ],
+    "constraints": [
+      "2 ≤ N ≤ 100000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n1 2 3 4",
+        "expectedOutput": "24 12 8 6"
+      }
+    ],
+    "solvedPercentage": 51,
+    "order": 27
+  },
+  {
+    "day": 28,
+    "title": "Group Anagrams",
+    "slug": "py-group-anagrams",
+    "difficulty": "medium",
+    "topics": [
+      "hashmap",
+      "strings",
+      "sorting"
+    ],
+    "description": "Group anagram strings together.",
+    "tutorial": "Key = sorted(word). All anagrams share same sorted form.\n\n**Key Concept:** Canonical form grouping via sorting.",
+    "inputDescription": "N and N words.",
+    "outputDescription": "Groups of anagrams.",
+    "examples": [
+      {
+        "input": "3\neat\ntea\nate",
+        "output": "eat tea ate"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <map>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\neat\ntea\nate",
+        "expectedOutput": "eat tea ate"
+      }
+    ],
+    "solvedPercentage": 43,
+    "order": 28
+  },
+  {
+    "day": 29,
+    "title": "Top K Frequent",
+    "slug": "py-top-k",
+    "difficulty": "medium",
+    "topics": [
+      "hashmap",
+      "heap",
+      "sorting"
+    ],
+    "description": "Find K most frequent elements.",
+    "tutorial": "Count frequencies, then bucket sort or min-heap.\n\n**Key Concept:** Bucket sort: elements with frequency f go in bucket[f].",
+    "inputDescription": "N and k, then N integers.",
+    "outputDescription": "K most frequent elements.",
+    "examples": [
+      {
+        "input": "6 2\n1 1 1 2 2 3",
+        "output": "1 2"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 100000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <map>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "6 2\n1 1 1 2 2 3",
+        "expectedOutput": "1 2"
+      }
+    ],
+    "solvedPercentage": 49,
+    "order": 29
+  },
+  {
+    "day": 30,
+    "title": "Valid Sudoku",
+    "slug": "py-valid-sudoku",
+    "difficulty": "medium",
+    "topics": [
+      "hashmap",
+      "matrix"
+    ],
+    "description": "Validate a 9x9 Sudoku board.",
+    "tutorial": "Sets for each row, col, and 3x3 box. Box index: (row/3)*3 + col/3.\n\n**Key Concept:** Set-based validation is clean and efficient.",
+    "inputDescription": "9 lines of 9 characters (digits or \".\").",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "53..7....\n6..195...\n.98....6.\n8...6...3\n4..8.3..1\n7...2...6\n.6....28.\n...419..5\n....8..79",
+        "output": "true"
+      }
+    ],
+    "constraints": [
+      "Board is 9x9"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <set>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "53..7....\n6..195...\n.98....6.\n8...6...3\n4..8.3..1\n7...2...6\n.6....28.\n...419..5\n....8..79",
+        "expectedOutput": "true"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 30
+  },
+  {
+    "day": 31,
+    "title": "Binary Tree Inorder",
+    "slug": "py-tree-inorder",
+    "difficulty": "hard",
+    "topics": [
+      "trees",
+      "dfs",
+      "recursion"
+    ],
+    "description": "Perform inorder traversal of a binary tree.",
+    "tutorial": "Inorder: Left → Root → Right. Use recursion or explicit stack.\n\n**Key Concept:** Inorder traversal of BST gives sorted order.",
+    "inputDescription": "Level-order tree values, \"#\" for null nodes.",
+    "outputDescription": "Space-separated inorder values.",
+    "examples": [
+      {
+        "input": "1 2 3 4 5",
+        "output": "4 2 5 1 3"
+      }
+    ],
+    "constraints": [
+      "0 ≤ nodes ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <sstream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1 2 3 4 5",
+        "expectedOutput": "4 2 5 1 3"
+      },
+      {
+        "input": "",
+        "expectedOutput": ""
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 31
+  },
+  {
+    "day": 32,
+    "title": "Maximum Depth of Binary Tree",
+    "slug": "py-max-depth",
+    "difficulty": "hard",
+    "topics": [
+      "trees",
+      "dfs",
+      "recursion"
+    ],
+    "description": "Find the maximum depth of a binary tree.",
+    "tutorial": "Recursive: depth = 1 + max(depth(left), depth(right)). Base: null node has depth 0.\n\n**Key Concept:** Tree recursion naturally decomposes into subproblems.",
+    "inputDescription": "Level-order tree values, \"#\" for null nodes.",
+    "outputDescription": "Maximum depth (integer).",
+    "examples": [
+      {
+        "input": "3 9 20 # # 15 7",
+        "output": "3"
+      }
+    ],
+    "constraints": [
+      "0 ≤ nodes ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <sstream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 9 20 # # 15 7",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "",
+        "expectedOutput": "0"
+      }
+    ],
+    "solvedPercentage": 40,
+    "order": 32
+  },
+  {
+    "day": 33,
+    "title": "Symmetric Tree",
+    "slug": "py-symmetric-tree",
+    "difficulty": "hard",
+    "topics": [
+      "trees",
+      "dfs",
+      "bfs"
+    ],
+    "description": "Check if a binary tree is a mirror of itself.",
+    "tutorial": "Compare left and right subtrees recursively: left.val == right.val && mirror(left.left, right.right) && mirror(left.right, right.left).\n\n**Key Concept:** Symmetry checking via recursive comparison.",
+    "inputDescription": "Level-order tree values, \"#\" for null nodes.",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "1 2 2 3 4 4 3",
+        "output": "true"
+      },
+      {
+        "input": "1 2 2 # 3 # 3",
+        "output": "false"
+      }
+    ],
+    "constraints": [
+      "0 ≤ nodes ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <sstream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1 2 2 3 4 4 3",
+        "expectedOutput": "true"
+      },
+      {
+        "input": "1 2 2 # 3 # 3",
+        "expectedOutput": "false"
+      }
+    ],
+    "solvedPercentage": 38,
+    "order": 33
+  },
+  {
+    "day": 34,
+    "title": "Invert Binary Tree",
+    "slug": "py-invert-tree",
+    "difficulty": "hard",
+    "topics": [
+      "trees",
+      "dfs",
+      "recursion"
+    ],
+    "description": "Invert a binary tree (mirror it).",
+    "tutorial": "Swap left and right children recursively.\n\n**Key Concept:** In-place tree modification via DFS.",
+    "inputDescription": "Level-order tree values, \"#\" for null nodes.",
+    "outputDescription": "Inverted tree in level-order.",
+    "examples": [
+      {
+        "input": "4 2 7 1 3 6 9",
+        "output": "4 7 2 9 6 3 1"
+      }
+    ],
+    "constraints": [
+      "0 ≤ nodes ≤ 100"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <sstream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4 2 7 1 3 6 9",
+        "expectedOutput": "4 7 2 9 6 3 1"
+      }
+    ],
+    "solvedPercentage": 36,
+    "order": 34
+  },
+  {
+    "day": 35,
+    "title": "Serialize Binary Tree",
+    "slug": "py-serialize-tree",
+    "difficulty": "hard",
+    "topics": [
+      "trees",
+      "design",
+      "bfs"
+    ],
+    "description": "Serialize and deserialize a binary tree.",
+    "tutorial": "BFS level-order: write values, \"#\" for null. Deserialize with queue.\n\n**Key Concept:** Serialization converts complex structures to strings.",
+    "inputDescription": "Level-order tree with \"#\" for nulls.",
+    "outputDescription": "Re-serialized tree.",
+    "examples": [
+      {
+        "input": "1 2 3 # # 4 5",
+        "output": "1 2 3 # # 4 5"
+      }
+    ],
+    "constraints": [
+      "1 ≤ nodes ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <sstream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1 2 3 # # 4 5",
+        "expectedOutput": "1 2 3 # # 4 5"
+      }
+    ],
+    "solvedPercentage": 28,
+    "order": 35
+  },
+  {
+    "day": 36,
+    "title": "Number of Islands",
+    "slug": "py-num-islands",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "dfs",
+      "matrix"
+    ],
+    "description": "Count islands in a 2D grid of \"1\"s and \"0\"s.",
+    "tutorial": "DFS/BFS flood-fill. For each unvisited \"1\", mark entire island, increment count.\n\n**Key Concept:** Graph traversal on a grid.",
+    "inputDescription": "Rows, cols, then grid.",
+    "outputDescription": "Number of islands.",
+    "examples": [
+      {
+        "input": "4 5\n11000\n11000\n00100\n00011",
+        "output": "3"
+      }
+    ],
+    "constraints": [
+      "1 ≤ rows, cols ≤ 300"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4 5\n11000\n11000\n00100\n00011",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 47,
+    "order": 36
+  },
+  {
+    "day": 37,
+    "title": "Clone Graph",
+    "slug": "py-clone-graph",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "dfs",
+      "hashmap"
+    ],
+    "description": "Deep copy a connected undirected graph.",
+    "tutorial": "DFS/BFS with hash map to track cloned nodes. Clone each neighbor before recursing.\n\n**Key Concept:** Hash map prevents infinite loops and duplicate clones.",
+    "inputDescription": "Adjacency list representation.",
+    "outputDescription": "Cloned graph adjacency list.",
+    "examples": [
+      {
+        "input": "4\n1 2\n2 3\n3 4\n4 1",
+        "output": "1 2\n2 3\n3 4\n4 1"
+      }
+    ],
+    "constraints": [
+      "1 ≤ nodes ≤ 100"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <unordered_map>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n1 2\n2 3\n3 4\n4 1",
+        "expectedOutput": "1 2\n2 3\n3 4\n4 1"
+      }
+    ],
+    "solvedPercentage": 32,
+    "order": 37
+  },
+  {
+    "day": 38,
+    "title": "Course Schedule",
+    "slug": "py-course-schedule",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "topological-sort",
+      "bfs"
+    ],
+    "description": "Determine if all courses can be finished (no cycle).",
+    "tutorial": "Kahn's algorithm (BFS topological sort). Count in-degrees.\n\n**Key Concept:** Cycle detection via topological sort.",
+    "inputDescription": "numCourses and prerequisites.",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "2 1\n1 0",
+        "output": "true"
+      },
+      {
+        "input": "2 2\n1 0\n0 1",
+        "output": "false"
+      }
+    ],
+    "constraints": [
+      "1 ≤ numCourses ≤ 2000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <queue>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "2 1\n1 0",
+        "expectedOutput": "true"
+      },
+      {
+        "input": "2 2\n1 0\n0 1",
+        "expectedOutput": "false"
+      }
+    ],
+    "solvedPercentage": 34,
+    "order": 38
+  },
+  {
+    "day": 39,
+    "title": "Word Ladder",
+    "slug": "py-word-ladder",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "bfs",
+      "strings"
+    ],
+    "description": "Shortest transformation from beginWord to endWord.",
+    "tutorial": "BFS from beginWord. Try changing each position to a-z.\n\n**Key Concept:** BFS finds shortest path in unweighted graphs.",
+    "inputDescription": "beginWord, endWord, dictionary.",
+    "outputDescription": "Transformation length or 0.",
+    "examples": [
+      {
+        "input": "hit\ncog\nhot dot dog lot log cog",
+        "output": "5"
+      }
+    ],
+    "constraints": [
+      "1 ≤ word length ≤ 10"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <vector>\n#include <queue>\n#include <unordered_set>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "hit\ncog\nhot dot dog lot log cog",
+        "expectedOutput": "5"
+      }
+    ],
+    "solvedPercentage": 30,
+    "order": 39
+  },
+  {
+    "day": 40,
+    "title": "Alien Dictionary",
+    "slug": "py-alien-dict",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "topological-sort"
+    ],
+    "description": "Derive character order from sorted alien words.",
+    "tutorial": "Compare adjacent words for ordering. Build graph. Topological sort.\n\n**Key Concept:** Topological sort on character graph.",
+    "inputDescription": "N words in alien order.",
+    "outputDescription": "Character order string.",
+    "examples": [
+      {
+        "input": "3\nwrt\nwrf\ner",
+        "output": "wertf"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <unordered_map>\n#include <queue>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\nwrt\nwrf\ner",
+        "expectedOutput": "wertf"
+      }
+    ],
+    "solvedPercentage": 25,
+    "order": 40
+  },
+  {
+    "day": 41,
+    "title": "Graph Valid Tree",
+    "slug": "py-valid-tree",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "union-find"
+    ],
+    "description": "Check if N nodes form a valid tree with given edges.",
+    "tutorial": "Valid tree: exactly N-1 edges + no cycles. Use Union-Find to detect cycles.\n\n**Key Concept:** Union-Find efficiently detects cycles in undirected graphs.",
+    "inputDescription": "N and list of edges.",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "5\n0 1\n0 2\n0 3\n1 4",
+        "output": "true"
+      },
+      {
+        "input": "5\n0 1\n1 2\n2 3\n1 3",
+        "output": "false"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n0 1\n0 2\n0 3\n1 4",
+        "expectedOutput": "true"
+      },
+      {
+        "input": "5\n0 1\n1 2\n2 3\n1 3",
+        "expectedOutput": "false"
+      }
+    ],
+    "solvedPercentage": 33,
+    "order": 41
+  },
+  {
+    "day": 42,
+    "title": "Min Cost to Connect All Points",
+    "slug": "py-min-cost-connect",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "mst",
+      "heap"
+    ],
+    "description": "Find minimum cost to connect all points (MST).",
+    "tutorial": "Prim's algorithm: greedy with min-heap. Start from any node, always pick cheapest edge.\n\n**Key Concept:** Minimum Spanning Tree via Prim's or Kruskal's.",
+    "inputDescription": "N points (x y coordinates).",
+    "outputDescription": "Minimum total cost.",
+    "examples": [
+      {
+        "input": "3\n0 0\n2 2\n3 10",
+        "output": "20"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <queue>\n#include <cmath>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n0 0\n2 2\n3 10",
+        "expectedOutput": "20"
+      }
+    ],
+    "solvedPercentage": 29,
+    "order": 42
+  },
+  {
+    "day": 43,
+    "title": "Network Delay Time",
+    "slug": "py-network-delay",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "shortest-path",
+      "heap"
+    ],
+    "description": "Find time for all nodes to receive signal from source.",
+    "tutorial": "Dijkstra's algorithm with min-heap. Shortest paths from source to all nodes.\n\n**Key Concept:** Dijkstra's for single-source shortest path in weighted graphs.",
+    "inputDescription": "Edges (u v w), N nodes, source K.",
+    "outputDescription": "Maximum shortest distance, or -1 if unreachable.",
+    "examples": [
+      {
+        "input": "3\n1 2 5\n1 3 2\n2 3 1\n3",
+        "output": "5"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 100"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <queue>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n1 2 5\n1 3 2\n2 3 1\n3",
+        "expectedOutput": "5"
+      }
+    ],
+    "solvedPercentage": 27,
+    "order": 43
+  },
+  {
+    "day": 44,
+    "title": "Cheapest Flights Within K Stops",
+    "slug": "py-cheapest-flights",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "shortest-path",
+      "bfs"
+    ],
+    "description": "Find cheapest price from src to dst with at most K stops.",
+    "tutorial": "Modified BFS/Dijkstra with stops constraint. Track (cost, node, stops).\n\n**Key Concept:** Constrained shortest path with BFS.",
+    "inputDescription": "Flights (from to price), N cities, src, dst, K.",
+    "outputDescription": "Cheapest price or -1.",
+    "examples": [
+      {
+        "input": "4\n0 1 100\n1 2 100\n2 0 100\n1 3 600\n2 3 200\n0 3 1",
+        "output": "700"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 100"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <queue>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n0 1 100\n1 2 100\n2 0 100\n1 3 600\n2 3 200\n0 3 1",
+        "expectedOutput": "700"
+      }
+    ],
+    "solvedPercentage": 26,
+    "order": 44
+  },
+  {
+    "day": 45,
+    "title": "Trapping Rain Water",
+    "slug": "py-rain-water",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "two-pointers",
+      "stacks"
+    ],
+    "description": "Compute water trapped after rain.",
+    "tutorial": "Two pointers: track max_left and max_right. Water at i = min(max_left, max_right) - height[i].\n\n**Key Concept:** Water level = min of tallest walls on each side.",
+    "inputDescription": "N and heights.",
+    "outputDescription": "Water units trapped.",
+    "examples": [
+      {
+        "input": "12\n0 1 0 2 1 0 1 3 2 1 2 1",
+        "output": "6"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 20000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "12\n0 1 0 2 1 0 1 3 2 1 2 1",
+        "expectedOutput": "6"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 45
+  },
+  {
+    "day": 46,
+    "title": "Climbing Stairs",
+    "slug": "py-climb-stairs",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "description": "Ways to climb n stairs (1 or 2 steps at a time).",
+    "tutorial": "Fibonacci pattern: ways(n) = ways(n-1) + ways(n-2).\n\n**Key Concept:** Many DP problems have simple recurrences.",
+    "inputDescription": "An integer n.\n- 1 ≤ n ≤ 45",
+    "outputDescription": "Number of ways.",
+    "examples": [
+      {
+        "input": "2",
+        "output": "2",
+        "explanation": "1+1 or 2."
+      },
+      {
+        "input": "3",
+        "output": "3"
+      }
+    ],
+    "constraints": [
+      "1 ≤ n ≤ 45"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "2",
+        "expectedOutput": "2"
+      },
+      {
+        "input": "3",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "5",
+        "expectedOutput": "8"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 46
+  },
+  {
+    "day": 47,
+    "title": "House Robber",
+    "slug": "py-house-robber",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "description": "Rob houses for max money without robbing adjacent.",
+    "tutorial": "dp[i] = max(dp[i-1], dp[i-2] + nums[i]). Skip or rob current house.\n\n**Key Concept:** Linear DP with two-state recurrence.",
+    "inputDescription": "N house values.",
+    "outputDescription": "Maximum money.",
+    "examples": [
+      {
+        "input": "4\n1 2 3 1",
+        "output": "4",
+        "explanation": "Rob houses 1 and 3."
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 100"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n1 2 3 1",
+        "expectedOutput": "4"
+      },
+      {
+        "input": "5\n2 7 9 3 1",
+        "expectedOutput": "12"
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 47
+  },
+  {
+    "day": 48,
+    "title": "Maximum Subarray Sum",
+    "slug": "py-max-subarray",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "description": "Find the contiguous subarray with the largest sum (Kadane's).",
+    "tutorial": "Kadane's: current_sum = max(arr[i], current_sum + arr[i]).\n\n**Key Concept:** O(n) time, O(1) space. Classic DP.",
+    "inputDescription": "Line 1: N\nLine 2: N integers.",
+    "outputDescription": "Maximum subarray sum.",
+    "examples": [
+      {
+        "input": "9\n-2 1 -3 4 -1 2 1 -5 4",
+        "output": "6",
+        "explanation": "[4,-1,2,1] sum=6"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 100000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "9\n-2 1 -3 4 -1 2 1 -5 4",
+        "expectedOutput": "6"
+      },
+      {
+        "input": "1\n1",
+        "expectedOutput": "1"
+      }
+    ],
+    "solvedPercentage": 40,
+    "order": 48
+  },
+  {
+    "day": 49,
+    "title": "Coin Change",
+    "slug": "py-coin-change",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "description": "Min coins to make amount. Return -1 if impossible.",
+    "tutorial": "DP: dp[i] = min coins for amount i. Try each coin: dp[i] = min(dp[i], dp[i-coin]+1).\n\n**Key Concept:** Unbounded knapsack pattern. O(amount × coins).",
+    "inputDescription": "N coins, denominations, target amount.",
+    "outputDescription": "Min coins or -1.",
+    "examples": [
+      {
+        "input": "3\n1 5 10\n26",
+        "output": "4",
+        "explanation": "10+10+5+1=26"
+      }
+    ],
+    "constraints": [
+      "1 ≤ coins ≤ 12",
+      "1 ≤ amount ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n1 5 10\n26",
+        "expectedOutput": "4"
+      },
+      {
+        "input": "2\n2 5\n3",
+        "expectedOutput": "-1"
+      }
+    ],
+    "solvedPercentage": 38,
+    "order": 49
+  },
+  {
+    "day": 50,
+    "title": "Longest Common Subsequence",
+    "slug": "py-lcs",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming",
+      "strings"
+    ],
+    "description": "Find length of longest common subsequence of two strings.",
+    "tutorial": "DP table: dp[i][j] = LCS length of first i chars of s1 and j of s2.\n\n**Key Concept:** DP breaks overlapping subproblems into table lookups.",
+    "inputDescription": "Two strings.\n- 1 ≤ |s1|,|s2| ≤ 1000",
+    "outputDescription": "LCS length.",
+    "examples": [
+      {
+        "input": "abcde\nace",
+        "output": "3",
+        "explanation": "LCS is \"ace\"."
+      }
+    ],
+    "constraints": [
+      "1 ≤ |s1|,|s2| ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "abcde\nace",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "abc\nabc",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "abc\ndef",
+        "expectedOutput": "0"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 50
+  },
+  {
+    "day": 51,
+    "title": "Longest Increasing Subsequence",
+    "slug": "py-lis",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming",
+      "binary-search"
+    ],
+    "description": "Length of longest strictly increasing subsequence.",
+    "tutorial": "O(n²) DP or O(n log n) patience sorting with binary search.\n\n**Key Concept:** Tails array stores smallest tail of LIS of each length.",
+    "inputDescription": "N and array.",
+    "outputDescription": "LIS length.",
+    "examples": [
+      {
+        "input": "8\n10 9 2 5 3 7 101 18",
+        "output": "4",
+        "explanation": "[2,3,7,101]"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 2500"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "8\n10 9 2 5 3 7 101 18",
+        "expectedOutput": "4"
+      }
+    ],
+    "solvedPercentage": 33,
+    "order": 51
+  },
+  {
+    "day": 52,
+    "title": "Edit Distance",
+    "slug": "py-edit-distance",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming",
+      "strings"
+    ],
+    "description": "Min operations to convert word1 to word2.",
+    "tutorial": "DP: dp[i][j] = edit distance of prefixes. Match: dp[i-1][j-1]. Else: 1+min(insert,delete,replace).\n\n**Key Concept:** Levenshtein distance is fundamental in NLP.",
+    "inputDescription": "Two strings.",
+    "outputDescription": "Min edit distance.",
+    "examples": [
+      {
+        "input": "horse\nros",
+        "output": "3"
+      }
+    ],
+    "constraints": [
+      "0 ≤ |word1|,|word2| ≤ 500"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "horse\nros",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 30,
+    "order": 52
+  },
+  {
+    "day": 53,
+    "title": "Word Break",
+    "slug": "py-word-break",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming",
+      "strings"
+    ],
+    "description": "Check if string can be segmented into dictionary words.",
+    "tutorial": "DP: dp[i] = true if s[0..i] can be segmented. Check all j < i: dp[j] && s[j+1..i] in dict.\n\n**Key Concept:** Prefix-based DP segmentation.",
+    "inputDescription": "String and dictionary words.",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "leetcode\nleet code",
+        "output": "true"
+      },
+      {
+        "input": "catsandog\ncats dog sand and cat",
+        "output": "false"
+      }
+    ],
+    "constraints": [
+      "1 ≤ |s| ≤ 300"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <vector>\n#include <unordered_set>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "leetcode\nleet code",
+        "expectedOutput": "true"
+      },
+      {
+        "input": "catsandog\ncats dog sand and cat",
+        "expectedOutput": "false"
+      }
+    ],
+    "solvedPercentage": 28,
+    "order": 53
+  },
+  {
+    "day": 54,
+    "title": "0/1 Knapsack",
+    "slug": "py-knapsack",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "description": "Max value with weight constraint (each item once).",
+    "tutorial": "2D DP: dp[i][w] = max value using first i items with weight w. Include/exclude item i.\n\n**Key Concept:** 0/1 Knapsack is the foundation of many DP problems.",
+    "inputDescription": "N items (weight value), capacity W.",
+    "outputDescription": "Maximum value.",
+    "examples": [
+      {
+        "input": "3 50\n10 60\n20 100\n30 120",
+        "output": "220"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 100",
+      "1 ≤ W ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 50\n10 60\n20 100\n30 120",
+        "expectedOutput": "220"
+      }
+    ],
+    "solvedPercentage": 26,
+    "order": 54
+  },
+  {
+    "day": 55,
+    "title": "Partition Equal Subset Sum",
+    "slug": "py-partition-equal",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "description": "Check if array can be partitioned into two equal-sum subsets.",
+    "tutorial": "Reduce to 0/1 Knapsack with target = total_sum/2.\n\n**Key Concept:** Problem reduction transforms new problems into known patterns.",
+    "inputDescription": "N and array.",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "4\n1 5 11 5",
+        "output": "true",
+        "explanation": "[1,5,5] and [11]."
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 200"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <numeric>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n1 5 11 5",
+        "expectedOutput": "true"
+      },
+      {
+        "input": "3\n1 2 5",
+        "expectedOutput": "false"
+      }
+    ],
+    "solvedPercentage": 24,
+    "order": 55
+  },
+  {
+    "day": 56,
+    "title": "Longest Palindromic Subsequence",
+    "slug": "py-longest-pal-subseq",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming",
+      "strings"
+    ],
+    "description": "Find length of longest palindromic subsequence.",
+    "tutorial": "DP: dp[i][j] = LPS of s[i..j]. If s[i]==s[j]: 2+dp[i+1][j-1]. Else: max(dp[i+1][j], dp[i][j-1]).\n\n**Key Concept:** Interval DP on string.",
+    "inputDescription": "A string.",
+    "outputDescription": "LPS length.",
+    "examples": [
+      {
+        "input": "bbbab",
+        "output": "4",
+        "explanation": "\"bbbb\"."
+      }
+    ],
+    "constraints": [
+      "1 ≤ |S| ≤ 1000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "bbbab",
+        "expectedOutput": "4"
+      },
+      {
+        "input": "cbbd",
+        "expectedOutput": "2"
+      }
+    ],
+    "solvedPercentage": 22,
+    "order": 56
+  },
+  {
+    "day": 57,
+    "title": "Wildcard Matching",
+    "slug": "py-wildcard",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming",
+      "strings"
+    ],
+    "description": "Pattern matching with \"?\" and \"*\".",
+    "tutorial": "DP: dp[i][j] = match of first i chars and j pattern chars. *: dp[i][j-1] || dp[i-1][j].\n\n**Key Concept:** Wildcard DP considers both \"match zero\" and \"match one more\".",
+    "inputDescription": "String and pattern.",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "aa\n*",
+        "output": "true"
+      },
+      {
+        "input": "cb\n?a",
+        "output": "false"
+      }
+    ],
+    "constraints": [
+      "0 ≤ |s|,|p| ≤ 2000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "aa\n*",
+        "expectedOutput": "true"
+      },
+      {
+        "input": "cb\n?a",
+        "expectedOutput": "false"
+      }
+    ],
+    "solvedPercentage": 20,
+    "order": 57
+  },
+  {
+    "day": 58,
+    "title": "Regular Expression Matching",
+    "slug": "py-regex",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming",
+      "strings"
+    ],
+    "description": "Implement regex matching with \".\" and \"*\".",
+    "tutorial": "DP: dp[i][j] = match of first i chars and j pattern chars.\n\n**Key Concept:** Classic DP with two special characters.",
+    "inputDescription": "String and pattern.",
+    "outputDescription": "\"true\" or \"false\".",
+    "examples": [
+      {
+        "input": "aa\na",
+        "output": "false"
+      },
+      {
+        "input": "aa\n*a",
+        "output": "true"
+      },
+      {
+        "input": "ab.*",
+        "output": "true"
+      }
+    ],
+    "constraints": [
+      "1 ≤ |s|,|p| ≤ 20"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <string>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "aa\na",
+        "expectedOutput": "false"
+      },
+      {
+        "input": "aa\n*a",
+        "expectedOutput": "true"
+      }
+    ],
+    "solvedPercentage": 18,
+    "order": 58
+  },
+  {
+    "day": 59,
+    "title": "Russian Doll Envelopes",
+    "slug": "py-russian-doll",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming",
+      "binary-search"
+    ],
+    "description": "Max envelopes that can nest (width AND height increasing).",
+    "tutorial": "Sort by width, then find LIS on heights.\n\n**Key Concept:** Reducing to LIS after sorting transforms the problem.",
+    "inputDescription": "N envelopes (width height).",
+    "outputDescription": "Max nesting count.",
+    "examples": [
+      {
+        "input": "5\n5 4\n6 4\n6 7\n2 3\n1 2",
+        "output": "3",
+        "explanation": "(2,3)→(5,4)→(6,7)"
+      }
+    ],
+    "constraints": [
+      "1 ≤ N ≤ 10000"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n5 4\n6 4\n6 7\n2 3\n1 2",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 16,
+    "order": 59
+  },
+  {
+    "day": 60,
+    "title": "Median of Data Stream",
+    "slug": "py-median-stream",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming",
+      "heap",
+      "design"
+    ],
+    "description": "Find running median as numbers are added.",
+    "tutorial": "Two heaps: max-heap for lower half, min-heap for upper half.\n\n**Key Concept:** Balanced heaps maintain median in O(log n) per insertion.",
+    "inputDescription": "Stream of numbers (one per line, end with empty).",
+    "outputDescription": "Median after each number.",
+    "examples": [
+      {
+        "input": "5\n1\n9\n2\n3\n4",
+        "output": "5.0\n3.0\n3.0\n2.5\n3.0"
+      }
+    ],
+    "constraints": [
+      "1 ≤ numbers ≤ 10^5"
+    ],
+    "starterCode": {
+      "python": "# Write your solution here\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n",
+      "cpp": "#include <iostream>\n#include <queue>\n#include <vector>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n1\n9\n2\n3\n4",
+        "expectedOutput": "5.0\n3.0\n3.0\n2.5\n3.0"
+      }
+    ],
+    "solvedPercentage": 15,
+    "order": 60
+  }
+]

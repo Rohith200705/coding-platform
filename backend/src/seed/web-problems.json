@@ -1,0 +1,2450 @@
+[
+  {
+    "day": 1,
+    "title": "Your First HTML Page",
+    "slug": "web-html-first-page",
+    "difficulty": "easy",
+    "topics": [
+      "HTML",
+      "basics"
+    ],
+    "folder": "html",
+    "description": "Create a valid HTML5 document with a title and a heading.",
+    "tutorial": "HTML uses tags like <html>, <head>, <title>, <body>, <h1>.\n\nKey Concept: Every HTML page needs the DOCTYPE declaration, html, head, and body tags.",
+    "inputDescription": "No input.",
+    "outputDescription": "A valid HTML page with title 'My Page' and an h1 saying 'Hello'.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<!DOCTYPE html>\n<html>\n<head><title>My Page</title></head>\n<body><h1>Hello</h1></body>\n</html>",
+        "explanation": "Basic HTML5 structure."
+      }
+    ],
+    "constraints": [
+      "Must be valid HTML5"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Your First HTML Page */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Your First HTML Page\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Your First HTML Page\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Your First HTML Page\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "valid"
+      }
+    ],
+    "solvedPercentage": 95,
+    "order": 1
+  },
+  {
+    "day": 2,
+    "title": "Headings Hierarchy",
+    "slug": "web-html-headings",
+    "difficulty": "easy",
+    "topics": [
+      "HTML",
+      "headings"
+    ],
+    "folder": "html",
+    "description": "Use all six heading levels from h1 to h6.",
+    "tutorial": "HTML provides six heading levels: <h1> through <h6>.\n\nKey Concept: h1 is the most important, h6 is the least. Use headings in order for accessibility.",
+    "inputDescription": "No input.",
+    "outputDescription": "A page with headings h1 through h6 in order.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<h1>Heading 1</h1>\n<h2>Heading 2</h2>\n<h3>Heading 3</h3>\n<h4>Heading 4</h4>\n<h5>Heading 5</h5>\n<h6>Heading 6</h6>",
+        "explanation": "All six heading levels displayed."
+      }
+    ],
+    "constraints": [
+      "All heading tags from h1 to h6 must be present"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Headings Hierarchy */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Headings Hierarchy\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Headings Hierarchy\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Headings Hierarchy\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "all headings present"
+      }
+    ],
+    "solvedPercentage": 93,
+    "order": 2
+  },
+  {
+    "day": 3,
+    "title": "Paragraphs and Text Formatting",
+    "slug": "web-html-paragraphs",
+    "difficulty": "easy",
+    "topics": [
+      "HTML",
+      "text"
+    ],
+    "folder": "html",
+    "description": "Create paragraphs and use text formatting tags like bold, italic, and underline.",
+    "tutorial": "Use <p> for paragraphs, <strong> for bold, <em> for italic, <u> for underline.\n\nKey Concept: Semantic tags like <strong> and <em> are preferred over <b> and <i>.",
+    "inputDescription": "No input.",
+    "outputDescription": "Three paragraphs with different text formatting.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<p>This is <strong>bold</strong> text.</p>\n<p>This is <em>italic</em> text.</p>\n<p>This is <u>underlined</u> text.</p>",
+        "explanation": "Paragraphs with inline formatting."
+      }
+    ],
+    "constraints": [
+      "Must use p tags for paragraphs"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Paragraphs and Text Formatting */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Paragraphs and Text Formatting\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Paragraphs and Text Formatting\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Paragraphs and Text Formatting\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "formatted paragraphs"
+      }
+    ],
+    "solvedPercentage": 90,
+    "order": 3
+  },
+  {
+    "day": 4,
+    "title": "Links and Navigation",
+    "slug": "web-html-links",
+    "difficulty": "easy",
+    "topics": [
+      "HTML",
+      "links"
+    ],
+    "folder": "html",
+    "description": "Create hyperlinks that navigate to other pages and open in new tabs.",
+    "tutorial": "Use <a href='url'> to create links. Add target='_blank' to open in new tab.\n\nKey Concept: The href attribute specifies the destination URL.",
+    "inputDescription": "No input.",
+    "outputDescription": "Links to Google and an email link.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<a href='https://google.com' target='_blank'>Google</a>\n<a href='mailto:test@example.com'>Email Us</a>",
+        "explanation": "External link and email link."
+      }
+    ],
+    "constraints": [
+      "Must use anchor tags"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Links and Navigation */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Links and Navigation\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Links and Navigation\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Links and Navigation\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "links created"
+      }
+    ],
+    "solvedPercentage": 92,
+    "order": 4
+  },
+  {
+    "day": 5,
+    "title": "Images and Alt Text",
+    "slug": "web-html-images",
+    "difficulty": "easy",
+    "topics": [
+      "HTML",
+      "images"
+    ],
+    "folder": "html",
+    "description": "Add images with proper alt text and sizing attributes.",
+    "tutorial": "Use <img src='url' alt='description'> to embed images.\n\nKey Concept: Alt text is essential for accessibility and SEO.",
+    "inputDescription": "No input.",
+    "outputDescription": "An image with alt text and dimensions.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<img src='logo.png' alt='Company Logo' width='200' height='100'>",
+        "explanation": "Image with accessibility attributes."
+      }
+    ],
+    "constraints": [
+      "Must include alt attribute"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Images and Alt Text */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Images and Alt Text\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Images and Alt Text\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Images and Alt Text\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "image with alt"
+      }
+    ],
+    "solvedPercentage": 88,
+    "order": 5
+  },
+  {
+    "day": 6,
+    "title": "Ordered and Unordered Lists",
+    "slug": "web-html-lists",
+    "difficulty": "easy",
+    "topics": [
+      "HTML",
+      "lists"
+    ],
+    "folder": "html",
+    "description": "Create both ordered and unordered lists with nested items.",
+    "tutorial": "Use <ol> for ordered lists, <ul> for unordered lists, and <li> for list items.\n\nKey Concept: Lists can be nested inside each other.",
+    "inputDescription": "No input.",
+    "outputDescription": "An ordered list and an unordered list with nested items.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<ol>\n  <li>First item</li>\n  <li>Second item</li>\n</ol>\n<ul>\n  <li>Bullet one</li>\n  <li>Bullet two</li>\n</ul>",
+        "explanation": "Basic list structures."
+      }
+    ],
+    "constraints": [
+      "Must use ol, ul, and li tags"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Ordered and Unordered Lists */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Ordered and Unordered Lists\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Ordered and Unordered Lists\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Ordered and Unordered Lists\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "lists created"
+      }
+    ],
+    "solvedPercentage": 89,
+    "order": 6
+  },
+  {
+    "day": 7,
+    "title": "HTML Tables",
+    "slug": "web-html-tables",
+    "difficulty": "easy",
+    "topics": [
+      "HTML",
+      "tables"
+    ],
+    "folder": "html",
+    "description": "Build a table with headers, rows, and columns.",
+    "tutorial": "Use <table>, <thead>, <tbody>, <tr>, <th>, and <td> for tables.\n\nKey Concept: Tables should be used for tabular data, not layout.",
+    "inputDescription": "No input.",
+    "outputDescription": "A table with header row and two data rows.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<table>\n  <thead><tr><th>Name</th><th>Age</th></tr></thead>\n  <tbody>\n    <tr><td>Alice</td><td>25</td></tr>\n    <tr><td>Bob</td><td>30</td></tr>\n  </tbody>\n</table>",
+        "explanation": "Basic table with semantic structure."
+      }
+    ],
+    "constraints": [
+      "Must use table semantic tags"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* HTML Tables */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// HTML Tables\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// HTML Tables\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// HTML Tables\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "table valid"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 7
+  },
+  {
+    "day": 8,
+    "title": "HTML Forms Basics",
+    "slug": "web-html-forms",
+    "difficulty": "medium",
+    "topics": [
+      "HTML",
+      "forms"
+    ],
+    "folder": "html",
+    "description": "Create a form with text inputs, a submit button, and labels.",
+    "tutorial": "Use <form>, <label>, <input>, and <button> elements.\n\nKey Concept: Always associate labels with inputs using the 'for' attribute.",
+    "inputDescription": "No input.",
+    "outputDescription": "A form with name and email fields and a submit button.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<form>\n  <label for='name'>Name:</label>\n  <input type='text' id='name' name='name'>\n  <label for='email'>Email:</label>\n  <input type='email' id='email' name='email'>\n  <button type='submit'>Submit</button>\n</form>",
+        "explanation": "Accessible form with labels."
+      }
+    ],
+    "constraints": [
+      "Must use form element",
+      "Must associate labels with inputs"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* HTML Forms Basics */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// HTML Forms Basics\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// HTML Forms Basics\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// HTML Forms Basics\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "form valid"
+      }
+    ],
+    "solvedPercentage": 78,
+    "order": 8
+  },
+  {
+    "day": 9,
+    "title": "Semantic HTML Elements",
+    "slug": "web-html-semantic",
+    "difficulty": "easy",
+    "topics": [
+      "HTML",
+      "semantic"
+    ],
+    "folder": "html",
+    "description": "Structure a page using semantic elements like header, nav, main, and footer.",
+    "tutorial": "Semantic elements include <header>, <nav>, <main>, <section>, <article>, <aside>, <footer>.\n\nKey Concept: Semantic HTML improves accessibility and SEO.",
+    "inputDescription": "No input.",
+    "outputDescription": "A page structure with semantic layout elements.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<header><nav>Menu</nav></header>\n<main><section>Content</section></main>\n<footer>Copyright</footer>",
+        "explanation": "Semantic page structure."
+      }
+    ],
+    "constraints": [
+      "Must use at least 3 semantic elements"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Semantic HTML Elements */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Semantic HTML Elements\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Semantic HTML Elements\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Semantic HTML Elements\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "semantic elements used"
+      }
+    ],
+    "solvedPercentage": 82,
+    "order": 9
+  },
+  {
+    "day": 10,
+    "title": "Meta Tags and Head",
+    "slug": "web-html-meta",
+    "difficulty": "medium",
+    "topics": [
+      "HTML",
+      "meta",
+      "SEO"
+    ],
+    "folder": "html",
+    "description": "Add essential meta tags for character encoding, viewport, and SEO.",
+    "tutorial": "Meta tags go in <head> and provide metadata about the page.\n\nKey Concept: The viewport meta tag is crucial for responsive design.",
+    "inputDescription": "No input.",
+    "outputDescription": "A head section with charset, viewport, description, and title.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<head>\n  <meta charset='UTF-8'>\n  <meta name='viewport' content='width=device-width, initial-scale=1.0'>\n  <meta name='description' content='My website'>\n  <title>My Site</title>\n</head>",
+        "explanation": "Essential meta tags for modern web."
+      }
+    ],
+    "constraints": [
+      "Must include charset and viewport meta tags"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Meta Tags and Head */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Meta Tags and Head\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Meta Tags and Head\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Meta Tags and Head\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "meta tags present"
+      }
+    ],
+    "solvedPercentage": 75,
+    "order": 10
+  },
+  {
+    "day": 11,
+    "title": "HTML Accessibility Basics",
+    "slug": "web-html-accessibility",
+    "difficulty": "medium",
+    "topics": [
+      "HTML",
+      "accessibility",
+      "a11y"
+    ],
+    "folder": "html",
+    "description": "Make an HTML page accessible with ARIA roles, landmarks, and skip links.",
+    "tutorial": "Use ARIA roles, aria-labels, and skip navigation links.\n\nKey Concept: Accessibility ensures all users can interact with your content.",
+    "inputDescription": "No input.",
+    "outputDescription": "A page with skip link, ARIA landmarks, and labeled elements.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<a href='#main' class='skip'>Skip to content</a>\n<main id='main' role='main'>\n  <button aria-label='Close'>X</button>\n</main>",
+        "explanation": "Accessible page elements."
+      }
+    ],
+    "constraints": [
+      "Must include skip navigation link"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* HTML Accessibility Basics */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// HTML Accessibility Basics\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// HTML Accessibility Basics\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// HTML Accessibility Basics\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "accessible page"
+      }
+    ],
+    "solvedPercentage": 65,
+    "order": 11
+  },
+  {
+    "day": 12,
+    "title": "HTML5 Features",
+    "slug": "web-html5-features",
+    "difficulty": "medium",
+    "topics": [
+      "HTML",
+      "HTML5",
+      "media"
+    ],
+    "folder": "html",
+    "description": "Use HTML5 features like video, audio, and progress elements.",
+    "tutorial": "HTML5 introduced <video>, <audio>, <progress>, <meter>, and <canvas>.\n\nKey Concept: These elements provide native media support without plugins.",
+    "inputDescription": "No input.",
+    "outputDescription": "A page with video, audio, and progress elements.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<video src='movie.mp4' controls></video>\n<audio src='song.mp3' controls></audio>\n<progress value='70' max='100'></progress>",
+        "explanation": "HTML5 media elements."
+      }
+    ],
+    "constraints": [
+      "Must use at least 2 HTML5 specific elements"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* HTML5 Features */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// HTML5 Features\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// HTML5 Features\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// HTML5 Features\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "html5 elements used"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 12
+  },
+  {
+    "day": 13,
+    "title": "CSS Basic Styling",
+    "slug": "web-css-basic-styling",
+    "difficulty": "easy",
+    "topics": [
+      "CSS",
+      "basics"
+    ],
+    "folder": "css",
+    "description": "Style HTML elements with colors, fonts, and text alignment.",
+    "tutorial": "CSS can be added via style attribute, style tag, or external file.\n\nKey Concept: color, font-family, text-align are fundamental CSS properties.",
+    "inputDescription": "No input.",
+    "outputDescription": "Styled text with custom colors and fonts.",
+    "examples": [
+      {
+        "input": "",
+        "output": "p { color: blue; font-size: 18px; text-align: center; }",
+        "explanation": "Basic CSS styling."
+      }
+    ],
+    "constraints": [
+      "Must use CSS properties"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* CSS Basic Styling */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// CSS Basic Styling\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// CSS Basic Styling\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// CSS Basic Styling\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "styles applied"
+      }
+    ],
+    "solvedPercentage": 92,
+    "order": 13
+  },
+  {
+    "day": 14,
+    "title": "CSS Selectors",
+    "slug": "web-css-selectors",
+    "difficulty": "easy",
+    "topics": [
+      "CSS",
+      "selectors"
+    ],
+    "folder": "css",
+    "description": "Use different CSS selectors to target elements.",
+    "tutorial": "Selectors include element, class, id, attribute, and combinators.\n\nKey Concept: Specificity determines which styles apply when multiple rules match.",
+    "inputDescription": "No input.",
+    "outputDescription": "Styles applied using element, class, and id selectors.",
+    "examples": [
+      {
+        "input": "",
+        "output": "h1 { color: red; }\n.card { background: white; }\n#header { font-size: 24px; }",
+        "explanation": "Different selector types."
+      }
+    ],
+    "constraints": [
+      "Must use at least 3 different selector types"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* CSS Selectors */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// CSS Selectors\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// CSS Selectors\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// CSS Selectors\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "selectors correct"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 14
+  },
+  {
+    "day": 15,
+    "title": "CSS Box Model",
+    "slug": "web-css-box-model",
+    "difficulty": "medium",
+    "topics": [
+      "CSS",
+      "box-model"
+    ],
+    "folder": "css",
+    "description": "Understand and apply margin, padding, border, and width/height.",
+    "tutorial": "Every element is a box with content, padding, border, and margin.\n\nKey Concept: box-sizing: border-box makes width include padding and border.",
+    "inputDescription": "No input.",
+    "outputDescription": "Elements with different box model values.",
+    "examples": [
+      {
+        "input": "",
+        "output": ".box { width: 200px; padding: 20px; border: 1px solid black; margin: 10px; box-sizing: border-box; }",
+        "explanation": "Box model properties."
+      }
+    ],
+    "constraints": [
+      "Must demonstrate understanding of box model"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* CSS Box Model */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// CSS Box Model\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// CSS Box Model\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// CSS Box Model\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "box model applied"
+      }
+    ],
+    "solvedPercentage": 72,
+    "order": 15
+  },
+  {
+    "day": 16,
+    "title": "CSS Flexbox Layout",
+    "slug": "web-css-flexbox",
+    "difficulty": "medium",
+    "topics": [
+      "CSS",
+      "flexbox",
+      "layout"
+    ],
+    "folder": "css",
+    "description": "Create a flexible layout using Flexbox.",
+    "tutorial": "Flexbox uses display: flex on a container to control child alignment.\n\nKey Concept: Main axis and cross axis control the direction of layout.",
+    "inputDescription": "No input.",
+    "outputDescription": "A flex container with items aligned and spaced.",
+    "examples": [
+      {
+        "input": "",
+        "output": ".container { display: flex; justify-content: space-between; align-items: center; }",
+        "explanation": "Flexbox layout."
+      }
+    ],
+    "constraints": [
+      "Must use display: flex"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* CSS Flexbox Layout */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// CSS Flexbox Layout\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// CSS Flexbox Layout\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// CSS Flexbox Layout\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "flexbox used"
+      }
+    ],
+    "solvedPercentage": 68,
+    "order": 16
+  },
+  {
+    "day": 17,
+    "title": "CSS Grid Layout",
+    "slug": "web-css-grid",
+    "difficulty": "medium",
+    "topics": [
+      "CSS",
+      "grid",
+      "layout"
+    ],
+    "folder": "css",
+    "description": "Build a two-dimensional grid layout with CSS Grid.",
+    "tutorial": "Grid uses display: grid with grid-template-columns and rows.\n\nKey Concept: Grid is ideal for page layouts and complex designs.",
+    "inputDescription": "No input.",
+    "outputDescription": "A grid container with columns and rows.",
+    "examples": [
+      {
+        "input": "",
+        "output": ".grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }",
+        "explanation": "CSS Grid layout."
+      }
+    ],
+    "constraints": [
+      "Must use display: grid"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* CSS Grid Layout */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// CSS Grid Layout\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// CSS Grid Layout\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// CSS Grid Layout\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "grid used"
+      }
+    ],
+    "solvedPercentage": 62,
+    "order": 17
+  },
+  {
+    "day": 18,
+    "title": "Responsive Design with Media Queries",
+    "slug": "web-css-responsive",
+    "difficulty": "medium",
+    "topics": [
+      "CSS",
+      "responsive",
+      "media-queries"
+    ],
+    "folder": "css",
+    "description": "Make layouts adapt to different screen sizes using media queries.",
+    "tutorial": "Media queries apply styles based on device characteristics like width.\n\nKey Concept: Mobile-first design means starting with small screens.",
+    "inputDescription": "No input.",
+    "outputDescription": "Styles that change at different breakpoints.",
+    "examples": [
+      {
+        "input": "",
+        "output": "@media (max-width: 768px) { .container { flex-direction: column; } }",
+        "explanation": "Responsive breakpoint."
+      }
+    ],
+    "constraints": [
+      "Must use at least one media query"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Responsive Design with Media Queries */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Responsive Design with Media Queries\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Responsive Design with Media Queries\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Responsive Design with Media Queries\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "media queries present"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 18
+  },
+  {
+    "day": 19,
+    "title": "CSS Animations",
+    "slug": "web-css-animations",
+    "difficulty": "medium",
+    "topics": [
+      "CSS",
+      "animations",
+      "transitions"
+    ],
+    "folder": "css",
+    "description": "Create smooth transitions and keyframe animations.",
+    "tutorial": "Use transition for hover effects and @keyframes for complex animations.\n\nKey Concept: Keep animations subtle and performant.",
+    "inputDescription": "No input.",
+    "outputDescription": "A button with hover transition and a loading animation.",
+    "examples": [
+      {
+        "input": "",
+        "output": ".btn { transition: background 0.3s; }\n@keyframes spin { to { transform: rotate(360deg); } }",
+        "explanation": "CSS animations."
+      }
+    ],
+    "constraints": [
+      "Must include at least one transition or animation"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* CSS Animations */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// CSS Animations\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// CSS Animations\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// CSS Animations\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "animations present"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 19
+  },
+  {
+    "day": 20,
+    "title": "CSS Custom Properties (Variables)",
+    "slug": "web-css-variables",
+    "difficulty": "easy",
+    "topics": [
+      "CSS",
+      "variables",
+      "custom-properties"
+    ],
+    "folder": "css",
+    "description": "Use CSS custom properties for reusable values.",
+    "tutorial": "Define variables with --name and use them with var(--name).\n\nKey Concept: Variables cascade and can be scoped to selectors.",
+    "inputDescription": "No input.",
+    "outputDescription": "A theme using CSS variables for colors.",
+    "examples": [
+      {
+        "input": "",
+        "output": ":root { --primary: #007bff; }\n.btn { background: var(--primary); }",
+        "explanation": "CSS variables."
+      }
+    ],
+    "constraints": [
+      "Must define and use at least one custom property"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* CSS Custom Properties (Variables) */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// CSS Custom Properties (Variables)\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// CSS Custom Properties (Variables)\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// CSS Custom Properties (Variables)\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "variables used"
+      }
+    ],
+    "solvedPercentage": 75,
+    "order": 20
+  },
+  {
+    "day": 21,
+    "title": "CSS Pseudo-classes and Pseudo-elements",
+    "slug": "web-css-pseudo",
+    "difficulty": "medium",
+    "topics": [
+      "CSS",
+      "pseudo-classes",
+      "pseudo-elements"
+    ],
+    "folder": "css",
+    "description": "Style elements in specific states and add content with pseudo-elements.",
+    "tutorial": "Pseudo-classes like :hover, :focus style states. Pseudo-elements like ::before add content.\n\nKey Concept: Pseudo-elements create virtual elements without HTML.",
+    "inputDescription": "No input.",
+    "outputDescription": "Styled hover states and decorative pseudo-elements.",
+    "examples": [
+      {
+        "input": "",
+        "output": "a:hover { color: red; }\n.card::before { content: '★'; }",
+        "explanation": "Pseudo-class and pseudo-element usage."
+      }
+    ],
+    "constraints": [
+      "Must use at least one pseudo-class and one pseudo-element"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* CSS Pseudo-classes and Pseudo-elements */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// CSS Pseudo-classes and Pseudo-elements\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// CSS Pseudo-classes and Pseudo-elements\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// CSS Pseudo-classes and Pseudo-elements\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "pseudo styles applied"
+      }
+    ],
+    "solvedPercentage": 60,
+    "order": 21
+  },
+  {
+    "day": 22,
+    "title": "Introduction to CSS Frameworks",
+    "slug": "web-css-frameworks",
+    "difficulty": "easy",
+    "topics": [
+      "CSS",
+      "frameworks",
+      "bootstrap"
+    ],
+    "folder": "css",
+    "description": "Use a CSS framework like Bootstrap to style components quickly.",
+    "tutorial": "CSS frameworks provide pre-built classes for common patterns.\n\nKey Concept: Frameworks speed up development but may limit customization.",
+    "inputDescription": "No input.",
+    "outputDescription": "A page using Bootstrap grid and components.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<div class='container'>\n  <div class='row'>\n    <div class='col-md-6'>Content</div>\n  </div>\n</div>",
+        "explanation": "Bootstrap grid usage."
+      }
+    ],
+    "constraints": [
+      "Must use a CSS framework"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Introduction to CSS Frameworks */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Introduction to CSS Frameworks\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Introduction to CSS Frameworks\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Introduction to CSS Frameworks\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "framework classes used"
+      }
+    ],
+    "solvedPercentage": 80,
+    "order": 22
+  },
+  {
+    "day": 23,
+    "title": "CSS Positioning",
+    "slug": "web-css-positioning",
+    "difficulty": "medium",
+    "topics": [
+      "CSS",
+      "positioning",
+      "layout"
+    ],
+    "folder": "css",
+    "description": "Control element positioning with static, relative, absolute, fixed, and sticky.",
+    "tutorial": "Position property controls how elements are placed in the document.\n\nKey Concept: Absolute positioning is relative to the nearest positioned ancestor.",
+    "inputDescription": "No input.",
+    "outputDescription": "Elements with different positioning methods.",
+    "examples": [
+      {
+        "input": "",
+        "output": ".fixed { position: fixed; top: 0; }\n.absolute { position: absolute; top: 10px; left: 20px; }",
+        "explanation": "CSS positioning."
+      }
+    ],
+    "constraints": [
+      "Must use at least 3 positioning values"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* CSS Positioning */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// CSS Positioning\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// CSS Positioning\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// CSS Positioning\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "positioning used"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 23
+  },
+  {
+    "day": 24,
+    "title": "CSS Dark Mode",
+    "slug": "web-css-dark-mode",
+    "difficulty": "medium",
+    "topics": [
+      "CSS",
+      "dark-mode",
+      "theming"
+    ],
+    "folder": "css",
+    "description": "Implement a dark mode toggle using CSS and prefers-color-scheme.",
+    "tutorial": "Use @media (prefers-color-scheme: dark) or a class-based approach.\n\nKey Concept: CSS variables make theming much easier.",
+    "inputDescription": "No input.",
+    "outputDescription": "A page with dark mode styles using variables.",
+    "examples": [
+      {
+        "input": "",
+        "output": ":root { --bg: white; --text: black; }\n.dark { --bg: #1a1a1a; --text: white; }\n@media (prefers-color-scheme: dark) { :root { --bg: #1a1a1a; } }",
+        "explanation": "Dark mode implementation."
+      }
+    ],
+    "constraints": [
+      "Must implement dark mode support"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* CSS Dark Mode */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// CSS Dark Mode\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// CSS Dark Mode\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// CSS Dark Mode\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "dark mode implemented"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 24
+  },
+  {
+    "day": 25,
+    "title": "JavaScript Variables and Data Types",
+    "slug": "web-js-variables",
+    "difficulty": "easy",
+    "topics": [
+      "JavaScript",
+      "variables",
+      "types"
+    ],
+    "folder": "javascript",
+    "description": "Declare variables using let, const, and understand data types.",
+    "tutorial": "Use let for reassignable variables, const for constants.\n\nKey Concept: JavaScript has string, number, boolean, null, undefined, object types.",
+    "inputDescription": "No input.",
+    "outputDescription": "Variables declared with different types.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const name = 'Alice';\nlet age = 25;\nconst isStudent = true;",
+        "explanation": "Variable declarations."
+      }
+    ],
+    "constraints": [
+      "Must use both let and const"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* JavaScript Variables and Data Types */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// JavaScript Variables and Data Types\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// JavaScript Variables and Data Types\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// JavaScript Variables and Data Types\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "variables declared"
+      }
+    ],
+    "solvedPercentage": 90,
+    "order": 25
+  },
+  {
+    "day": 26,
+    "title": "Functions and Scope",
+    "slug": "web-js-functions",
+    "difficulty": "easy",
+    "topics": [
+      "JavaScript",
+      "functions",
+      "scope"
+    ],
+    "folder": "javascript",
+    "description": "Write functions using declarations, expressions, and arrow syntax.",
+    "tutorial": "Functions can be declared, expressed, or arrow functions.\n\nKey Concept: Scope determines variable accessibility.",
+    "inputDescription": "No input.",
+    "outputDescription": "Different function declarations.",
+    "examples": [
+      {
+        "input": "",
+        "output": "function greet(name) { return `Hello ${name}`; }\nconst add = (a, b) => a + b;",
+        "explanation": "Function syntax variations."
+      }
+    ],
+    "constraints": [
+      "Must define at least 2 different function types"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Functions and Scope */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Functions and Scope\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Functions and Scope\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Functions and Scope\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "functions defined"
+      }
+    ],
+    "solvedPercentage": 88,
+    "order": 26
+  },
+  {
+    "day": 27,
+    "title": "DOM Manipulation",
+    "slug": "web-js-dom",
+    "difficulty": "medium",
+    "topics": [
+      "JavaScript",
+      "DOM",
+      "manipulation"
+    ],
+    "folder": "javascript",
+    "description": "Select, create, and modify DOM elements.",
+    "tutorial": "Use querySelector, createElement, appendChild, innerHTML.\n\nKey Concept: The DOM is a tree representation of your HTML.",
+    "inputDescription": "No input.",
+    "outputDescription": "Code that manipulates DOM elements.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const el = document.querySelector('#app');\nconst div = document.createElement('div');\ndiv.textContent = 'Hello';\nel.appendChild(div);",
+        "explanation": "DOM manipulation basics."
+      }
+    ],
+    "constraints": [
+      "Must use querySelector or getElementById"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* DOM Manipulation */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// DOM Manipulation\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// DOM Manipulation\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// DOM Manipulation\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "dom manipulated"
+      }
+    ],
+    "solvedPercentage": 65,
+    "order": 27
+  },
+  {
+    "day": 28,
+    "title": "Event Handling",
+    "slug": "web-js-events",
+    "difficulty": "medium",
+    "topics": [
+      "JavaScript",
+      "events",
+      "listeners"
+    ],
+    "folder": "javascript",
+    "description": "Add event listeners and handle user interactions.",
+    "tutorial": "Use addEventListener to respond to clicks, inputs, and other events.\n\nKey Concept: Event bubbling and capturing determine event propagation.",
+    "inputDescription": "No input.",
+    "outputDescription": "Event listeners attached to elements.",
+    "examples": [
+      {
+        "input": "",
+        "output": "document.querySelector('button').addEventListener('click', (e) => {\n  console.log('Clicked!');\n});",
+        "explanation": "Event listener setup."
+      }
+    ],
+    "constraints": [
+      "Must use addEventListener"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Event Handling */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Event Handling\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Event Handling\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Event Handling\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "events added"
+      }
+    ],
+    "solvedPercentage": 62,
+    "order": 28
+  },
+  {
+    "day": 29,
+    "title": "Arrays and Array Methods",
+    "slug": "web-js-arrays",
+    "difficulty": "medium",
+    "topics": [
+      "JavaScript",
+      "arrays",
+      "methods"
+    ],
+    "folder": "javascript",
+    "description": "Work with arrays using map, filter, reduce, and other methods.",
+    "tutorial": "Array methods like map, filter, reduce enable functional programming.\n\nKey Concept: These methods return new arrays without mutating the original.",
+    "inputDescription": "No input.",
+    "outputDescription": "Array operations using modern methods.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const nums = [1, 2, 3, 4, 5];\nconst doubled = nums.map(n => n * 2);\nconst evens = nums.filter(n => n % 2 === 0);",
+        "explanation": "Array method chaining."
+      }
+    ],
+    "constraints": [
+      "Must use at least 3 array methods"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Arrays and Array Methods */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Arrays and Array Methods\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Arrays and Array Methods\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Arrays and Array Methods\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "array methods used"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 29
+  },
+  {
+    "day": 30,
+    "title": "Objects and Destructuring",
+    "slug": "web-js-objects",
+    "difficulty": "medium",
+    "topics": [
+      "JavaScript",
+      "objects",
+      "destructuring"
+    ],
+    "folder": "javascript",
+    "description": "Work with objects, use destructuring, and spread operator.",
+    "tutorial": "Objects store key-value pairs. Destructuring extracts values.\n\nKey Concept: Spread operator (...obj) creates shallow copies.",
+    "inputDescription": "No input.",
+    "outputDescription": "Object creation and destructuring examples.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const user = { name: 'Alice', age: 25 };\nconst { name, age } = user;\nconst copy = { ...user, age: 26 };",
+        "explanation": "Object destructuring and spread."
+      }
+    ],
+    "constraints": [
+      "Must use destructuring"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Objects and Destructuring */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Objects and Destructuring\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Objects and Destructuring\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Objects and Destructuring\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "destructuring used"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 30
+  },
+  {
+    "day": 31,
+    "title": "Async/Await and Promises",
+    "slug": "web-js-async",
+    "difficulty": "hard",
+    "topics": [
+      "JavaScript",
+      "async",
+      "promises"
+    ],
+    "folder": "javascript",
+    "description": "Write asynchronous code using Promises and async/await.",
+    "tutorial": "Promises represent future values. Async/await makes async code readable.\n\nKey Concept: Always handle errors in async code with try/catch.",
+    "inputDescription": "No input.",
+    "outputDescription": "Async functions with proper error handling.",
+    "examples": [
+      {
+        "input": "",
+        "output": "async function fetchData() {\n  try {\n    const res = await fetch('/api/data');\n    return await res.json();\n  } catch (err) {\n    console.error(err);\n  }\n}",
+        "explanation": "Async/await pattern."
+      }
+    ],
+    "constraints": [
+      "Must use async/await"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Async/Await and Promises */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Async/Await and Promises\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Async/Await and Promises\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Async/Await and Promises\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "async code written"
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 31
+  },
+  {
+    "day": 32,
+    "title": "Fetch API",
+    "slug": "web-js-fetch",
+    "difficulty": "medium",
+    "topics": [
+      "JavaScript",
+      "fetch",
+      "API"
+    ],
+    "folder": "javascript",
+    "description": "Make HTTP requests using the Fetch API.",
+    "tutorial": "fetch() returns a Promise that resolves to a Response object.\n\nKey Concept: Always check response.ok before processing data.",
+    "inputDescription": "No input.",
+    "outputDescription": "Code to fetch and display data from an API.",
+    "examples": [
+      {
+        "input": "",
+        "output": "fetch('https://api.example.com/data')\n  .then(res => res.json())\n  .then(data => console.log(data));",
+        "explanation": "Fetch API usage."
+      }
+    ],
+    "constraints": [
+      "Must use fetch API"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Fetch API */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Fetch API\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Fetch API\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Fetch API\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "fetch code written"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 32
+  },
+  {
+    "day": 33,
+    "title": "ES6+ Features",
+    "slug": "web-js-es6",
+    "difficulty": "medium",
+    "topics": [
+      "JavaScript",
+      "ES6",
+      "modern"
+    ],
+    "folder": "javascript",
+    "description": "Use template literals, optional chaining, and nullish coalescing.",
+    "tutorial": "ES6+ added template literals, arrow functions, destructuring, and more.\n\nKey Concept: Modern JS features make code more concise and readable.",
+    "inputDescription": "No input.",
+    "outputDescription": "Examples of modern JavaScript features.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const name = `Hello ${user?.name ?? 'Guest'}`;",
+        "explanation": "Template literal with optional chaining."
+      }
+    ],
+    "constraints": [
+      "Must use at least 3 ES6+ features"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* ES6+ Features */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// ES6+ Features\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// ES6+ Features\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// ES6+ Features\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "es6 features used"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 33
+  },
+  {
+    "day": 34,
+    "title": "Error Handling",
+    "slug": "web-js-errors",
+    "difficulty": "medium",
+    "topics": [
+      "JavaScript",
+      "errors",
+      "try-catch"
+    ],
+    "folder": "javascript",
+    "description": "Handle errors gracefully with try, catch, and custom errors.",
+    "tutorial": "Try/catch blocks handle runtime errors. You can throw custom errors.\n\nKey Concept: Always provide meaningful error messages.",
+    "inputDescription": "No input.",
+    "outputDescription": "Error handling code with try/catch.",
+    "examples": [
+      {
+        "input": "",
+        "output": "try {\n  const data = JSON.parse(input);\n} catch (e) {\n  console.error('Invalid JSON:', e.message);\n}",
+        "explanation": "Error handling pattern."
+      }
+    ],
+    "constraints": [
+      "Must use try/catch"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Error Handling */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Error Handling\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Error Handling\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Error Handling\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "error handling present"
+      }
+    ],
+    "solvedPercentage": 50,
+    "order": 34
+  },
+  {
+    "day": 35,
+    "title": "Closures",
+    "slug": "web-js-closures",
+    "difficulty": "hard",
+    "topics": [
+      "JavaScript",
+      "closures",
+      "scope"
+    ],
+    "folder": "javascript",
+    "description": "Understand and use closures for data privacy and factory functions.",
+    "tutorial": "Closures allow functions to access variables from their outer scope.\n\nKey Concept: Closures are used for data privacy, partial application, and more.",
+    "inputDescription": "No input.",
+    "outputDescription": "A closure example like a counter or private state.",
+    "examples": [
+      {
+        "input": "",
+        "output": "function createCounter() {\n  let count = 0;\n  return {\n    increment: () => ++count,\n    getCount: () => count\n  };\n}",
+        "explanation": "Closure for private state."
+      }
+    ],
+    "constraints": [
+      "Must demonstrate closure usage"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Closures */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Closures\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Closures\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Closures\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "closure implemented"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 35
+  },
+  {
+    "day": 36,
+    "title": "Prototypes and Classes",
+    "slug": "web-js-prototypes",
+    "difficulty": "hard",
+    "topics": [
+      "JavaScript",
+      "prototypes",
+      "classes"
+    ],
+    "folder": "javascript",
+    "description": "Create classes and understand the prototype chain.",
+    "tutorial": "ES6 classes are syntactic sugar over prototypes.\n\nKey Concept: Prototypes allow method inheritance.",
+    "inputDescription": "No input.",
+    "outputDescription": "A class with methods and inheritance.",
+    "examples": [
+      {
+        "input": "",
+        "output": "class Animal {\n  constructor(name) { this.name = name; }\n  speak() { return `${this.name} speaks`; }\n}\nclass Dog extends Animal {\n  speak() { return `${this.name} barks`; }\n}",
+        "explanation": "Class inheritance."
+      }
+    ],
+    "constraints": [
+      "Must use ES6 class syntax"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Prototypes and Classes */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Prototypes and Classes\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Prototypes and Classes\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Prototypes and Classes\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "classes created"
+      }
+    ],
+    "solvedPercentage": 38,
+    "order": 36
+  },
+  {
+    "day": 37,
+    "title": "React Components",
+    "slug": "web-react-components",
+    "difficulty": "easy",
+    "topics": [
+      "React",
+      "components",
+      "JSX"
+    ],
+    "folder": "react",
+    "description": "Create your first React component using JSX.",
+    "tutorial": "React components are functions that return JSX.\n\nKey Concept: Components must start with a capital letter.",
+    "inputDescription": "No input.",
+    "outputDescription": "A simple functional component.",
+    "examples": [
+      {
+        "input": "",
+        "output": "function Greeting() {\n  return <h1>Hello, World!</h1>;\n}",
+        "explanation": "Basic React component."
+      }
+    ],
+    "constraints": [
+      "Must be a functional component"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* React Components */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// React Components\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// React Components\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// React Components\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "component created"
+      }
+    ],
+    "solvedPercentage": 88,
+    "order": 37
+  },
+  {
+    "day": 38,
+    "title": "JSX Expressions",
+    "slug": "web-react-jsx",
+    "difficulty": "easy",
+    "topics": [
+      "React",
+      "JSX",
+      "expressions"
+    ],
+    "folder": "react",
+    "description": "Embed JavaScript expressions in JSX.",
+    "tutorial": "Use curly braces {} to embed JS expressions in JSX.\n\nKey Concept: JSX is just syntactic sugar for function calls.",
+    "inputDescription": "No input.",
+    "outputDescription": "JSX with embedded expressions.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const name = 'Alice';\nreturn <h1>Hello, {name}!</h1>;",
+        "explanation": "JSX expression usage."
+      }
+    ],
+    "constraints": [
+      "Must use JSX expressions"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* JSX Expressions */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// JSX Expressions\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// JSX Expressions\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// JSX Expressions\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "expressions used"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 38
+  },
+  {
+    "day": 39,
+    "title": "Props",
+    "slug": "web-react-props",
+    "difficulty": "easy",
+    "topics": [
+      "React",
+      "props"
+    ],
+    "folder": "react",
+    "description": "Pass data to components using props.",
+    "tutorial": "Props are arguments passed to components as an object.\n\nKey Concept: Props are read-only; never modify them directly.",
+    "inputDescription": "No input.",
+    "outputDescription": "Components receiving and using props.",
+    "examples": [
+      {
+        "input": "",
+        "output": "function UserCard({ name, age }) {\n  return <div><h2>{name}</h2><p>Age: {age}</p></div>;\n}\n<UserCard name='Alice' age={25} />",
+        "explanation": "Props usage."
+      }
+    ],
+    "constraints": [
+      "Must use props"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Props */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Props\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Props\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Props\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "props used"
+      }
+    ],
+    "solvedPercentage": 82,
+    "order": 39
+  },
+  {
+    "day": 40,
+    "title": "useState Hook",
+    "slug": "web-react-usestate",
+    "difficulty": "medium",
+    "topics": [
+      "React",
+      "hooks",
+      "useState"
+    ],
+    "folder": "react",
+    "description": "Manage component state with the useState hook.",
+    "tutorial": "useState returns [state, setState] to manage local state.\n\nKey Concept: State updates trigger re-renders.",
+    "inputDescription": "No input.",
+    "outputDescription": "A counter component using useState.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const [count, setCount] = useState(0);\nreturn (\n  <div>\n    <p>{count}</p>\n    <button onClick={() => setCount(c => c + 1)}>Add</button>\n  </div>\n);",
+        "explanation": "useState example."
+      }
+    ],
+    "constraints": [
+      "Must use useState"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* useState Hook */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// useState Hook\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// useState Hook\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// useState Hook\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "useState used"
+      }
+    ],
+    "solvedPercentage": 72,
+    "order": 40
+  },
+  {
+    "day": 41,
+    "title": "useEffect Hook",
+    "slug": "web-react-useeffect",
+    "difficulty": "medium",
+    "topics": [
+      "React",
+      "hooks",
+      "useEffect"
+    ],
+    "folder": "react",
+    "description": "Handle side effects with useEffect.",
+    "tutorial": "useEffect runs after render and can return a cleanup function.\n\nKey Concept: Dependency array controls when the effect runs.",
+    "inputDescription": "No input.",
+    "outputDescription": "An effect that runs on mount and cleanup.",
+    "examples": [
+      {
+        "input": "",
+        "output": "useEffect(() => {\n  document.title = `Count: ${count}`;\n  return () => { document.title = 'App'; };\n}, [count]);",
+        "explanation": "useEffect with cleanup."
+      }
+    ],
+    "constraints": [
+      "Must use useEffect"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* useEffect Hook */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// useEffect Hook\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// useEffect Hook\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// useEffect Hook\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "useEffect used"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 41
+  },
+  {
+    "day": 42,
+    "title": "Component Lifecycle",
+    "slug": "web-react-lifecycle",
+    "difficulty": "medium",
+    "topics": [
+      "React",
+      "lifecycle",
+      "useEffect"
+    ],
+    "folder": "react",
+    "description": "Understand mounting, updating, and unmounting phases.",
+    "tutorial": "useEffect replaces lifecycle methods like componentDidMount.\n\nKey Concept: Cleanup functions run on unmount.",
+    "inputDescription": "No input.",
+    "outputDescription": "Effects that demonstrate lifecycle phases.",
+    "examples": [
+      {
+        "input": "",
+        "output": "useEffect(() => {\n  console.log('Mounted');\n  return () => console.log('Unmounted');\n}, []);",
+        "explanation": "Lifecycle phases via useEffect."
+      }
+    ],
+    "constraints": [
+      "Must demonstrate at least 2 lifecycle phases"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Component Lifecycle */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Component Lifecycle\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Component Lifecycle\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Component Lifecycle\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "lifecycle shown"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 42
+  },
+  {
+    "day": 43,
+    "title": "useContext Hook",
+    "slug": "web-react-usecontext",
+    "difficulty": "medium",
+    "topics": [
+      "React",
+      "hooks",
+      "useContext",
+      "context"
+    ],
+    "folder": "react",
+    "description": "Share state across components with Context API.",
+    "tutorial": "Context provides a way to pass data without prop drilling.\n\nKey Concept: Create context with createContext and provide it at a parent level.",
+    "inputDescription": "No input.",
+    "outputDescription": "A theme context shared across components.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const ThemeContext = createContext('light');\nfunction App() {\n  return (\n    <ThemeContext.Provider value='dark'>\n      <Child />\n    </ThemeContext.Provider>\n  );\n}\nfunction Child() {\n  const theme = useContext(ThemeContext);\n}",
+        "explanation": "Context API usage."
+      }
+    ],
+    "constraints": [
+      "Must use createContext and useContext"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* useContext Hook */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// useContext Hook\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// useContext Hook\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// useContext Hook\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "context implemented"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 43
+  },
+  {
+    "day": 44,
+    "title": "Custom Hooks",
+    "slug": "web-react-custom-hooks",
+    "difficulty": "hard",
+    "topics": [
+      "React",
+      "hooks",
+      "custom-hooks"
+    ],
+    "folder": "react",
+    "description": "Extract reusable logic into custom hooks.",
+    "tutorial": "Custom hooks are functions that use other hooks.\n\nKey Concept: Custom hooks must start with 'use'.",
+    "inputDescription": "No input.",
+    "outputDescription": "A custom hook like useLocalStorage or useFetch.",
+    "examples": [
+      {
+        "input": "",
+        "output": "function useLocalStorage(key, initial) {\n  const [value, setValue] = useState(() => {\n    return localStorage.getItem(key) || initial;\n  });\n  useEffect(() => {\n    localStorage.setItem(key, value);\n  }, [key, value]);\n  return [value, setValue];\n}",
+        "explanation": "Custom hook pattern."
+      }
+    ],
+    "constraints": [
+      "Must create a custom hook"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Custom Hooks */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Custom Hooks\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Custom Hooks\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Custom Hooks\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "custom hook created"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 44
+  },
+  {
+    "day": 45,
+    "title": "React Router",
+    "slug": "web-react-router",
+    "difficulty": "medium",
+    "topics": [
+      "React",
+      "routing",
+      "react-router"
+    ],
+    "folder": "react",
+    "description": "Add client-side routing with React Router.",
+    "tutorial": "React Router provides Routes, Route, Link for navigation.\n\nKey Concept: Routes map URL paths to components.",
+    "inputDescription": "No input.",
+    "outputDescription": "A multi-page app with routing.",
+    "examples": [
+      {
+        "input": "",
+        "output": "<Routes>\n  <Route path='/' element={<Home />} />\n  <Route path='/about' element={<About />} />\n</Routes>\n<Link to='/about'>About</Link>",
+        "explanation": "React Router setup."
+      }
+    ],
+    "constraints": [
+      "Must use React Router"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* React Router */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// React Router\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// React Router\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// React Router\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "routing added"
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 45
+  },
+  {
+    "day": 46,
+    "title": "Forms in React",
+    "slug": "web-react-forms",
+    "difficulty": "medium",
+    "topics": [
+      "React",
+      "forms",
+      "controlled"
+    ],
+    "folder": "react",
+    "description": "Build controlled forms with React state.",
+    "tutorial": "Controlled forms bind input values to state.\n\nKey Concept: Use onChange to update state on every keystroke.",
+    "inputDescription": "No input.",
+    "outputDescription": "A controlled form with validation.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const [email, setEmail] = useState('');\nreturn (\n  <form onSubmit={handleSubmit}>\n    <input value={email} onChange={e => setEmail(e.target.value)} />\n    <button type='submit'>Submit</button>\n  </form>\n);",
+        "explanation": "Controlled form pattern."
+      }
+    ],
+    "constraints": [
+      "Must use controlled components"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Forms in React */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Forms in React\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Forms in React\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Forms in React\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "form built"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 46
+  },
+  {
+    "day": 47,
+    "title": "API Integration in React",
+    "slug": "web-react-api",
+    "difficulty": "hard",
+    "topics": [
+      "React",
+      "API",
+      "fetch",
+      "loading"
+    ],
+    "folder": "react",
+    "description": "Fetch and display data from an API with loading states.",
+    "tutorial": "Combine useEffect and fetch to load data on mount.\n\nKey Concept: Always handle loading and error states.",
+    "inputDescription": "No input.",
+    "outputDescription": "A component that fetches and displays API data.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const [data, setData] = useState(null);\nconst [loading, setLoading] = useState(true);\nuseEffect(() => {\n  fetch('/api/data')\n    .then(res => res.json())\n    .then(setData)\n    .finally(() => setLoading(false));\n}, []);",
+        "explanation": "API data fetching pattern."
+      }
+    ],
+    "constraints": [
+      "Must handle loading and error states"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* API Integration in React */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// API Integration in React\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// API Integration in React\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// API Integration in React\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "api integration done"
+      }
+    ],
+    "solvedPercentage": 38,
+    "order": 47
+  },
+  {
+    "day": 48,
+    "title": "React Performance",
+    "slug": "web-react-performance",
+    "difficulty": "hard",
+    "topics": [
+      "React",
+      "performance",
+      "memo",
+      "useMemo"
+    ],
+    "folder": "react",
+    "description": "Optimize React performance with memo and useMemo.",
+    "tutorial": "React.memo and useMemo prevent unnecessary re-renders.\n\nKey Concept: Only optimize when you have a measured performance issue.",
+    "inputDescription": "No input.",
+    "outputDescription": "Optimized components using memo and useMemo.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const MemoizedChild = React.memo(Child);\nconst expensiveValue = useMemo(() => compute(data), [data]);",
+        "explanation": "Performance optimization patterns."
+      }
+    ],
+    "constraints": [
+      "Must use at least one optimization technique"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* React Performance */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// React Performance\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// React Performance\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// React Performance\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "performance optimized"
+      }
+    ],
+    "solvedPercentage": 32,
+    "order": 48
+  },
+  {
+    "day": 49,
+    "title": "TypeScript Basics",
+    "slug": "web-ts-basics",
+    "difficulty": "easy",
+    "topics": [
+      "TypeScript",
+      "types",
+      "basics"
+    ],
+    "folder": "typescript",
+    "description": "Declare variables with explicit types in TypeScript.",
+    "tutorial": "TypeScript adds static types to JavaScript.\n\nKey Concept: Use : to annotate types for variables and function parameters.",
+    "inputDescription": "No input.",
+    "outputDescription": "Typed variables and function signatures.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const name: string = 'Alice';\nconst age: number = 25;\nfunction greet(name: string): string {\n  return `Hello, ${name}`;\n}",
+        "explanation": "Basic TypeScript types."
+      }
+    ],
+    "constraints": [
+      "Must use explicit type annotations"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* TypeScript Basics */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// TypeScript Basics\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// TypeScript Basics\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// TypeScript Basics\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "types added"
+      }
+    ],
+    "solvedPercentage": 82,
+    "order": 49
+  },
+  {
+    "day": 50,
+    "title": "Interfaces",
+    "slug": "web-ts-interfaces",
+    "difficulty": "easy",
+    "topics": [
+      "TypeScript",
+      "interfaces"
+    ],
+    "folder": "typescript",
+    "description": "Define object shapes using interfaces.",
+    "tutorial": "Interfaces describe the structure of objects.\n\nKey Concept: Interfaces can be extended and are open-ended.",
+    "inputDescription": "No input.",
+    "outputDescription": "Interfaces for user and product objects.",
+    "examples": [
+      {
+        "input": "",
+        "output": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\nconst user: User = { name: 'Alice', age: 25 };",
+        "explanation": "Interface definition."
+      }
+    ],
+    "constraints": [
+      "Must define at least one interface"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Interfaces */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Interfaces\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Interfaces\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Interfaces\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "interfaces defined"
+      }
+    ],
+    "solvedPercentage": 78,
+    "order": 50
+  },
+  {
+    "day": 51,
+    "title": "Generics",
+    "slug": "web-ts-generics",
+    "difficulty": "hard",
+    "topics": [
+      "TypeScript",
+      "generics"
+    ],
+    "folder": "typescript",
+    "description": "Write reusable, type-safe code with generics.",
+    "tutorial": "Generics allow you to parameterize types.\n\nKey Concept: Use <T> to create type parameters.",
+    "inputDescription": "No input.",
+    "outputDescription": "A generic function and interface.",
+    "examples": [
+      {
+        "input": "",
+        "output": "function identity<T>(arg: T): T {\n  return arg;\n}\ninterface ApiResponse<T> {\n  data: T;\n  status: number;\n}",
+        "explanation": "Generic types."
+      }
+    ],
+    "constraints": [
+      "Must use generics"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Generics */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Generics\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Generics\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Generics\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "generics used"
+      }
+    ],
+    "solvedPercentage": 38,
+    "order": 51
+  },
+  {
+    "day": 52,
+    "title": "Utility Types",
+    "slug": "web-ts-utility-types",
+    "difficulty": "medium",
+    "topics": [
+      "TypeScript",
+      "utility-types"
+    ],
+    "folder": "typescript",
+    "description": "Use built-in utility types like Partial, Required, and Pick.",
+    "tutorial": "Utility types transform existing types.\n\nKey Concept: Partial<T> makes all properties optional.",
+    "inputDescription": "No input.",
+    "outputDescription": "Types transformed with utility types.",
+    "examples": [
+      {
+        "input": "",
+        "output": "type UserUpdate = Partial<User>;\ntype UserName = Pick<User, 'name' | 'email'>;\ntype ReadonlyUser = Readonly<User>;",
+        "explanation": "Utility types usage."
+      }
+    ],
+    "constraints": [
+      "Must use at least 2 utility types"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Utility Types */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Utility Types\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Utility Types\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Utility Types\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "utility types used"
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 52
+  },
+  {
+    "day": 53,
+    "title": "TypeScript with React",
+    "slug": "web-ts-react",
+    "difficulty": "medium",
+    "topics": [
+      "TypeScript",
+      "React",
+      "components"
+    ],
+    "folder": "typescript",
+    "description": "Type React components with TypeScript.",
+    "tutorial": "Type props using interfaces and use React.FC or function components.\n\nKey Concept: Always type props in React components.",
+    "inputDescription": "No input.",
+    "outputDescription": "A typed React component.",
+    "examples": [
+      {
+        "input": "",
+        "output": "interface Props {\n  name: string;\n  age: number;\n}\nfunction UserCard({ name, age }: Props) {\n  return <div><h2>{name}</h2><p>{age}</p></div>;\n}",
+        "explanation": "Typed React component."
+      }
+    ],
+    "constraints": [
+      "Must type component props"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* TypeScript with React */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// TypeScript with React\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// TypeScript with React\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// TypeScript with React\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "component typed"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 53
+  },
+  {
+    "day": 54,
+    "title": "Type Guards and Discriminated Unions",
+    "slug": "web-ts-type-guards",
+    "difficulty": "hard",
+    "topics": [
+      "TypeScript",
+      "type-guards",
+      "unions"
+    ],
+    "folder": "typescript",
+    "description": "Narrow types using type guards and discriminated unions.",
+    "tutorial": "Type guards like typeof and instanceof narrow types at runtime.\n\nKey Concept: Discriminated unions use a common property to distinguish types.",
+    "inputDescription": "No input.",
+    "outputDescription": "A discriminated union with type guard handling.",
+    "examples": [
+      {
+        "input": "",
+        "output": "type Result =\n  | { status: 'success'; data: string }\n  | { status: 'error'; message: string };\n\nfunction handle(result: Result) {\n  if (result.status === 'success') {\n    console.log(result.data);\n  } else {\n    console.log(result.message);\n  }\n}",
+        "explanation": "Discriminated union with type guard."
+      }
+    ],
+    "constraints": [
+      "Must use discriminated union"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Type Guards and Discriminated Unions */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Type Guards and Discriminated Unions\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Type Guards and Discriminated Unions\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Type Guards and Discriminated Unions\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "type guards implemented"
+      }
+    ],
+    "solvedPercentage": 30,
+    "order": 54
+  },
+  {
+    "day": 55,
+    "title": "TypeScript Modules and Declaration Files",
+    "slug": "web-ts-modules",
+    "difficulty": "medium",
+    "topics": [
+      "TypeScript",
+      "modules",
+      "declarations"
+    ],
+    "folder": "typescript",
+    "description": "Organize code with modules and create declaration files.",
+    "tutorial": "Modules export and import types. .d.ts files declare types for JS.\n\nKey Concept: Declaration files (.d.ts) provide types for external libraries.",
+    "inputDescription": "No input.",
+    "outputDescription": "A module with exports and a declaration file.",
+    "examples": [
+      {
+        "input": "",
+        "output": "// types.d.ts\ndeclare module 'my-lib' {\n  export function doSomething(x: string): void;\n}\n\n// utils.ts\nexport interface Config {\n  debug: boolean;\n}",
+        "explanation": "Modules and declarations."
+      }
+    ],
+    "constraints": [
+      "Must use module exports"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* TypeScript Modules and Declaration Files */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// TypeScript Modules and Declaration Files\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// TypeScript Modules and Declaration Files\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// TypeScript Modules and Declaration Files\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "modules created"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 55
+  },
+  {
+    "day": 56,
+    "title": "Node.js Basics",
+    "slug": "web-fullstack-node",
+    "difficulty": "medium",
+    "topics": [
+      "Node.js",
+      "backend",
+      "basics"
+    ],
+    "folder": "fullstack",
+    "description": "Create a basic Node.js server and understand the event loop.",
+    "tutorial": "Node.js uses an event-driven, non-blocking I/O model.\n\nKey Concept: Modules like 'http' and 'fs' provide core functionality.",
+    "inputDescription": "No input.",
+    "outputDescription": "A simple HTTP server.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const http = require('http');\nconst server = http.createServer((req, res) => {\n  res.writeHead(200, {'Content-Type': 'text/plain'});\n  res.end('Hello World');\n});\nserver.listen(3000);",
+        "explanation": "Basic Node.js server."
+      }
+    ],
+    "constraints": [
+      "Must use Node.js"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Node.js Basics */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Node.js Basics\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Node.js Basics\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Node.js Basics\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "server created"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 56
+  },
+  {
+    "day": 57,
+    "title": "Express.js Introduction",
+    "slug": "web-fullstack-express",
+    "difficulty": "medium",
+    "topics": [
+      "Express",
+      "routing",
+      "middleware"
+    ],
+    "folder": "fullstack",
+    "description": "Build a web server with Express.js and middleware.",
+    "tutorial": "Express simplifies HTTP server creation with routing and middleware.\n\nKey Concept: Middleware functions have access to req, res, and next.",
+    "inputDescription": "No input.",
+    "outputDescription": "An Express server with routes and middleware.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const express = require('express');\nconst app = express();\napp.use(express.json());\napp.get('/', (req, res) => res.json({ message: 'Hello' }));\napp.listen(3000);",
+        "explanation": "Express server setup."
+      }
+    ],
+    "constraints": [
+      "Must use Express"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Express.js Introduction */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Express.js Introduction\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Express.js Introduction\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Express.js Introduction\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "express server created"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 57
+  },
+  {
+    "day": 58,
+    "title": "REST API Design",
+    "slug": "web-fullstack-rest",
+    "difficulty": "medium",
+    "topics": [
+      "REST",
+      "API",
+      "CRUD"
+    ],
+    "folder": "fullstack",
+    "description": "Design and implement a RESTful API with CRUD operations.",
+    "tutorial": "REST APIs use HTTP methods: GET, POST, PUT, DELETE.\n\nKey Concept: Resources are identified by URLs and use standard HTTP verbs.",
+    "inputDescription": "No input.",
+    "outputDescription": "A REST API with all CRUD endpoints.",
+    "examples": [
+      {
+        "input": "",
+        "output": "app.get('/api/users', getUsers);\napp.post('/api/users', createUser);\napp.put('/api/users/:id', updateUser);\napp.delete('/api/users/:id', deleteUser);",
+        "explanation": "REST API endpoints."
+      }
+    ],
+    "constraints": [
+      "Must implement all CRUD operations"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* REST API Design */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// REST API Design\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// REST API Design\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// REST API Design\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "rest api created"
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 58
+  },
+  {
+    "day": 59,
+    "title": "Database Basics",
+    "slug": "web-fullstack-database",
+    "difficulty": "hard",
+    "topics": [
+      "database",
+      "MongoDB",
+      "Mongoose"
+    ],
+    "folder": "fullstack",
+    "description": "Connect to a database and perform basic CRUD operations.",
+    "tutorial": "Mongoose provides a schema-based solution for MongoDB.\n\nKey Concept: Define schemas to structure your data.",
+    "inputDescription": "No input.",
+    "outputDescription": "Database connection and CRUD operations.",
+    "examples": [
+      {
+        "input": "",
+        "output": "const userSchema = new Schema({\n  name: String,\n  email: { type: String, required: true }\n});\nconst User = mongoose.model('User', userSchema);\nconst user = await User.create({ name: 'Alice', email: 'a@b.com' });",
+        "explanation": "Database operations."
+      }
+    ],
+    "constraints": [
+      "Must use a database ORM/ODM"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Database Basics */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Database Basics\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Database Basics\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Database Basics\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "database operations done"
+      }
+    ],
+    "solvedPercentage": 32,
+    "order": 59
+  },
+  {
+    "day": 60,
+    "title": "Deployment Basics",
+    "slug": "web-fullstack-deploy",
+    "difficulty": "hard",
+    "topics": [
+      "deployment",
+      "DevOps",
+      "hosting"
+    ],
+    "folder": "fullstack",
+    "description": "Prepare and deploy a web application to a hosting platform.",
+    "tutorial": "Deployment involves building, configuring, and hosting your app.\n\nKey Concept: Environment variables keep secrets out of your code.",
+    "inputDescription": "No input.",
+    "outputDescription": "Deployment configuration and environment setup.",
+    "examples": [
+      {
+        "input": "",
+        "output": "// .env\nPORT=3000\nDB_URI=mongodb://localhost/myapp\n\n// package.json scripts\n\"start\": \"node server.js\",\n\"build\": \"echo 'Build step'\"",
+        "explanation": "Deployment configuration."
+      }
+    ],
+    "constraints": [
+      "Must create deployment configuration"
+    ],
+    "starterCode": {
+      "html": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Solution</title>\n</head>\n<body>\n  <!-- Write your HTML here -->\n  <script>\n    // Write your JavaScript here\n  </script>\n</body>\n</html>\n",
+      "css": "/* Deployment Basics */\n/* This is a stylesheet. Select an element, then declare properties. */\n\nselector {\n  /* property: value; */\n}\n",
+      "javascript": "// Deployment Basics\n// Write your JavaScript here. Output appears in the preview console.\n\nfunction solve() {\n  // your code\n}\n\nsolve();\n",
+      "react": "import React from \"react\";\n\n// Deployment Basics\nexport default function App() {\n  return (\n    <div>\n      {/* your JSX */}\n    </div>\n  );\n}\n",
+      "typescript": "// Deployment Basics\n// Write your TypeScript here.\n\nexport function solve(): void {\n  // your code\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "deployment config created"
+      }
+    ],
+    "solvedPercentage": 28,
+    "order": 60
+  }
+]

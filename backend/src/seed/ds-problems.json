@@ -1,0 +1,2421 @@
+[
+  {
+    "day": 1,
+    "title": "Reverse an Array",
+    "slug": "ds-reverse-array",
+    "difficulty": "easy",
+    "topics": [
+      "arrays",
+      "two-pointers"
+    ],
+    "folder": "arrays",
+    "description": "Given an array of integers, return the array in reverse order.",
+    "tutorial": "Use two pointers - one at start, one at end. Swap elements and move pointers inward.\n\nKey Concept: Two pointers technique is O(n) time and O(1) space.",
+    "inputDescription": "First line: N (array size). Second line: N space-separated integers.",
+    "outputDescription": "The reversed array as space-separated integers.",
+    "examples": [
+      {
+        "input": "5\n1 2 3 4 5",
+        "output": "5 4 3 2 1",
+        "explanation": "Reverse the array."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5",
+      "-10^9 <= arr[i] <= 10^9"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N (array size). Second line: N space-separated integers.\n# Output: The reversed array as space-separated integers.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N (array size). Second line: N space-separated integers.\n// Output: The reversed array as space-separated integers.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N (array size). Second line: N space-separated integers.\n// Output: The reversed array as space-separated integers.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N (array size). Second line: N space-separated integers.\n// Output: The reversed array as space-separated integers.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N (array size). Second line: N space-separated integers.\n// Output: The reversed array as space-separated integers.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n1 2 3 4 5",
+        "expectedOutput": "5 4 3 2 1"
+      }
+    ],
+    "solvedPercentage": 90,
+    "order": 1
+  },
+  {
+    "day": 2,
+    "title": "Maximum Subarray Sum",
+    "slug": "ds-maximum-subarray",
+    "difficulty": "medium",
+    "topics": [
+      "arrays",
+      "dynamic-programming"
+    ],
+    "folder": "arrays",
+    "description": "Given an integer array, find the contiguous subarray with the largest sum and return that sum.",
+    "tutorial": "Use Kadane's algorithm. Track the current sum and maximum sum. If current sum drops below 0, reset it.\n\nKey Concept: Kadane's algorithm runs in O(n) time with O(1) space.",
+    "inputDescription": "First line: N (array size). Second line: N space-separated integers.",
+    "outputDescription": "The maximum subarray sum.",
+    "examples": [
+      {
+        "input": "6\n-2 1 -3 4 -1 2 1 -5 4",
+        "output": "6",
+        "explanation": "The subarray [4, -1, 2, 1] has the largest sum of 6."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5",
+      "-10^4 <= arr[i] <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N (array size). Second line: N space-separated integers.\n# Output: The maximum subarray sum.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N (array size). Second line: N space-separated integers.\n// Output: The maximum subarray sum.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N (array size). Second line: N space-separated integers.\n// Output: The maximum subarray sum.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N (array size). Second line: N space-separated integers.\n// Output: The maximum subarray sum.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N (array size). Second line: N space-separated integers.\n// Output: The maximum subarray sum.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "6\n-2 1 -3 4 -1 2 1 -5 4",
+        "expectedOutput": "6"
+      }
+    ],
+    "solvedPercentage": 65,
+    "order": 2
+  },
+  {
+    "day": 3,
+    "title": "Two Sum",
+    "slug": "ds-two-sum",
+    "difficulty": "easy",
+    "topics": [
+      "arrays",
+      "hash-table"
+    ],
+    "folder": "arrays",
+    "description": "Given an array of integers and a target, return indices of two numbers that add up to the target.",
+    "tutorial": "Use a hash map to store seen values and their indices. For each element, check if (target - current) exists in the map.\n\nKey Concept: Hash map lookups are O(1), making overall solution O(n).",
+    "inputDescription": "First line: N and target. Second line: N space-separated integers.",
+    "outputDescription": "Two space-separated indices (0-based).",
+    "examples": [
+      {
+        "input": "4 9\n2 7 11 15",
+        "output": "0 1",
+        "explanation": "arr[0] + arr[1] = 2 + 7 = 9"
+      }
+    ],
+    "constraints": [
+      "2 <= N <= 10^4",
+      "-10^9 <= arr[i] <= 10^9"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N and target. Second line: N space-separated integers.\n# Output: Two space-separated indices (0-based).\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N and target. Second line: N space-separated integers.\n// Output: Two space-separated indices (0-based).\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N and target. Second line: N space-separated integers.\n// Output: Two space-separated indices (0-based).\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N and target. Second line: N space-separated integers.\n// Output: Two space-separated indices (0-based).\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N and target. Second line: N space-separated integers.\n// Output: Two space-separated indices (0-based).\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4 9\n2 7 11 15",
+        "expectedOutput": "0 1"
+      }
+    ],
+    "solvedPercentage": 88,
+    "order": 3
+  },
+  {
+    "day": 4,
+    "title": "Rotate Array by K Steps",
+    "slug": "ds-rotate-array",
+    "difficulty": "easy",
+    "topics": [
+      "arrays"
+    ],
+    "folder": "arrays",
+    "description": "Given an array and an integer k, rotate the array to the right by k steps.",
+    "tutorial": "Reverse the entire array, then reverse first k elements, then reverse the rest.\n\nKey Concept: Three-reversal technique for O(n) time, O(1) space rotation.",
+    "inputDescription": "First line: N and k. Second line: N space-separated integers.",
+    "outputDescription": "The rotated array as space-separated integers.",
+    "examples": [
+      {
+        "input": "7 3\n1 2 3 4 5 6 7",
+        "output": "5 6 7 1 2 3 4",
+        "explanation": "Rotating [1,2,3,4,5,6,7] by 3 gives [5,6,7,1,2,3,4]."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5",
+      "0 <= k <= 10^9"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N and k. Second line: N space-separated integers.\n# Output: The rotated array as space-separated integers.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N and k. Second line: N space-separated integers.\n// Output: The rotated array as space-separated integers.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N and k. Second line: N space-separated integers.\n// Output: The rotated array as space-separated integers.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N and k. Second line: N space-separated integers.\n// Output: The rotated array as space-separated integers.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N and k. Second line: N space-separated integers.\n// Output: The rotated array as space-separated integers.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "7 3\n1 2 3 4 5 6 7",
+        "expectedOutput": "5 6 7 1 2 3 4"
+      }
+    ],
+    "solvedPercentage": 62,
+    "order": 4
+  },
+  {
+    "day": 5,
+    "title": "Merge Two Sorted Arrays",
+    "slug": "ds-merge-sorted-arrays",
+    "difficulty": "easy",
+    "topics": [
+      "arrays",
+      "two-pointers"
+    ],
+    "folder": "arrays",
+    "description": "Given two sorted arrays, merge them into a single sorted array.",
+    "tutorial": "Use two pointers, one for each array. Compare elements and append the smaller one to the result.\n\nKey Concept: Two-pointer merge is the core of merge sort's merge step.",
+    "inputDescription": "First line: N M (sizes). Second line: N integers. Third line: M integers.",
+    "outputDescription": "The merged sorted array.",
+    "examples": [
+      {
+        "input": "3 4\n1 3 5\n2 4 6 8",
+        "output": "1 2 3 4 5 6 8",
+        "explanation": "Merge two sorted arrays into one."
+      }
+    ],
+    "constraints": [
+      "0 <= N, M <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N M (sizes). Second line: N integers. Third line: M integers.\n# Output: The merged sorted array.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N M (sizes). Second line: N integers. Third line: M integers.\n// Output: The merged sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N M (sizes). Second line: N integers. Third line: M integers.\n// Output: The merged sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N M (sizes). Second line: N integers. Third line: M integers.\n// Output: The merged sorted array.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N M (sizes). Second line: N integers. Third line: M integers.\n// Output: The merged sorted array.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3 4\n1 3 5\n2 4 6 8",
+        "expectedOutput": "1 2 3 4 5 6 8"
+      }
+    ],
+    "solvedPercentage": 78,
+    "order": 5
+  },
+  {
+    "day": 6,
+    "title": "Dutch National Flag Problem",
+    "slug": "ds-dutch-national-flag",
+    "difficulty": "easy",
+    "topics": [
+      "arrays",
+      "three-pointers"
+    ],
+    "folder": "arrays",
+    "description": "Given an array containing only 0s, 1s, and 2s, sort it in-place in a single pass.",
+    "tutorial": "Use three pointers: low, mid, high. Swap elements to maintain the invariant.\n\nKey Concept: Three-way partitioning for O(n) time, O(1) space sorting.",
+    "inputDescription": "First line: N. Second line: N integers (each 0, 1, or 2).",
+    "outputDescription": "The sorted array.",
+    "examples": [
+      {
+        "input": "6\n2 0 1 2 1 0",
+        "output": "0 0 1 1 2 2",
+        "explanation": "Sort all 0s, then 1s, then 2s."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N integers (each 0, 1, or 2).\n# Output: The sorted array.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N integers (each 0, 1, or 2).\n// Output: The sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N integers (each 0, 1, or 2).\n// Output: The sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N integers (each 0, 1, or 2).\n// Output: The sorted array.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N integers (each 0, 1, or 2).\n// Output: The sorted array.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "6\n2 0 1 2 1 0",
+        "expectedOutput": "0 0 1 1 2 2"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 6
+  },
+  {
+    "day": 7,
+    "title": "Product of Array Except Self",
+    "slug": "ds-product-except-self",
+    "difficulty": "medium",
+    "topics": [
+      "arrays",
+      "prefix-sum"
+    ],
+    "folder": "arrays",
+    "description": "Given an array, return an array where each element is the product of all other elements without using division.",
+    "tutorial": "Compute prefix products (left to right) and suffix products (right to left). Multiply them for each index.\n\nKey Concept: Prefix and suffix product arrays eliminate the need for division.",
+    "inputDescription": "First line: N. Second line: N space-separated integers.",
+    "outputDescription": "N space-separated integers.",
+    "examples": [
+      {
+        "input": "4\n1 2 3 4",
+        "output": "24 12 8 6",
+        "explanation": "Each position is product of all other elements."
+      }
+    ],
+    "constraints": [
+      "2 <= N <= 10^5",
+      "No division allowed"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N space-separated integers.\n# Output: N space-separated integers.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N space-separated integers.\n// Output: N space-separated integers.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N space-separated integers.\n// Output: N space-separated integers.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N space-separated integers.\n// Output: N space-separated integers.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N space-separated integers.\n// Output: N space-separated integers.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n1 2 3 4",
+        "expectedOutput": "24 12 8 6"
+      }
+    ],
+    "solvedPercentage": 60,
+    "order": 7
+  },
+  {
+    "day": 8,
+    "title": "Trapping Rain Water",
+    "slug": "ds-trapping-rain-water",
+    "difficulty": "medium",
+    "topics": [
+      "arrays",
+      "two-pointers",
+      "stack"
+    ],
+    "folder": "arrays",
+    "description": "Given n non-negative integers representing an elevation map, compute how much water it can trap after raining.",
+    "tutorial": "Use two pointers tracking left and right max heights. Water at each position is min(leftMax, rightMax) - height[i].\n\nKey Concept: Two-pointer approach achieves O(n) time and O(1) space.",
+    "inputDescription": "First line: N. Second line: N non-negative integers.",
+    "outputDescription": "Total units of trapped water.",
+    "examples": [
+      {
+        "input": "12\n0 1 0 2 1 0 1 3 2 1 2 1",
+        "output": "6",
+        "explanation": "Water is trapped at indices 1,3,5,6 (total 6 units)."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 2*10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N non-negative integers.\n# Output: Total units of trapped water.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Total units of trapped water.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Total units of trapped water.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Total units of trapped water.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Total units of trapped water.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "12\n0 1 0 2 1 0 1 3 2 1 2 1",
+        "expectedOutput": "6"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 8
+  },
+  {
+    "day": 9,
+    "title": "Spiral Matrix",
+    "slug": "ds-spiral-matrix",
+    "difficulty": "easy",
+    "topics": [
+      "arrays",
+      "matrix"
+    ],
+    "folder": "arrays",
+    "description": "Given an m x n matrix, return all elements in spiral order.",
+    "tutorial": "Use four boundaries (top, bottom, left, right) and shrink them after traversing each row/column.\n\nKey Concept: Boundary simulation with O(m*n) time and O(1) extra space.",
+    "inputDescription": "First line: m n. Next m lines: n integers each.",
+    "outputDescription": "Elements in spiral order as space-separated integers.",
+    "examples": [
+      {
+        "input": "3 4\n1 2 3 4\n5 6 7 8\n9 10 11 12",
+        "output": "1 2 3 4 8 12 11 10 9 5 6 7",
+        "explanation": "Traverse in spiral: right, down, left, up, repeat."
+      }
+    ],
+    "constraints": [
+      "1 <= m, n <= 10"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: m n. Next m lines: n integers each.\n# Output: Elements in spiral order as space-separated integers.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: m n. Next m lines: n integers each.\n// Output: Elements in spiral order as space-separated integers.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: m n. Next m lines: n integers each.\n// Output: Elements in spiral order as space-separated integers.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: m n. Next m lines: n integers each.\n// Output: Elements in spiral order as space-separated integers.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: m n. Next m lines: n integers each.\n// Output: Elements in spiral order as space-separated integers.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3 4\n1 2 3 4\n5 6 7 8\n9 10 11 12",
+        "expectedOutput": "1 2 3 4 8 12 11 10 9 5 6 7"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 9
+  },
+  {
+    "day": 10,
+    "title": "Sliding Window Maximum",
+    "slug": "ds-sliding-window-max",
+    "difficulty": "medium",
+    "topics": [
+      "arrays",
+      "deque",
+      "sliding-window"
+    ],
+    "folder": "arrays",
+    "description": "Given an array and window size k, return the maximum element in each sliding window of size k.",
+    "tutorial": "Use a deque storing indices. Remove indices outside the window and smaller elements from the back.\n\nKey Concept: Monotonic deque gives O(n) amortized time.",
+    "inputDescription": "First line: N k. Second line: N space-separated integers.",
+    "outputDescription": "Maximum for each window as space-separated integers.",
+    "examples": [
+      {
+        "input": "8 3\n1 3 -1 -3 5 3 6 7",
+        "output": "3 3 5 5 6 7",
+        "explanation": "Windows: [1,3,-1]max=3, [3,-1,-3]max=3, [-1,-3,5]max=5, etc."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N k. Second line: N space-separated integers.\n# Output: Maximum for each window as space-separated integers.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N k. Second line: N space-separated integers.\n// Output: Maximum for each window as space-separated integers.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N k. Second line: N space-separated integers.\n// Output: Maximum for each window as space-separated integers.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N k. Second line: N space-separated integers.\n// Output: Maximum for each window as space-separated integers.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N k. Second line: N space-separated integers.\n// Output: Maximum for each window as space-separated integers.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "8 3\n1 3 -1 -3 5 3 6 7",
+        "expectedOutput": "3 3 5 5 6 7"
+      }
+    ],
+    "solvedPercentage": 38,
+    "order": 10
+  },
+  {
+    "day": 11,
+    "title": "Reverse a Linked List",
+    "slug": "ds-reverse-linked-list",
+    "difficulty": "easy",
+    "topics": [
+      "linked-lists"
+    ],
+    "folder": "linked-lists",
+    "description": "Given the head of a singly linked list, reverse it and return the new head.",
+    "tutorial": "Use three pointers: prev, current, next. Iterate and reverse each node's pointer.\n\nKey Concept: Iterative reversal with O(n) time and O(1) space.",
+    "inputDescription": "First line: N (number of nodes). Second line: N space-separated values.",
+    "outputDescription": "Values of the reversed linked list.",
+    "examples": [
+      {
+        "input": "5\n1 2 3 4 5",
+        "output": "5 4 3 2 1",
+        "explanation": "Reverse 1->2->3->4->5 to 5->4->3->2->1."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N (number of nodes). Second line: N space-separated values.\n# Output: Values of the reversed linked list.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N (number of nodes). Second line: N space-separated values.\n// Output: Values of the reversed linked list.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N (number of nodes). Second line: N space-separated values.\n// Output: Values of the reversed linked list.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N (number of nodes). Second line: N space-separated values.\n// Output: Values of the reversed linked list.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N (number of nodes). Second line: N space-separated values.\n// Output: Values of the reversed linked list.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n1 2 3 4 5",
+        "expectedOutput": "5 4 3 2 1"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 11
+  },
+  {
+    "day": 12,
+    "title": "Detect Cycle in Linked List",
+    "slug": "ds-detect-cycle",
+    "difficulty": "easy",
+    "topics": [
+      "linked-lists",
+      "two-pointers"
+    ],
+    "folder": "linked-lists",
+    "description": "Given the head of a linked list, determine if it has a cycle.",
+    "tutorial": "Use Floyd's cycle detection (tortoise and hare). If slow and fast meet, there is a cycle.\n\nKey Concept: Floyd's algorithm uses O(1) space and O(n) time.",
+    "inputDescription": "First line: N (nodes), P (cycle start position, 0-based, -1 if none). Second line: N values.",
+    "outputDescription": "true if cycle exists, false otherwise.",
+    "examples": [
+      {
+        "input": "4 1\n3 2 0 -4",
+        "output": "true",
+        "explanation": "Node at index 2 connects back to index 1, forming a cycle."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N (nodes), P (cycle start position, 0-based, -1 if none). Second line: N values.\n# Output: true if cycle exists, false otherwise.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N (nodes), P (cycle start position, 0-based, -1 if none). Second line: N values.\n// Output: true if cycle exists, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N (nodes), P (cycle start position, 0-based, -1 if none). Second line: N values.\n// Output: true if cycle exists, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N (nodes), P (cycle start position, 0-based, -1 if none). Second line: N values.\n// Output: true if cycle exists, false otherwise.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N (nodes), P (cycle start position, 0-based, -1 if none). Second line: N values.\n// Output: true if cycle exists, false otherwise.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4 1\n3 2 0 -4",
+        "expectedOutput": "true"
+      }
+    ],
+    "solvedPercentage": 82,
+    "order": 12
+  },
+  {
+    "day": 13,
+    "title": "Merge Two Sorted Linked Lists",
+    "slug": "ds-merge-two-linked-lists",
+    "difficulty": "easy",
+    "topics": [
+      "linked-lists"
+    ],
+    "folder": "linked-lists",
+    "description": "Given two sorted linked lists, merge them into a single sorted linked list.",
+    "tutorial": "Use a dummy head. Compare current nodes from both lists, attach the smaller one.\n\nKey Concept: Merge procedure is the building block of merge sort.",
+    "inputDescription": "First line: N. Second line: N values for list 1. Third line: M. Fourth line: M values for list 2.",
+    "outputDescription": "Values of the merged sorted linked list.",
+    "examples": [
+      {
+        "input": "3\n1 3 5\n4\n2 4 6 8",
+        "output": "1 2 3 4 5 6 8",
+        "explanation": "Merge two sorted lists."
+      }
+    ],
+    "constraints": [
+      "0 <= N, M <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N values for list 1. Third line: M. Fourth line: M values for list 2.\n# Output: Values of the merged sorted linked list.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N values for list 1. Third line: M. Fourth line: M values for list 2.\n// Output: Values of the merged sorted linked list.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N values for list 1. Third line: M. Fourth line: M values for list 2.\n// Output: Values of the merged sorted linked list.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N values for list 1. Third line: M. Fourth line: M values for list 2.\n// Output: Values of the merged sorted linked list.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N values for list 1. Third line: M. Fourth line: M values for list 2.\n// Output: Values of the merged sorted linked list.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n1 3 5\n4\n2 4 6 8",
+        "expectedOutput": "1 2 3 4 5 6 8"
+      }
+    ],
+    "solvedPercentage": 75,
+    "order": 13
+  },
+  {
+    "day": 14,
+    "title": "Remove Nth Node From End",
+    "slug": "ds-remove-nth-node",
+    "difficulty": "easy",
+    "topics": [
+      "linked-lists",
+      "two-pointers"
+    ],
+    "folder": "linked-lists",
+    "description": "Given a linked list, remove the nth node from the end and return the head.",
+    "tutorial": "Use two pointers. Advance the first pointer n steps, then move both until first reaches end.\n\nKey Concept: Two-pointer technique achieves single-pass O(n) removal.",
+    "inputDescription": "First line: N and n. Second line: N values.",
+    "outputDescription": "Values of the modified linked list.",
+    "examples": [
+      {
+        "input": "5 2\n1 2 3 4 5",
+        "output": "1 2 3 5",
+        "explanation": "Remove the 2nd node from end (node with value 4)."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^4",
+      "1 <= n <= N"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N and n. Second line: N values.\n# Output: Values of the modified linked list.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N and n. Second line: N values.\n// Output: Values of the modified linked list.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N and n. Second line: N values.\n// Output: Values of the modified linked list.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N and n. Second line: N values.\n// Output: Values of the modified linked list.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N and n. Second line: N values.\n// Output: Values of the modified linked list.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5 2\n1 2 3 4 5",
+        "expectedOutput": "1 2 3 5"
+      }
+    ],
+    "solvedPercentage": 65,
+    "order": 14
+  },
+  {
+    "day": 15,
+    "title": "Swap Nodes in Pairs",
+    "slug": "ds-swap-nodes-pairs",
+    "difficulty": "easy",
+    "topics": [
+      "linked-lists",
+      "recursion"
+    ],
+    "folder": "linked-lists",
+    "description": "Given a linked list, swap every two adjacent nodes and return the modified list.",
+    "tutorial": "Use a dummy head. For each pair, adjust pointers to swap the two nodes.\n\nKey Concept: Pointer manipulation with a dummy head simplifies edge cases.",
+    "inputDescription": "First line: N. Second line: N values.",
+    "outputDescription": "Values of the list after swapping pairs.",
+    "examples": [
+      {
+        "input": "4\n1 2 3 4",
+        "output": "2 1 4 3",
+        "explanation": "Swap (1,2) and (3,4)."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^3"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N values.\n# Output: Values of the list after swapping pairs.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N values.\n// Output: Values of the list after swapping pairs.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N values.\n// Output: Values of the list after swapping pairs.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N values.\n// Output: Values of the list after swapping pairs.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N values.\n// Output: Values of the list after swapping pairs.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n1 2 3 4",
+        "expectedOutput": "2 1 4 3"
+      }
+    ],
+    "solvedPercentage": 60,
+    "order": 15
+  },
+  {
+    "day": 16,
+    "title": "Copy List with Random Pointer",
+    "slug": "ds-copy-random-list",
+    "difficulty": "medium",
+    "topics": [
+      "linked-lists",
+      "hash-table"
+    ],
+    "folder": "linked-lists",
+    "description": "Given a linked list where each node has a random pointer, create a deep copy.",
+    "tutorial": "First pass: create copies and map originals to copies. Second pass: set next and random pointers from the map.\n\nKey Concept: Two-pass hash map approach ensures O(n) time and O(n) space.",
+    "inputDescription": "First line: N. Next N lines: value random_index (-1 for null).",
+    "outputDescription": "Values of the copied linked list.",
+    "examples": [
+      {
+        "input": "4\n7 -1\n13 0\n11 4\n10 2",
+        "output": "7 13 11 10",
+        "explanation": "Each node copied with same value and random pointer relationships."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^3"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Next N lines: value random_index (-1 for null).\n# Output: Values of the copied linked list.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Next N lines: value random_index (-1 for null).\n// Output: Values of the copied linked list.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Next N lines: value random_index (-1 for null).\n// Output: Values of the copied linked list.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Next N lines: value random_index (-1 for null).\n// Output: Values of the copied linked list.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Next N lines: value random_index (-1 for null).\n// Output: Values of the copied linked list.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n7 -1\n13 0\n11 4\n10 2",
+        "expectedOutput": "7 13 11 10"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 16
+  },
+  {
+    "day": 17,
+    "title": "Flatten a Multilevel Linked List",
+    "slug": "ds-flatten-multilevel-list",
+    "difficulty": "medium",
+    "topics": [
+      "linked-lists",
+      "stack"
+    ],
+    "folder": "linked-lists",
+    "description": "Given a linked list where nodes may have a child pointer to another list, flatten it into a single-level list.",
+    "tutorial": "Use a stack to track next nodes. When encountering a child, push next to stack and descend into child.\n\nKey Concept: Stack-based DFS for flattening with O(n) time.",
+    "inputDescription": "First line: N (total nodes). Next N lines: value child_index next_index.",
+    "outputDescription": "Values of the flattened list.",
+    "examples": [
+      {
+        "input": "6\n1 2 3\n2 3 4\n3 4 -1\n4 -1 5\n5 -1 6\n6 -1 -1",
+        "output": "1 2 3 4 5 6",
+        "explanation": "Flatten nested child lists into one."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N (total nodes). Next N lines: value child_index next_index.\n# Output: Values of the flattened list.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N (total nodes). Next N lines: value child_index next_index.\n// Output: Values of the flattened list.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N (total nodes). Next N lines: value child_index next_index.\n// Output: Values of the flattened list.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N (total nodes). Next N lines: value child_index next_index.\n// Output: Values of the flattened list.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N (total nodes). Next N lines: value child_index next_index.\n// Output: Values of the flattened list.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "6\n1 2 3\n2 3 4\n3 4 -1\n4 -1 5\n5 -1 6\n6 -1 -1",
+        "expectedOutput": "1 2 3 4 5 6"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 17
+  },
+  {
+    "day": 18,
+    "title": "LRU Cache",
+    "slug": "ds-lru-cache",
+    "difficulty": "hard",
+    "topics": [
+      "linked-lists",
+      "hash-table",
+      "design"
+    ],
+    "folder": "linked-lists",
+    "description": "Design a data structure that follows LRU cache constraints: get and put in O(1) time.",
+    "tutorial": "Combine a hash map (for O(1) lookup) with a doubly linked list (for O(1) eviction). Move accessed nodes to front.\n\nKey Concept: Hash map + doubly linked list is the classic LRU cache implementation.",
+    "inputDescription": "First line: capacity Q (number of operations). Next Q lines: operation (get key / put key value).",
+    "outputDescription": "For each get, output the value or -1.",
+    "examples": [
+      {
+        "input": "2 5\nput 1 2\nput 2 3\nget 1\nput 3 4\nget 2",
+        "output": "2\n-1",
+        "explanation": "get(1)=2, get(2)=-1 (evicted since capacity=2)"
+      }
+    ],
+    "constraints": [
+      "1 <= capacity <= 3000",
+      "0 <= key, value <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: capacity Q (number of operations). Next Q lines: operation (get key / put key value).\n# Output: For each get, output the value or -1.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: capacity Q (number of operations). Next Q lines: operation (get key / put key value).\n// Output: For each get, output the value or -1.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: capacity Q (number of operations). Next Q lines: operation (get key / put key value).\n// Output: For each get, output the value or -1.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: capacity Q (number of operations). Next Q lines: operation (get key / put key value).\n// Output: For each get, output the value or -1.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: capacity Q (number of operations). Next Q lines: operation (get key / put key value).\n// Output: For each get, output the value or -1.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "2 5\nput 1 2\nput 2 3\nget 1\nput 3 4\nget 2",
+        "expectedOutput": "2\n-1"
+      }
+    ],
+    "solvedPercentage": 30,
+    "order": 18
+  },
+  {
+    "day": 19,
+    "title": "Intersection of Two Linked Lists",
+    "slug": "ds-intersection-linked-lists",
+    "difficulty": "easy",
+    "topics": [
+      "linked-lists",
+      "two-pointers"
+    ],
+    "folder": "linked-lists",
+    "description": "Given two linked lists, find the node where they intersect. Return null if no intersection.",
+    "tutorial": "Use two pointers starting at each head. When a pointer reaches the end, redirect it to the other list's head.\n\nKey Concept: Two-pointer trick equalizes distances to intersection point.",
+    "inputDescription": "First line: N M K (sizes and intersection length). Second line: N values. Third line: M values.",
+    "outputDescription": "The intersection node value or -1.",
+    "examples": [
+      {
+        "input": "4 3 2\n1 2 3 4\n5 6 3 4",
+        "output": "3",
+        "explanation": "Lists intersect at node with value 3."
+      }
+    ],
+    "constraints": [
+      "0 <= N, M <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N M K (sizes and intersection length). Second line: N values. Third line: M values.\n# Output: The intersection node value or -1.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N M K (sizes and intersection length). Second line: N values. Third line: M values.\n// Output: The intersection node value or -1.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N M K (sizes and intersection length). Second line: N values. Third line: M values.\n// Output: The intersection node value or -1.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N M K (sizes and intersection length). Second line: N values. Third line: M values.\n// Output: The intersection node value or -1.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N M K (sizes and intersection length). Second line: N values. Third line: M values.\n// Output: The intersection node value or -1.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4 3 2\n1 2 3 4\n5 6 3 4",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 68,
+    "order": 19
+  },
+  {
+    "day": 20,
+    "title": "Palindrome Linked List",
+    "slug": "ds-palindrome-linked-list",
+    "difficulty": "easy",
+    "topics": [
+      "linked-lists",
+      "two-pointers"
+    ],
+    "folder": "linked-lists",
+    "description": "Given a linked list, check if it is a palindrome.",
+    "tutorial": "Find the middle with slow/fast pointers, reverse the second half, compare both halves.\n\nKey Concept: In-place reversal of half the list for O(1) extra space.",
+    "inputDescription": "First line: N. Second line: N values.",
+    "outputDescription": "true if palindrome, false otherwise.",
+    "examples": [
+      {
+        "input": "5\n1 2 3 2 1",
+        "output": "true",
+        "explanation": "1->2->3->2->1 reads same forwards and backwards."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N values.\n# Output: true if palindrome, false otherwise.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N values.\n// Output: true if palindrome, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N values.\n// Output: true if palindrome, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N values.\n// Output: true if palindrome, false otherwise.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N values.\n// Output: true if palindrome, false otherwise.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n1 2 3 2 1",
+        "expectedOutput": "true"
+      }
+    ],
+    "solvedPercentage": 72,
+    "order": 20
+  },
+  {
+    "day": 21,
+    "title": "Binary Tree Inorder Traversal",
+    "slug": "ds-binary-tree-inorder",
+    "difficulty": "easy",
+    "topics": [
+      "trees",
+      "binary-tree"
+    ],
+    "folder": "trees",
+    "description": "Given the root of a binary tree, return the inorder traversal of its nodes' values.",
+    "tutorial": "Inorder: left, root, right. Can be done recursively or iteratively with a stack.\n\nKey Concept: Inorder of BST gives sorted order.",
+    "inputDescription": "First line: N (number of nodes). Second line: N values (use null for empty).",
+    "outputDescription": "Values in inorder.",
+    "examples": [
+      {
+        "input": "3\n1 null 2 3",
+        "output": "1 3 2",
+        "explanation": "Tree: 1->right=2, 2->left=3. Inorder: 1,3,2."
+      }
+    ],
+    "constraints": [
+      "0 <= N <= 100"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N (number of nodes). Second line: N values (use null for empty).\n# Output: Values in inorder.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N (number of nodes). Second line: N values (use null for empty).\n// Output: Values in inorder.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N (number of nodes). Second line: N values (use null for empty).\n// Output: Values in inorder.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N (number of nodes). Second line: N values (use null for empty).\n// Output: Values in inorder.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N (number of nodes). Second line: N values (use null for empty).\n// Output: Values in inorder.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n1 null 2 3",
+        "expectedOutput": "1 3 2"
+      }
+    ],
+    "solvedPercentage": 88,
+    "order": 21
+  },
+  {
+    "day": 22,
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "ds-level-order-traversal",
+    "difficulty": "easy",
+    "topics": [
+      "trees",
+      "bfs",
+      "binary-tree"
+    ],
+    "folder": "trees",
+    "description": "Given the root of a binary tree, return the level order traversal (node values by level, left to right).",
+    "tutorial": "Use BFS with a queue. Process all nodes at current level before moving to next.\n\nKey Concept: BFS with queue naturally groups nodes by level.",
+    "inputDescription": "First line: N. Second line: N values (null for empty nodes).",
+    "outputDescription": "Level-by-level values.",
+    "examples": [
+      {
+        "input": "3\n3 9 20",
+        "output": "3\n9 20",
+        "explanation": "Level 0: [3], Level 1: [9,20]."
+      }
+    ],
+    "constraints": [
+      "0 <= N <= 2000"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N values (null for empty nodes).\n# Output: Level-by-level values.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N values (null for empty nodes).\n// Output: Level-by-level values.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N values (null for empty nodes).\n// Output: Level-by-level values.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N values (null for empty nodes).\n// Output: Level-by-level values.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N values (null for empty nodes).\n// Output: Level-by-level values.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n3 9 20",
+        "expectedOutput": "3\n9 20"
+      }
+    ],
+    "solvedPercentage": 78,
+    "order": 22
+  },
+  {
+    "day": 23,
+    "title": "Maximum Depth of Binary Tree",
+    "slug": "ds-max-depth",
+    "difficulty": "easy",
+    "topics": [
+      "trees",
+      "dfs",
+      "binary-tree"
+    ],
+    "folder": "trees",
+    "description": "Given the root of a binary tree, find its maximum depth (number of nodes along the longest path).",
+    "tutorial": "Recursively return 1 + max(depth(left), depth(right)). Base case: null node has depth 0.\n\nKey Concept: Simple recursion or iterative BFS for O(n) time.",
+    "inputDescription": "First line: N. Second line: N values.",
+    "outputDescription": "The maximum depth.",
+    "examples": [
+      {
+        "input": "3\n3 9 20",
+        "output": "3",
+        "explanation": "Longest path: 3->20->15 (depth 3)."
+      }
+    ],
+    "constraints": [
+      "0 <= N <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N values.\n# Output: The maximum depth.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N values.\n// Output: The maximum depth.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N values.\n// Output: The maximum depth.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N values.\n// Output: The maximum depth.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N values.\n// Output: The maximum depth.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n3 9 20",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 23
+  },
+  {
+    "day": 24,
+    "title": "Check Balanced Binary Tree",
+    "slug": "ds-balanced-binary-tree",
+    "difficulty": "easy",
+    "topics": [
+      "trees",
+      "dfs",
+      "binary-tree"
+    ],
+    "folder": "trees",
+    "description": "Given a binary tree, determine if it is height-balanced (left and right subtree heights differ by at most 1).",
+    "tutorial": "Use a recursive helper that returns -1 if unbalanced, or the height. Check balance at each node.\n\nKey Concept: Bottom-up approach avoids recalculating heights, giving O(n) time.",
+    "inputDescription": "First line: N. Second line: N values.",
+    "outputDescription": "true if balanced, false otherwise.",
+    "examples": [
+      {
+        "input": "7\n1 2 2 3 3 null null 4 4",
+        "output": "false",
+        "explanation": "Left subtree has height 3, right has height 1. Diff > 1."
+      }
+    ],
+    "constraints": [
+      "0 <= N <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N values.\n# Output: true if balanced, false otherwise.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N values.\n// Output: true if balanced, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N values.\n// Output: true if balanced, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N values.\n// Output: true if balanced, false otherwise.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N values.\n// Output: true if balanced, false otherwise.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "7\n1 2 2 3 3 null null 4 4",
+        "expectedOutput": "false"
+      }
+    ],
+    "solvedPercentage": 68,
+    "order": 24
+  },
+  {
+    "day": 25,
+    "title": "Lowest Common Ancestor of Binary Tree",
+    "slug": "ds-lowest-common-ancestor",
+    "difficulty": "medium",
+    "topics": [
+      "trees",
+      "dfs",
+      "binary-tree"
+    ],
+    "folder": "trees",
+    "description": "Given a binary tree and two nodes p and q, find their lowest common ancestor.",
+    "tutorial": "Recurse: if current node is null, p, or q, return it. If left and right both return non-null, current is LCA.\n\nKey Concept: Post-order traversal finds LCA in O(n) time.",
+    "inputDescription": "First line: N p q. Next N lines: node value parent left right.",
+    "outputDescription": "The LCA node value.",
+    "examples": [
+      {
+        "input": "7 5 1\n3 5 -1 -1\n5 3 -1 -1\n1 3 -1 -1\n2 5 4 -1\n4 2 -1 -1",
+        "output": "3",
+        "explanation": "LCA of 5 and 1 is 3."
+      }
+    ],
+    "constraints": [
+      "2 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N p q. Next N lines: node value parent left right.\n# Output: The LCA node value.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N p q. Next N lines: node value parent left right.\n// Output: The LCA node value.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N p q. Next N lines: node value parent left right.\n// Output: The LCA node value.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N p q. Next N lines: node value parent left right.\n// Output: The LCA node value.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N p q. Next N lines: node value parent left right.\n// Output: The LCA node value.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "7 5 1\n3 5 -1 -1\n5 3 -1 -1\n1 3 -1 -1\n2 5 4 -1\n4 2 -1 -1",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 25
+  },
+  {
+    "day": 26,
+    "title": "Path Sum II",
+    "slug": "ds-path-sum-ii",
+    "difficulty": "medium",
+    "topics": [
+      "trees",
+      "dfs",
+      "backtracking",
+      "binary-tree"
+    ],
+    "folder": "trees",
+    "description": "Given a binary tree and a target sum, find all root-to-leaf paths where the sum equals the target.",
+    "tutorial": "Use DFS with backtracking. Track current path and sum. At leaf, if sum matches target, add path to result.\n\nKey Concept: Backtracking explores all paths in O(n^2) worst case.",
+    "inputDescription": "First line: N target. Second line: N values.",
+    "outputDescription": "All valid paths, one per line.",
+    "examples": [
+      {
+        "input": "5 22\n5 4 8 11 null 13 4 7 2 null null 5 1",
+        "output": "5 4 11 2\n5 8 4 5",
+        "explanation": "Two paths sum to 22."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N target. Second line: N values.\n# Output: All valid paths, one per line.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N target. Second line: N values.\n// Output: All valid paths, one per line.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N target. Second line: N values.\n// Output: All valid paths, one per line.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N target. Second line: N values.\n// Output: All valid paths, one per line.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N target. Second line: N values.\n// Output: All valid paths, one per line.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5 22\n5 4 8 11 null 13 4 7 2 null null 5 1",
+        "expectedOutput": "5 4 11 2\n5 8 4 5"
+      }
+    ],
+    "solvedPercentage": 50,
+    "order": 26
+  },
+  {
+    "day": 27,
+    "title": "Construct Binary Tree from Preorder and Inorder",
+    "slug": "ds-construct-tree-traversal",
+    "difficulty": "medium",
+    "topics": [
+      "trees",
+      "binary-tree"
+    ],
+    "folder": "trees",
+    "description": "Given preorder and inorder traversals of a binary tree, construct the tree.",
+    "tutorial": "First element of preorder is root. Find root in inorder to split left/right subtrees. Recurse on each half.\n\nKey Concept: Hash map for O(1) inorder index lookup gives O(n) construction.",
+    "inputDescription": "First line: N. Second line: N preorder values. Third line: N inorder values.",
+    "outputDescription": "Level-order traversal of constructed tree.",
+    "examples": [
+      {
+        "input": "3\n3 9 20\n9 3 20",
+        "output": "3 9 20 null null 15 7",
+        "explanation": "Reconstruct tree from traversals."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 3000"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N preorder values. Third line: N inorder values.\n# Output: Level-order traversal of constructed tree.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N preorder values. Third line: N inorder values.\n// Output: Level-order traversal of constructed tree.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N preorder values. Third line: N inorder values.\n// Output: Level-order traversal of constructed tree.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N preorder values. Third line: N inorder values.\n// Output: Level-order traversal of constructed tree.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N preorder values. Third line: N inorder values.\n// Output: Level-order traversal of constructed tree.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n3 9 20\n9 3 20",
+        "expectedOutput": "3 9 20 null null 15 7"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 27
+  },
+  {
+    "day": 28,
+    "title": "Serialize and Deserialize Binary Tree",
+    "slug": "ds-serialize-deserialize",
+    "difficulty": "medium",
+    "topics": [
+      "trees",
+      "design",
+      "binary-tree"
+    ],
+    "folder": "trees",
+    "description": "Design an algorithm to serialize a binary tree to a string and deserialize it back.",
+    "tutorial": "Use preorder traversal with a marker for null nodes. For deserialization, read values and rebuild tree recursively.\n\nKey Concept: Marker-based serialization handles arbitrary tree structures in O(n) time.",
+    "inputDescription": "First line: N. Second line: N values (null for empty).",
+    "outputDescription": "The serialized string.",
+    "examples": [
+      {
+        "input": "3\n1 2 3",
+        "output": "1,2,null,null,3,null,null",
+        "explanation": "Serialize with markers for null nodes."
+      }
+    ],
+    "constraints": [
+      "0 <= N <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N values (null for empty).\n# Output: The serialized string.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N values (null for empty).\n// Output: The serialized string.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N values (null for empty).\n// Output: The serialized string.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N values (null for empty).\n// Output: The serialized string.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N values (null for empty).\n// Output: The serialized string.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n1 2 3",
+        "expectedOutput": "1,2,null,null,3,null,null"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 28
+  },
+  {
+    "day": 29,
+    "title": "Binary Tree Maximum Path Sum",
+    "slug": "ds-max-path-sum",
+    "difficulty": "medium",
+    "topics": [
+      "trees",
+      "dfs",
+      "binary-tree"
+    ],
+    "folder": "trees",
+    "description": "Given a non-empty binary tree, find the maximum path sum (path can start and end at any node).",
+    "tutorial": "DFS returns max gain from each node. Update global max with node.val + left + right. Return node.val + max(left, right).\n\nKey Concept: Track global maximum while computing single-path contributions in O(n) time.",
+    "inputDescription": "First line: N. Second line: N values.",
+    "outputDescription": "The maximum path sum.",
+    "examples": [
+      {
+        "input": "3\n-10 9 20",
+        "output": "42",
+        "explanation": "Path: 15->20->7 has sum 42."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 3*10^4",
+      "-1000 <= node.val <= 1000"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N values.\n# Output: The maximum path sum.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N values.\n// Output: The maximum path sum.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N values.\n// Output: The maximum path sum.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N values.\n// Output: The maximum path sum.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N values.\n// Output: The maximum path sum.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n-10 9 20",
+        "expectedOutput": "42"
+      }
+    ],
+    "solvedPercentage": 28,
+    "order": 29
+  },
+  {
+    "day": 30,
+    "title": "Implement Trie (Prefix Tree)",
+    "slug": "ds-implement-trie",
+    "difficulty": "medium",
+    "topics": [
+      "trees",
+      "trie",
+      "design"
+    ],
+    "folder": "trees",
+    "description": "Implement a trie with insert, search, and startsWith methods.",
+    "tutorial": "Each node has a map of children and an isEnd flag. Insert traverses/creates nodes. Search checks isEnd.\n\nKey Concept: Trie gives O(L) operations where L is word length.",
+    "inputDescription": "First line: Q operations. Next Q lines: operation (insert/search/startsWith) and word.",
+    "outputDescription": "For each search, true/false. For startsWith, true/false.",
+    "examples": [
+      {
+        "input": "5\ninsert apple\nsearch apple\nsearch app\nstartsWith app\ninsert app\nsearch app",
+        "output": "true\nfalse\ntrue\ntrue",
+        "explanation": "Search 'apple'=true, 'app'=false, startsWith 'app'=true."
+      }
+    ],
+    "constraints": [
+      "1 <= word.length <= 200"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: Q operations. Next Q lines: operation (insert/search/startsWith) and word.\n# Output: For each search, true/false. For startsWith, true/false.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: Q operations. Next Q lines: operation (insert/search/startsWith) and word.\n// Output: For each search, true/false. For startsWith, true/false.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: Q operations. Next Q lines: operation (insert/search/startsWith) and word.\n// Output: For each search, true/false. For startsWith, true/false.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: Q operations. Next Q lines: operation (insert/search/startsWith) and word.\n// Output: For each search, true/false. For startsWith, true/false.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: Q operations. Next Q lines: operation (insert/search/startsWith) and word.\n// Output: For each search, true/false. For startsWith, true/false.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5\ninsert apple\nsearch apple\nsearch app\nstartsWith app\ninsert app\nsearch app",
+        "expectedOutput": "true\nfalse\ntrue\ntrue"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 30
+  },
+  {
+    "day": 31,
+    "title": "BFS - Number of Islands",
+    "slug": "ds-bfs-islands",
+    "difficulty": "easy",
+    "topics": [
+      "graphs",
+      "bfs",
+      "matrix"
+    ],
+    "folder": "graphs",
+    "description": "Given a 2D grid of '1's (land) and '0's (water), count the number of islands.",
+    "tutorial": "Iterate through grid. When you find '1', BFS to mark all connected land as visited, increment count.\n\nKey Concept: BFS flood-fill marks entire island in O(m*n) time.",
+    "inputDescription": "First line: m n. Next m lines: n characters (0 or 1).",
+    "outputDescription": "The number of islands.",
+    "examples": [
+      {
+        "input": "4 5\n1 1 1 1 0\n1 1 0 1 0\n1 1 0 0 0\n0 0 0 0 0",
+        "output": "1",
+        "explanation": "One connected land mass = one island."
+      }
+    ],
+    "constraints": [
+      "1 <= m, n <= 300"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: m n. Next m lines: n characters (0 or 1).\n# Output: The number of islands.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: m n. Next m lines: n characters (0 or 1).\n// Output: The number of islands.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: m n. Next m lines: n characters (0 or 1).\n// Output: The number of islands.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: m n. Next m lines: n characters (0 or 1).\n// Output: The number of islands.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: m n. Next m lines: n characters (0 or 1).\n// Output: The number of islands.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4 5\n1 1 1 1 0\n1 1 0 1 0\n1 1 0 0 0\n0 0 0 0 0",
+        "expectedOutput": "1"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 31
+  },
+  {
+    "day": 32,
+    "title": "DFS - Clone Graph",
+    "slug": "ds-clone-graph",
+    "difficulty": "easy",
+    "topics": [
+      "graphs",
+      "dfs",
+      "hash-table"
+    ],
+    "folder": "graphs",
+    "description": "Given a reference of a node in a connected undirected graph, return a deep copy.",
+    "tutorial": "Use DFS with a hash map to track visited nodes. For each node, create a copy and recurse on neighbors.\n\nKey Concept: DFS + hash map ensures each node is copied exactly once.",
+    "inputDescription": "First line: N (nodes). Next N lines: neighbors (-1 for none).",
+    "outputDescription": "Values of cloned graph in BFS order.",
+    "examples": [
+      {
+        "input": "4\n1 2\n2 1 3\n3 2 4\n4 3",
+        "output": "1 2 3 4",
+        "explanation": "Clone entire connected graph."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 100"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N (nodes). Next N lines: neighbors (-1 for none).\n# Output: Values of cloned graph in BFS order.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N (nodes). Next N lines: neighbors (-1 for none).\n// Output: Values of cloned graph in BFS order.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N (nodes). Next N lines: neighbors (-1 for none).\n// Output: Values of cloned graph in BFS order.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N (nodes). Next N lines: neighbors (-1 for none).\n// Output: Values of cloned graph in BFS order.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N (nodes). Next N lines: neighbors (-1 for none).\n// Output: Values of cloned graph in BFS order.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n1 2\n2 1 3\n3 2 4\n4 3",
+        "expectedOutput": "1 2 3 4"
+      }
+    ],
+    "solvedPercentage": 50,
+    "order": 32
+  },
+  {
+    "day": 33,
+    "title": "Topological Sort (Course Schedule)",
+    "slug": "ds-topological-sort",
+    "difficulty": "easy",
+    "topics": [
+      "graphs",
+      "topological-sort",
+      "bfs"
+    ],
+    "folder": "graphs",
+    "description": "There are N courses with prerequisites. Return the order to finish all courses, or return impossible if there is a cycle.",
+    "tutorial": "Build a directed graph and compute in-degrees. Use Kahn's algorithm (BFS): process nodes with 0 in-degree.\n\nKey Concept: Kahn's algorithm gives topological order in O(V+E) time and detects cycles.",
+    "inputDescription": "First line: N E. Next E lines: u v (course u is prerequisite for v).",
+    "outputDescription": "Valid course order or 'impossible'.",
+    "examples": [
+      {
+        "input": "4 4\n1 0\n2 0\n3 1\n3 2",
+        "output": "0 1 2 3",
+        "explanation": "One valid order: 0,1,2,3 (all prerequisites satisfied)."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 2000"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N E. Next E lines: u v (course u is prerequisite for v).\n# Output: Valid course order or 'impossible'.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N E. Next E lines: u v (course u is prerequisite for v).\n// Output: Valid course order or 'impossible'.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N E. Next E lines: u v (course u is prerequisite for v).\n// Output: Valid course order or 'impossible'.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N E. Next E lines: u v (course u is prerequisite for v).\n// Output: Valid course order or 'impossible'.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N E. Next E lines: u v (course u is prerequisite for v).\n// Output: Valid course order or 'impossible'.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4 4\n1 0\n2 0\n3 1\n3 2",
+        "expectedOutput": "0 1 2 3"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 33
+  },
+  {
+    "day": 34,
+    "title": "Shortest Path in Unweighted Graph",
+    "slug": "ds-shortest-path-unweighted",
+    "difficulty": "easy",
+    "topics": [
+      "graphs",
+      "bfs"
+    ],
+    "folder": "graphs",
+    "description": "Given an unweighted graph and a source node, find the shortest distance to all other nodes.",
+    "tutorial": "Use BFS from source. The first time a node is visited, that distance is the shortest.\n\nKey Concept: BFS naturally finds shortest paths in unweighted graphs.",
+    "inputDescription": "First line: N E. Next E lines: u v. Last line: source.",
+    "outputDescription": "Shortest distances from source to all nodes (or -1 if unreachable).",
+    "examples": [
+      {
+        "input": "5 4\n0 1\n0 2\n1 3\n2 4\n0",
+        "output": "0 1 1 2 2",
+        "explanation": "Distances from node 0: [0,1,1,2,2]."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N E. Next E lines: u v. Last line: source.\n# Output: Shortest distances from source to all nodes (or -1 if unreachable).\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N E. Next E lines: u v. Last line: source.\n// Output: Shortest distances from source to all nodes (or -1 if unreachable).\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N E. Next E lines: u v. Last line: source.\n// Output: Shortest distances from source to all nodes (or -1 if unreachable).\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N E. Next E lines: u v. Last line: source.\n// Output: Shortest distances from source to all nodes (or -1 if unreachable).\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N E. Next E lines: u v. Last line: source.\n// Output: Shortest distances from source to all nodes (or -1 if unreachable).\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5 4\n0 1\n0 2\n1 3\n2 4\n0",
+        "expectedOutput": "0 1 1 2 2"
+      }
+    ],
+    "solvedPercentage": 60,
+    "order": 34
+  },
+  {
+    "day": 35,
+    "title": "Cycle Detection in Directed Graph",
+    "slug": "ds-cycle-detection-directed",
+    "difficulty": "easy",
+    "topics": [
+      "graphs",
+      "dfs"
+    ],
+    "folder": "graphs",
+    "description": "Given a directed graph, determine if it contains a cycle.",
+    "tutorial": "Use DFS with three states: unvisited, visiting, visited. If you reach a 'visiting' node, a cycle exists.\n\nKey Concept: Three-color DFS detects cycles in O(V+E) time.",
+    "inputDescription": "First line: N E. Next E lines: u v (directed edge).",
+    "outputDescription": "true if cycle exists, false otherwise.",
+    "examples": [
+      {
+        "input": "4 4\n0 1\n1 2\n2 3\n3 1",
+        "output": "true",
+        "explanation": "Cycle: 1->2->3->1."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N E. Next E lines: u v (directed edge).\n# Output: true if cycle exists, false otherwise.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N E. Next E lines: u v (directed edge).\n// Output: true if cycle exists, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N E. Next E lines: u v (directed edge).\n// Output: true if cycle exists, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N E. Next E lines: u v (directed edge).\n// Output: true if cycle exists, false otherwise.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N E. Next E lines: u v (directed edge).\n// Output: true if cycle exists, false otherwise.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4 4\n0 1\n1 2\n2 3\n3 1",
+        "expectedOutput": "true"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 35
+  },
+  {
+    "day": 36,
+    "title": "Number of Connected Components",
+    "slug": "ds-connected-components",
+    "difficulty": "easy",
+    "topics": [
+      "graphs",
+      "dfs",
+      "union-find"
+    ],
+    "folder": "graphs",
+    "description": "Given an undirected graph, count the number of connected components.",
+    "tutorial": "Use DFS/BFS from each unvisited node. Each traversal discovers one component.\n\nKey Concept: Complete graph traversal counts components in O(V+E) time.",
+    "inputDescription": "First line: N E. Next E lines: u v.",
+    "outputDescription": "The number of connected components.",
+    "examples": [
+      {
+        "input": "6 4\n0 1\n1 2\n3 4\n4 5",
+        "output": "2",
+        "explanation": "Component 1: {0,1,2}, Component 2: {3,4,5}."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N E. Next E lines: u v.\n# Output: The number of connected components.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N E. Next E lines: u v.\n// Output: The number of connected components.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N E. Next E lines: u v.\n// Output: The number of connected components.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N E. Next E lines: u v.\n// Output: The number of connected components.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N E. Next E lines: u v.\n// Output: The number of connected components.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "6 4\n0 1\n1 2\n3 4\n4 5",
+        "expectedOutput": "2"
+      }
+    ],
+    "solvedPercentage": 62,
+    "order": 36
+  },
+  {
+    "day": 37,
+    "title": "Number of Islands II (Dynamic)",
+    "slug": "ds-number-of-islands-ii",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "union-find"
+    ],
+    "folder": "graphs",
+    "description": "Starting with an empty grid, after each addLand operation, return the current number of islands.",
+    "tutorial": "Use Union-Find. Each new land creates a new island. Union with adjacent lands to merge.\n\nKey Concept: Union-Find with path compression and union by rank for efficient dynamic connectivity.",
+    "inputDescription": "First line: m n. Second line: k (operations). Next k lines: r c (add land).",
+    "outputDescription": "After each operation, the current island count.",
+    "examples": [
+      {
+        "input": "3 3\n5\n0 0\n0 1\n1 2\n2 1\n1 1",
+        "output": "1\n2\n3\n4\n3",
+        "explanation": "Islands grow, then merge at last step."
+      }
+    ],
+    "constraints": [
+      "1 <= m, n <= 100"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: m n. Second line: k (operations). Next k lines: r c (add land).\n# Output: After each operation, the current island count.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: m n. Second line: k (operations). Next k lines: r c (add land).\n// Output: After each operation, the current island count.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: m n. Second line: k (operations). Next k lines: r c (add land).\n// Output: After each operation, the current island count.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: m n. Second line: k (operations). Next k lines: r c (add land).\n// Output: After each operation, the current island count.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: m n. Second line: k (operations). Next k lines: r c (add land).\n// Output: After each operation, the current island count.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3 3\n5\n0 0\n0 1\n1 2\n2 1\n1 1",
+        "expectedOutput": "1\n2\n3\n4\n3"
+      }
+    ],
+    "solvedPercentage": 25,
+    "order": 37
+  },
+  {
+    "day": 38,
+    "title": "Max Area of Island",
+    "slug": "ds-max-area-island",
+    "difficulty": "easy",
+    "topics": [
+      "graphs",
+      "dfs",
+      "matrix"
+    ],
+    "folder": "graphs",
+    "description": "Given a 2D grid, find the maximum area of an island (contiguous group of 1s).",
+    "tutorial": "Use DFS from each '1', counting connected cells. Track the maximum area found.\n\nKey Concept: DFS flood-fill with area counting in O(m*n) time.",
+    "inputDescription": "First line: m n. Next m lines: n integers (0 or 1).",
+    "outputDescription": "The maximum island area.",
+    "examples": [
+      {
+        "input": "4 5\n1 1 0 0 0\n1 1 0 0 0\n0 0 1 0 0\n0 0 0 1 1",
+        "output": "4",
+        "explanation": "Largest island has area 4 (top-left group)."
+      }
+    ],
+    "constraints": [
+      "1 <= m, n <= 50"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: m n. Next m lines: n integers (0 or 1).\n# Output: The maximum island area.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: m n. Next m lines: n integers (0 or 1).\n// Output: The maximum island area.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: m n. Next m lines: n integers (0 or 1).\n// Output: The maximum island area.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: m n. Next m lines: n integers (0 or 1).\n// Output: The maximum island area.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: m n. Next m lines: n integers (0 or 1).\n// Output: The maximum island area.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4 5\n1 1 0 0 0\n1 1 0 0 0\n0 0 1 0 0\n0 0 0 1 1",
+        "expectedOutput": "4"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 38
+  },
+  {
+    "day": 39,
+    "title": "Union-Find - Accounts Merge",
+    "slug": "ds-union-find-accounts",
+    "difficulty": "medium",
+    "topics": [
+      "graphs",
+      "union-find",
+      "hash-table"
+    ],
+    "folder": "graphs",
+    "description": "Given a list of accounts where each account has emails, merge accounts that share at least one email.",
+    "tutorial": "Use Union-Find to group accounts by shared emails. After union, collect emails per root account.\n\nKey Concept: Union-Find efficiently groups overlapping sets.",
+    "inputDescription": "First line: N (accounts). Next N lines: name email1 email2 ...",
+    "outputDescription": "Merged accounts, one per line.",
+    "examples": [
+      {
+        "input": "4\nJohn john1@mail.com john2@mail.com\nJohn john3@mail.com john2@mail.com\nMary mary1@mail.com\nJohn john4@mail.com john5@mail.com",
+        "output": "John john1@mail.com john2@mail.com john3@mail.com\nMary mary1@mail.com\nJohn john4@mail.com john5@mail.com",
+        "explanation": "John's first two accounts merged."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 1000"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N (accounts). Next N lines: name email1 email2 ...\n# Output: Merged accounts, one per line.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N (accounts). Next N lines: name email1 email2 ...\n// Output: Merged accounts, one per line.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N (accounts). Next N lines: name email1 email2 ...\n// Output: Merged accounts, one per line.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N (accounts). Next N lines: name email1 email2 ...\n// Output: Merged accounts, one per line.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N (accounts). Next N lines: name email1 email2 ...\n// Output: Merged accounts, one per line.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4\nJohn john1@mail.com john2@mail.com\nJohn john3@mail.com john2@mail.com\nMary mary1@mail.com\nJohn john4@mail.com john5@mail.com",
+        "expectedOutput": "John john1@mail.com john2@mail.com john3@mail.com\nMary mary1@mail.com\nJohn john4@mail.com john5@mail.com"
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 39
+  },
+  {
+    "day": 40,
+    "title": "Is Graph Bipartite",
+    "slug": "ds-bipartite-check",
+    "difficulty": "easy",
+    "topics": [
+      "graphs",
+      "bfs",
+      "dfs"
+    ],
+    "folder": "graphs",
+    "description": "Given an undirected graph, determine if it is bipartite (2-colorable).",
+    "tutorial": "Use BFS/DFS to 2-color the graph. If any edge connects same-colored nodes, it is not bipartite.\n\nKey Concept: BFS coloring in O(V+E) time determines bipartiteness.",
+    "inputDescription": "First line: N E. Next E lines: u v.",
+    "outputDescription": "true if bipartite, false otherwise.",
+    "examples": [
+      {
+        "input": "4 4\n0 1\n1 2\n2 3\n3 0",
+        "output": "true",
+        "explanation": "Color: 0=red, 1=blue, 2=red, 3=blue."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 100"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N E. Next E lines: u v.\n# Output: true if bipartite, false otherwise.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N E. Next E lines: u v.\n// Output: true if bipartite, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N E. Next E lines: u v.\n// Output: true if bipartite, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N E. Next E lines: u v.\n// Output: true if bipartite, false otherwise.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N E. Next E lines: u v.\n// Output: true if bipartite, false otherwise.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "4 4\n0 1\n1 2\n2 3\n3 0",
+        "expectedOutput": "true"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 40
+  },
+  {
+    "day": 41,
+    "title": "Fibonacci Number",
+    "slug": "ds-fibonacci",
+    "difficulty": "easy",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "folder": "dynamic-programming",
+    "description": "Calculate the nth Fibonacci number (0-indexed: F(0)=0, F(1)=1, F(n)=F(n-1)+F(n-2)).",
+    "tutorial": "Use iterative DP with two variables instead of recursion. Build from bottom up.\n\nKey Concept: Iterative DP avoids exponential recursion, giving O(n) time and O(1) space.",
+    "inputDescription": "A single integer n.",
+    "outputDescription": "The nth Fibonacci number.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "5",
+        "explanation": "F(5) = F(4)+F(3) = 3+2 = 5."
+      }
+    ],
+    "constraints": [
+      "0 <= n <= 30"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: A single integer n.\n# Output: The nth Fibonacci number.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: A single integer n.\n// Output: The nth Fibonacci number.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: A single integer n.\n// Output: The nth Fibonacci number.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: A single integer n.\n// Output: The nth Fibonacci number.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: A single integer n.\n// Output: The nth Fibonacci number.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "5"
+      }
+    ],
+    "solvedPercentage": 92,
+    "order": 41
+  },
+  {
+    "day": 42,
+    "title": "Climbing Stairs",
+    "slug": "ds-climbing-stairs",
+    "difficulty": "easy",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "folder": "dynamic-programming",
+    "description": "You can climb 1 or 2 steps at a time. Given n stairs, how many distinct ways can you reach the top?",
+    "tutorial": "dp[i] = dp[i-1] + dp[i-2]. Same as Fibonacci. Use two variables.\n\nKey Concept: Recognizing DP pattern reduces to O(n) time, O(1) space.",
+    "inputDescription": "A single integer n.",
+    "outputDescription": "Number of distinct ways.",
+    "examples": [
+      {
+        "input": "3",
+        "output": "3",
+        "explanation": "Ways: 1+1+1, 1+2, 2+1."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 45"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: A single integer n.\n# Output: Number of distinct ways.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: A single integer n.\n// Output: Number of distinct ways.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: A single integer n.\n// Output: Number of distinct ways.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: A single integer n.\n// Output: Number of distinct ways.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: A single integer n.\n// Output: Number of distinct ways.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 42
+  },
+  {
+    "day": 43,
+    "title": "Coin Change",
+    "slug": "ds-coin-change",
+    "difficulty": "easy",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "folder": "dynamic-programming",
+    "description": "Given coin denominations and a target amount, find the minimum number of coins needed.",
+    "tutorial": "dp[i] = min coins for amount i. For each coin, dp[i] = min(dp[i], dp[i-coin]+1).\n\nKey Concept: Bottom-up DP builds solutions from subproblems in O(amount * coins) time.",
+    "inputDescription": "First line: N (coins). Second line: N denominations. Third line: target amount.",
+    "outputDescription": "Minimum coins or -1 if impossible.",
+    "examples": [
+      {
+        "input": "3\n1 5 11\n15",
+        "output": "3",
+        "explanation": "5+5+5 = 3 coins is optimal."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 12",
+      "1 <= amount <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N (coins). Second line: N denominations. Third line: target amount.\n# Output: Minimum coins or -1 if impossible.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N (coins). Second line: N denominations. Third line: target amount.\n// Output: Minimum coins or -1 if impossible.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N (coins). Second line: N denominations. Third line: target amount.\n// Output: Minimum coins or -1 if impossible.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N (coins). Second line: N denominations. Third line: target amount.\n// Output: Minimum coins or -1 if impossible.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N (coins). Second line: N denominations. Third line: target amount.\n// Output: Minimum coins or -1 if impossible.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n1 5 11\n15",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 43
+  },
+  {
+    "day": 44,
+    "title": "Longest Common Subsequence",
+    "slug": "ds-longest-common-subsequence",
+    "difficulty": "easy",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "folder": "dynamic-programming",
+    "description": "Given two strings, find the length of their longest common subsequence.",
+    "tutorial": "2D DP: dp[i][j] = LCS of first i and j characters. If match, dp[i-1][j-1]+1; else max(dp[i-1][j], dp[i][j-1]).\n\nKey Concept: Classic 2D DP with O(m*n) time and space.",
+    "inputDescription": "First line: string1. Second line: string2.",
+    "outputDescription": "Length of the LCS.",
+    "examples": [
+      {
+        "input": "abcde\nace",
+        "output": "3",
+        "explanation": "LCS is 'ace' with length 3."
+      }
+    ],
+    "constraints": [
+      "1 <= length <= 1000"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: string1. Second line: string2.\n# Output: Length of the LCS.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: string1. Second line: string2.\n// Output: Length of the LCS.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: string1. Second line: string2.\n// Output: Length of the LCS.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: string1. Second line: string2.\n// Output: Length of the LCS.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: string1. Second line: string2.\n// Output: Length of the LCS.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "abcde\nace",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 44
+  },
+  {
+    "day": 45,
+    "title": "Longest Increasing Subsequence",
+    "slug": "ds-longest-increasing-subsequence",
+    "difficulty": "medium",
+    "topics": [
+      "dynamic-programming",
+      "binary-search"
+    ],
+    "folder": "dynamic-programming",
+    "description": "Given an integer array, find the length of the longest strictly increasing subsequence.",
+    "tutorial": "O(n^2) DP: dp[i] = length of LIS ending at i. O(n log n): maintain tails array, binary search for position.\n\nKey Concept: Patience sorting with binary search for optimal O(n log n) solution.",
+    "inputDescription": "First line: N. Second line: N integers.",
+    "outputDescription": "Length of the LIS.",
+    "examples": [
+      {
+        "input": "6\n10 9 2 5 3 7",
+        "output": "4",
+        "explanation": "LIS is [2,3,7] or [2,5,7] with length 4."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 2500"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N integers.\n# Output: Length of the LIS.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N integers.\n// Output: Length of the LIS.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N integers.\n// Output: Length of the LIS.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N integers.\n// Output: Length of the LIS.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N integers.\n// Output: Length of the LIS.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "6\n10 9 2 5 3 7",
+        "expectedOutput": "4"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 45
+  },
+  {
+    "day": 46,
+    "title": "0/1 Knapsack Problem",
+    "slug": "ds-01-knapsack",
+    "difficulty": "medium",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "folder": "dynamic-programming",
+    "description": "Given items with weights and values and a knapsack capacity, maximize total value without exceeding capacity.",
+    "tutorial": "2D DP: dp[i][w] = max value using first i items with capacity w. For each item, choose include or exclude.\n\nKey Concept: Classic optimization problem solved with O(n*W) DP.",
+    "inputDescription": "First line: n W (items, capacity). Next n lines: weight value.",
+    "outputDescription": "Maximum value achievable.",
+    "examples": [
+      {
+        "input": "3 50\n10 60\n20 100\n30 120",
+        "output": "220",
+        "explanation": "Take items 2 and 3: 100+120=220, weight 50."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 1000",
+      "1 <= W <= 1000"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: n W (items, capacity). Next n lines: weight value.\n# Output: Maximum value achievable.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: n W (items, capacity). Next n lines: weight value.\n// Output: Maximum value achievable.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: n W (items, capacity). Next n lines: weight value.\n// Output: Maximum value achievable.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: n W (items, capacity). Next n lines: weight value.\n// Output: Maximum value achievable.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: n W (items, capacity). Next n lines: weight value.\n// Output: Maximum value achievable.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3 50\n10 60\n20 100\n30 120",
+        "expectedOutput": "220"
+      }
+    ],
+    "solvedPercentage": 50,
+    "order": 46
+  },
+  {
+    "day": 47,
+    "title": "Edit Distance",
+    "slug": "ds-edit-distance",
+    "difficulty": "easy",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "folder": "dynamic-programming",
+    "description": "Given two strings, find the minimum number of operations (insert, delete, replace) to convert one to the other.",
+    "tutorial": "2D DP: dp[i][j] = min operations for first i and j chars. If match, dp[i-1][j-1]; else 1 + min(insert, delete, replace).\n\nKey Concept: Classic DP with O(m*n) time and space.",
+    "inputDescription": "First line: string1. Second line: string2.",
+    "outputDescription": "Minimum edit distance.",
+    "examples": [
+      {
+        "input": "horse\nros",
+        "output": "3",
+        "explanation": "horse -> rorse (insert) -> rose (replace) -> ros (delete)."
+      }
+    ],
+    "constraints": [
+      "0 <= length <= 500"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: string1. Second line: string2.\n# Output: Minimum edit distance.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: string1. Second line: string2.\n// Output: Minimum edit distance.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: string1. Second line: string2.\n// Output: Minimum edit distance.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: string1. Second line: string2.\n// Output: Minimum edit distance.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: string1. Second line: string2.\n// Output: Minimum edit distance.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "horse\nros",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 47
+  },
+  {
+    "day": 48,
+    "title": "Matrix Chain Multiplication",
+    "slug": "ds-matrix-chain-multiplication",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "folder": "dynamic-programming",
+    "description": "Given a chain of matrices, find the most efficient way to multiply them.",
+    "tutorial": "DP over chain lengths. dp[i][j] = min cost to multiply matrices i..j. Try all split points k.\n\nKey Concept: Interval DP with O(n^3) time.",
+    "inputDescription": "First line: n (matrices). Second line: dimensions (n+1 values).",
+    "outputDescription": "Minimum number of multiplications.",
+    "examples": [
+      {
+        "input": "3\n10 30 5 60",
+        "output": "4500",
+        "explanation": "(A(10x30) * B(30x5)) * C(5x60) = 4500."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 100"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: n (matrices). Second line: dimensions (n+1 values).\n# Output: Minimum number of multiplications.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: n (matrices). Second line: dimensions (n+1 values).\n// Output: Minimum number of multiplications.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: n (matrices). Second line: dimensions (n+1 values).\n// Output: Minimum number of multiplications.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: n (matrices). Second line: dimensions (n+1 values).\n// Output: Minimum number of multiplications.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: n (matrices). Second line: dimensions (n+1 values).\n// Output: Minimum number of multiplications.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n10 30 5 60",
+        "expectedOutput": "4500"
+      }
+    ],
+    "solvedPercentage": 32,
+    "order": 48
+  },
+  {
+    "day": 49,
+    "title": "Burst Balloons",
+    "slug": "ds-burst-balloons",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "folder": "dynamic-programming",
+    "description": "Given n balloons with values, burst them one by one to maximize coins.",
+    "tutorial": "Think in reverse: which balloon is burst last in range [i,j]? dp[i][j] = max coins for bursting balloons i..j.\n\nKey Concept: Interval DP with O(n^3) time and O(n^2) space.",
+    "inputDescription": "First line: n. Second line: n+1 integers.",
+    "outputDescription": "Maximum coins obtainable.",
+    "examples": [
+      {
+        "input": "3\n3 1 5 8",
+        "output": "167",
+        "explanation": "Optimal bursting order yields 167 coins."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 500"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: n. Second line: n+1 integers.\n# Output: Maximum coins obtainable.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: n. Second line: n+1 integers.\n// Output: Maximum coins obtainable.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: n. Second line: n+1 integers.\n// Output: Maximum coins obtainable.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: n. Second line: n+1 integers.\n// Output: Maximum coins obtainable.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: n. Second line: n+1 integers.\n// Output: Maximum coins obtainable.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n3 1 5 8",
+        "expectedOutput": "167"
+      }
+    ],
+    "solvedPercentage": 22,
+    "order": 49
+  },
+  {
+    "day": 50,
+    "title": "Word Break Problem",
+    "slug": "ds-word-break",
+    "difficulty": "medium",
+    "topics": [
+      "dynamic-programming",
+      "hash-table"
+    ],
+    "folder": "dynamic-programming",
+    "description": "Given a string and a dictionary of words, determine if the string can be segmented into dictionary words.",
+    "tutorial": "dp[i] = true if s[0..i-1] can be segmented. For each position, check all prefixes in dictionary.\n\nKey Concept: Bottom-up DP with O(n^2) time.",
+    "inputDescription": "First line: string s. Second line: n (dictionary size). Third line: n words.",
+    "outputDescription": "true if possible, false otherwise.",
+    "examples": [
+      {
+        "input": "leetcode\n2\nleet code",
+        "output": "true",
+        "explanation": "'leet' + 'code' = 'leetcode'."
+      }
+    ],
+    "constraints": [
+      "1 <= s.length <= 300",
+      "1 <= n <= 1000"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: string s. Second line: n (dictionary size). Third line: n words.\n# Output: true if possible, false otherwise.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: string s. Second line: n (dictionary size). Third line: n words.\n// Output: true if possible, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: string s. Second line: n (dictionary size). Third line: n words.\n// Output: true if possible, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: string s. Second line: n (dictionary size). Third line: n words.\n// Output: true if possible, false otherwise.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: string s. Second line: n (dictionary size). Third line: n words.\n// Output: true if possible, false otherwise.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "leetcode\n2\nleet code",
+        "expectedOutput": "true"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 50
+  },
+  {
+    "day": 51,
+    "title": "Binary Search - Basic",
+    "slug": "ds-binary-search-basic",
+    "difficulty": "easy",
+    "topics": [
+      "binary-search",
+      "sorting-and-searching"
+    ],
+    "folder": "sorting-and-searching",
+    "description": "Given a sorted array and a target, return the index of target or -1 if not found.",
+    "tutorial": "Compare target with mid element. If equal, return mid. If target smaller, search left half; else right half.\n\nKey Concept: Binary search halves search space each step for O(log n) time.",
+    "inputDescription": "First line: N and target. Second line: N sorted integers.",
+    "outputDescription": "Index of target or -1.",
+    "examples": [
+      {
+        "input": "6 5\n1 2 3 4 5 6",
+        "output": "4",
+        "explanation": "Target 5 is at index 4."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N and target. Second line: N sorted integers.\n# Output: Index of target or -1.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N and target. Second line: N sorted integers.\n// Output: Index of target or -1.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N and target. Second line: N sorted integers.\n// Output: Index of target or -1.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N and target. Second line: N sorted integers.\n// Output: Index of target or -1.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N and target. Second line: N sorted integers.\n// Output: Index of target or -1.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "6 5\n1 2 3 4 5 6",
+        "expectedOutput": "4"
+      }
+    ],
+    "solvedPercentage": 90,
+    "order": 51
+  },
+  {
+    "day": 52,
+    "title": "Search in Rotated Sorted Array",
+    "slug": "ds-search-rotated-array",
+    "difficulty": "medium",
+    "topics": [
+      "binary-search",
+      "sorting-and-searching"
+    ],
+    "folder": "sorting-and-searching",
+    "description": "Given a rotated sorted array and a target, find its index or return -1.",
+    "tutorial": "Modified binary search: determine which half is sorted, then decide which half to search.\n\nKey Concept: Binary search on rotated array in O(log n) time.",
+    "inputDescription": "First line: N and target. Second line: N integers.",
+    "outputDescription": "Index of target or -1.",
+    "examples": [
+      {
+        "input": "7 0\n4 5 6 7 0 1 2",
+        "output": "4",
+        "explanation": "Target 0 at index 4 in rotated array."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N and target. Second line: N integers.\n# Output: Index of target or -1.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N and target. Second line: N integers.\n// Output: Index of target or -1.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N and target. Second line: N integers.\n// Output: Index of target or -1.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N and target. Second line: N integers.\n// Output: Index of target or -1.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N and target. Second line: N integers.\n// Output: Index of target or -1.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "7 0\n4 5 6 7 0 1 2",
+        "expectedOutput": "4"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 52
+  },
+  {
+    "day": 53,
+    "title": "Kth Largest Element",
+    "slug": "ds-quick-select",
+    "difficulty": "medium",
+    "topics": [
+      "sorting-and-searching",
+      "divide-and-conquer"
+    ],
+    "folder": "sorting-and-searching",
+    "description": "Find the kth largest element in an unsorted array without fully sorting.",
+    "tutorial": "Use quickselect: partition around a pivot, then recurse into the side containing the kth largest.\n\nKey Concept: Average O(n) time for quickselect, O(n^2) worst case.",
+    "inputDescription": "First line: N and k. Second line: N integers.",
+    "outputDescription": "The kth largest element.",
+    "examples": [
+      {
+        "input": "6 2\n3 2 1 5 6 4",
+        "output": "5",
+        "explanation": "Sorted: [6,5,4,3,2,1], 2nd largest is 5."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N and k. Second line: N integers.\n# Output: The kth largest element.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N and k. Second line: N integers.\n// Output: The kth largest element.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N and k. Second line: N integers.\n// Output: The kth largest element.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N and k. Second line: N integers.\n// Output: The kth largest element.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N and k. Second line: N integers.\n// Output: The kth largest element.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "6 2\n3 2 1 5 6 4",
+        "expectedOutput": "5"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 53
+  },
+  {
+    "day": 54,
+    "title": "Merge Sort",
+    "slug": "ds-merge-sort",
+    "difficulty": "easy",
+    "topics": [
+      "sorting-and-searching",
+      "divide-and-conquer"
+    ],
+    "folder": "sorting-and-searching",
+    "description": "Implement merge sort to sort an array in ascending order.",
+    "tutorial": "Divide array in half, recursively sort each half, then merge the sorted halves.\n\nKey Concept: Stable, O(n log n) sort with O(n) space.",
+    "inputDescription": "First line: N. Second line: N integers.",
+    "outputDescription": "Sorted array.",
+    "examples": [
+      {
+        "input": "5\n5 3 8 4 2",
+        "output": "2 3 4 5 8",
+        "explanation": "Merge sort: divide and merge."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N integers.\n# Output: Sorted array.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N integers.\n// Output: Sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N integers.\n// Output: Sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N integers.\n// Output: Sorted array.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N integers.\n// Output: Sorted array.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n5 3 8 4 2",
+        "expectedOutput": "2 3 4 5 8"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 54
+  },
+  {
+    "day": 55,
+    "title": "Heap Sort",
+    "slug": "ds-heap-sort",
+    "difficulty": "easy",
+    "topics": [
+      "sorting-and-searching",
+      "heap"
+    ],
+    "folder": "sorting-and-searching",
+    "description": "Implement heap sort to sort an array in ascending order.",
+    "tutorial": "Build a max heap, then repeatedly extract the max and place it at the end.\n\nKey Concept: In-place O(n log n) sort with a heap data structure.",
+    "inputDescription": "First line: N. Second line: N integers.",
+    "outputDescription": "Sorted array.",
+    "examples": [
+      {
+        "input": "5\n12 11 13 5 6",
+        "output": "5 6 11 12 13",
+        "explanation": "Heap sort builds max heap then extracts."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N integers.\n# Output: Sorted array.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N integers.\n// Output: Sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N integers.\n// Output: Sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N integers.\n// Output: Sorted array.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N integers.\n// Output: Sorted array.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n12 11 13 5 6",
+        "expectedOutput": "5 6 11 12 13"
+      }
+    ],
+    "solvedPercentage": 62,
+    "order": 55
+  },
+  {
+    "day": 56,
+    "title": "Counting Sort",
+    "slug": "ds-counting-sort",
+    "difficulty": "easy",
+    "topics": [
+      "sorting-and-searching"
+    ],
+    "folder": "sorting-and-searching",
+    "description": "Implement counting sort for an array of non-negative integers.",
+    "tutorial": "Count occurrences in a frequency array, then reconstruct sorted output from counts.\n\nKey Concept: O(n+k) time where k is the range of values. Stable sort.",
+    "inputDescription": "First line: N. Second line: N non-negative integers.",
+    "outputDescription": "Sorted array.",
+    "examples": [
+      {
+        "input": "6\n4 2 2 8 3 3 1",
+        "output": "1 2 2 3 3 4 8",
+        "explanation": "Counting sort on non-negative integers."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5",
+      "0 <= arr[i] <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N non-negative integers.\n# Output: Sorted array.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Sorted array.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Sorted array.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "6\n4 2 2 8 3 3 1",
+        "expectedOutput": "1 2 2 3 3 4 8"
+      }
+    ],
+    "solvedPercentage": 65,
+    "order": 56
+  },
+  {
+    "day": 57,
+    "title": "Radix Sort",
+    "slug": "ds-radix-sort",
+    "difficulty": "medium",
+    "topics": [
+      "sorting-and-searching"
+    ],
+    "folder": "sorting-and-searching",
+    "description": "Implement radix sort to sort an array of non-negative integers.",
+    "tutorial": "Sort by each digit from least significant to most significant using counting sort as subroutine.\n\nKey Concept: O(d*(n+k)) time where d is number of digits and k is base.",
+    "inputDescription": "First line: N. Second line: N non-negative integers.",
+    "outputDescription": "Sorted array.",
+    "examples": [
+      {
+        "input": "5\n170 45 75 90 802",
+        "output": "45 75 90 170 802",
+        "explanation": "Radix sort processes digits from LSD to MSD."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^5"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N non-negative integers.\n# Output: Sorted array.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Sorted array.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N non-negative integers.\n// Output: Sorted array.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n170 45 75 90 802",
+        "expectedOutput": "45 75 90 170 802"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 57
+  },
+  {
+    "day": 58,
+    "title": "Bucket Sort",
+    "slug": "ds-bucket-sort",
+    "difficulty": "medium",
+    "topics": [
+      "sorting-and-searching"
+    ],
+    "folder": "sorting-and-searching",
+    "description": "Implement bucket sort for an array of floating point numbers in range [0, 1).",
+    "tutorial": "Create n buckets, distribute elements into buckets, sort each bucket, concatenate.\n\nKey Concept: O(n) average case for uniformly distributed input.",
+    "inputDescription": "First line: N. Second line: N floating point numbers.",
+    "outputDescription": "Sorted array.",
+    "examples": [
+      {
+        "input": "5\n0.897 0.565 0.656 0.123 0.665",
+        "output": "0.123 0.565 0.656 0.665 0.897",
+        "explanation": "Bucket sort on floats in [0,1)."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 10^4"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N. Second line: N floating point numbers.\n# Output: Sorted array.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N. Second line: N floating point numbers.\n// Output: Sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N. Second line: N floating point numbers.\n// Output: Sorted array.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N. Second line: N floating point numbers.\n// Output: Sorted array.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N. Second line: N floating point numbers.\n// Output: Sorted array.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n0.897 0.565 0.656 0.123 0.665",
+        "expectedOutput": "0.123 0.565 0.656 0.665 0.897"
+      }
+    ],
+    "solvedPercentage": 40,
+    "order": 58
+  },
+  {
+    "day": 59,
+    "title": "Search a 2D Matrix",
+    "slug": "ds-search-2d-matrix",
+    "difficulty": "easy",
+    "topics": [
+      "binary-search",
+      "sorting-and-searching",
+      "matrix"
+    ],
+    "folder": "sorting-and-searching",
+    "description": "Given an m x n matrix where each row is sorted and first element of each row > last of previous, search for a target.",
+    "tutorial": "Treat matrix as a sorted 1D array. Binary search with index mapping: row = mid/n, col = mid%n.\n\nKey Concept: 2D binary search in O(log(m*n)) time.",
+    "inputDescription": "First line: m n target. Next m lines: n integers.",
+    "outputDescription": "true if found, false otherwise.",
+    "examples": [
+      {
+        "input": "3 4 3\n1 3 5 7\n10 11 16 20\n23 30 34 60",
+        "output": "true",
+        "explanation": "Target 3 exists in the matrix."
+      }
+    ],
+    "constraints": [
+      "1 <= m, n <= 100"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: m n target. Next m lines: n integers.\n# Output: true if found, false otherwise.\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: m n target. Next m lines: n integers.\n// Output: true if found, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: m n target. Next m lines: n integers.\n// Output: true if found, false otherwise.\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: m n target. Next m lines: n integers.\n// Output: true if found, false otherwise.\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: m n target. Next m lines: n integers.\n// Output: true if found, false otherwise.\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "3 4 3\n1 3 5 7\n10 11 16 20\n23 30 34 60",
+        "expectedOutput": "true"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 59
+  },
+  {
+    "day": 60,
+    "title": "Median of Two Sorted Arrays",
+    "slug": "ds-median-two-sorted",
+    "difficulty": "hard",
+    "topics": [
+      "binary-search",
+      "sorting-and-searching",
+      "divide-and-conquer"
+    ],
+    "folder": "sorting-and-searching",
+    "description": "Given two sorted arrays, find the median of the combined sorted array in O(log(min(n,m))) time.",
+    "tutorial": "Binary search on the smaller array. Partition both arrays such that left half has exactly (n+m+1)/2 elements and max-left <= min-right.\n\nKey Concept: Binary search on partition gives O(log(min(n,m))) time.",
+    "inputDescription": "First line: N M. Second line: N integers. Third line: M integers.",
+    "outputDescription": "The median (as a decimal if needed).",
+    "examples": [
+      {
+        "input": "2 1\n1 3\n2",
+        "output": "2.0",
+        "explanation": "Merged: [1,2,3], median = 2.0."
+      }
+    ],
+    "constraints": [
+      "0 <= N, M <= 10^6"
+    ],
+    "starterCode": {
+      "python": "import sys\n\n# Input: First line: N M. Second line: N integers. Third line: M integers.\n# Output: The median (as a decimal if needed).\n\ndata = sys.stdin.read().split()\n# Write your solution here\n",
+      "c": "#include <stdio.h>\n\n// Input: First line: N M. Second line: N integers. Third line: M integers.\n// Output: The median (as a decimal if needed).\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\n// Input: First line: N M. Second line: N integers. Third line: M integers.\n// Output: The median (as a decimal if needed).\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n",
+      "java": "import java.util.Scanner;\n\n// Input: First line: N M. Second line: N integers. Third line: M integers.\n// Output: The median (as a decimal if needed).\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n",
+      "javascript": "const readline = require(\"readline\");\nconst rl = readline.createInterface({ input: process.stdin });\n\n// Input: First line: N M. Second line: N integers. Third line: M integers.\n// Output: The median (as a decimal if needed).\n\nrl.on(\"line\", (line) => {\n  // Write your solution here\n  rl.close();\n});\n"
+    },
+    "testCases": [
+      {
+        "input": "2 1\n1 3\n2",
+        "expectedOutput": "2.0"
+      }
+    ],
+    "solvedPercentage": 30,
+    "order": 60
+  }
+]

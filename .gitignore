@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+.env.production
+.next/
+dist/
+.vercel/
+cli_v2.22.0.exe
+*.log
+.DS_Store
+Thumbs.db
+*.bak
+ai-usage-log.txt

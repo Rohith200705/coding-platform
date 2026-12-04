@@ -1,0 +1,14 @@
+services:
+  - type: web_service
+    name: abtalks-backend
+    env: node
+    branch: main
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+    rootDir: backend
+    autoDeploy: true
+    healthCheckPath: /api/health

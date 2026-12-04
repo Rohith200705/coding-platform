@@ -1,0 +1,2010 @@
+[
+  {
+    "day": 1,
+    "title": "Hello World in C",
+    "slug": "c-hello-world",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "stdio"
+    ],
+    "description": "Write a C program that prints Hello, World! to stdout.",
+    "tutorial": "Use #include <stdio.h> and printf().\n\nKey Concept: Every C program needs #include directives for the functions you use. printf() is in stdio.h.",
+    "inputDescription": "No input.",
+    "outputDescription": "Output exactly: Hello, World!",
+    "examples": [
+      {
+        "input": "",
+        "output": "Hello, World!",
+        "explanation": "Print the greeting."
+      }
+    ],
+    "constraints": [
+      "Output must match exactly"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Hello, World!"
+      }
+    ],
+    "solvedPercentage": 95,
+    "order": 1
+  },
+  {
+    "day": 2,
+    "title": "Variable Sizes with sizeof",
+    "slug": "c-variable-sizes",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "types"
+    ],
+    "description": "Print the size in bytes of int, float, double, and char using sizeof.",
+    "tutorial": "Use sizeof() operator to get the size of each type in bytes.\n\nKey Concept: C is statically typed. Each variable has a fixed size determined at compile time.",
+    "inputDescription": "No input.",
+    "outputDescription": "Output the size of int, float, double, and char, one per line.",
+    "examples": [
+      {
+        "input": "",
+        "output": "4\n4\n8\n1",
+        "explanation": "Typical sizes on most systems."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "4\n4\n8\n1"
+      }
+    ],
+    "solvedPercentage": 90,
+    "order": 2
+  },
+  {
+    "day": 3,
+    "title": "Formatted Output with printf",
+    "slug": "c-printf-formatting",
+    "difficulty": "easy",
+    "topics": [
+      "stdio",
+      "formatting"
+    ],
+    "description": "Read an integer, a float, and a string, then print each using proper printf format specifiers.",
+    "tutorial": "Use %d for int, %f for float, %s for string.\n\nKey Concept: printf format specifiers control how data is displayed. Width and precision modifiers like %10.2f control spacing.",
+    "inputDescription": "An integer, a float, and a string separated by spaces.",
+    "outputDescription": "Print each value on its own line with proper formatting.",
+    "examples": [
+      {
+        "input": "42 3.14 hello",
+        "output": "42\n3.140000\nhello",
+        "explanation": "Default float prints 6 decimal places."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "42 3.14 hello",
+        "expectedOutput": "42\n3.140000\nhello"
+      }
+    ],
+    "solvedPercentage": 88,
+    "order": 3
+  },
+  {
+    "day": 4,
+    "title": "Reading Input with scanf",
+    "slug": "c-scanf-input",
+    "difficulty": "easy",
+    "topics": [
+      "stdio",
+      "input"
+    ],
+    "description": "Read two integers from stdin and print their sum.",
+    "tutorial": "Use scanf(\"%d %d\", &a, &b) to read integers. Note the & prefix for variables.\n\nKey Concept: scanf requires the address of variables (using &) to store input values.",
+    "inputDescription": "Two integers separated by a space.",
+    "outputDescription": "Print the sum of the two integers.",
+    "examples": [
+      {
+        "input": "3 7",
+        "output": "10",
+        "explanation": "3 + 7 = 10."
+      }
+    ],
+    "constraints": [
+      "-10000 <= a, b <= 10000"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 7",
+        "expectedOutput": "10"
+      },
+      {
+        "input": "-5 15",
+        "expectedOutput": "10"
+      }
+    ],
+    "solvedPercentage": 92,
+    "order": 4
+  },
+  {
+    "day": 5,
+    "title": "Arithmetic Operators",
+    "slug": "c-arithmetic-operators",
+    "difficulty": "easy",
+    "topics": [
+      "operators",
+      "arithmetic"
+    ],
+    "description": "Given two integers, print their sum, difference, product, quotient, and remainder.",
+    "tutorial": "Use +, -, *, /, and % operators.\n\nKey Concept: Integer division truncates toward zero. The % operator gives the remainder.",
+    "inputDescription": "Two integers a and b (b != 0).",
+    "outputDescription": "Print sum, difference, product, quotient, and remainder, one per line.",
+    "examples": [
+      {
+        "input": "10 3",
+        "output": "13\n7\n30\n3\n1",
+        "explanation": "10+3=13, 10-3=7, 10*3=30, 10/3=3, 10%3=1."
+      }
+    ],
+    "constraints": [
+      "b != 0"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10 3",
+        "expectedOutput": "13\n7\n30\n3\n1"
+      }
+    ],
+    "solvedPercentage": 93,
+    "order": 5
+  },
+  {
+    "day": 6,
+    "title": "If-Else Conditionals",
+    "slug": "c-conditionals",
+    "difficulty": "easy",
+    "topics": [
+      "conditionals"
+    ],
+    "description": "Read an integer and print Positive, Negative, or Zero.",
+    "tutorial": "Use if, else if, else to check conditions.\n\nKey Concept: C uses non-zero as true and zero as false in conditionals.",
+    "inputDescription": "A single integer.",
+    "outputDescription": "Print Positive, Negative, or Zero.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "Positive"
+      },
+      {
+        "input": "-3",
+        "output": "Negative"
+      },
+      {
+        "input": "0",
+        "output": "Zero"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "Positive"
+      },
+      {
+        "input": "-3",
+        "expectedOutput": "Negative"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "Zero"
+      }
+    ],
+    "solvedPercentage": 91,
+    "order": 6
+  },
+  {
+    "day": 7,
+    "title": "For Loop Multiplication Table",
+    "slug": "c-for-loop-table",
+    "difficulty": "easy",
+    "topics": [
+      "loops",
+      "for"
+    ],
+    "description": "Print the multiplication table for a given number N from 1 to 10.",
+    "tutorial": "Use a for loop from 1 to 10.\n\nKey Concept: for(init; condition; update) is the standard loop structure in C.",
+    "inputDescription": "An integer N.",
+    "outputDescription": "Print N*1 through N*10, one per line.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "5\n10\n15\n20\n25\n30\n35\n40\n45\n50"
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 100"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "5\n10\n15\n20\n25\n30\n35\n40\n45\n50"
+      }
+    ],
+    "solvedPercentage": 89,
+    "order": 7
+  },
+  {
+    "day": 8,
+    "title": "While Loop Digit Sum",
+    "slug": "c-while-digit-sum",
+    "difficulty": "easy",
+    "topics": [
+      "loops",
+      "while"
+    ],
+    "description": "Read an integer and compute the sum of its digits using a while loop.",
+    "tutorial": "Use while(n > 0) and extract digits with n % 10, then n /= 10.\n\nKey Concept: The modulo and division operations together let you process digits one by one.",
+    "inputDescription": "A positive integer.",
+    "outputDescription": "Print the sum of its digits.",
+    "examples": [
+      {
+        "input": "1234",
+        "output": "10",
+        "explanation": "1+2+3+4=10."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 1000000000"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1234",
+        "expectedOutput": "10"
+      },
+      {
+        "input": "999",
+        "expectedOutput": "27"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 8
+  },
+  {
+    "day": 9,
+    "title": "Array Basics",
+    "slug": "c-array-basics",
+    "difficulty": "easy",
+    "topics": [
+      "arrays"
+    ],
+    "description": "Read N integers into an array, then print them in reverse order.",
+    "tutorial": "Declare an array with int arr[N] and use a loop to read values.\n\nKey Concept: Arrays in C are contiguous blocks of memory. Indexing starts at 0.",
+    "inputDescription": "An integer N followed by N integers.",
+    "outputDescription": "Print the N integers in reverse order, space-separated.",
+    "examples": [
+      {
+        "input": "5 1 2 3 4 5",
+        "output": "5 4 3 2 1"
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 100"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 1 2 3 4 5",
+        "expectedOutput": "5 4 3 2 1"
+      }
+    ],
+    "solvedPercentage": 87,
+    "order": 9
+  },
+  {
+    "day": 10,
+    "title": "Pointer Basics",
+    "slug": "c-pointer-basics",
+    "difficulty": "easy",
+    "topics": [
+      "pointers",
+      "basics"
+    ],
+    "description": "Declare an integer, create a pointer to it, modify the value through the pointer, and print both the original and modified values.",
+    "tutorial": "Use & to get the address and * to dereference a pointer.\n\nKey Concept: A pointer stores the memory address of another variable. Use * to access the value at that address.",
+    "inputDescription": "An integer.",
+    "outputDescription": "Print the original value, then the value after modification through the pointer.",
+    "examples": [
+      {
+        "input": "42",
+        "output": "Original: 42\nModified: 100"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "42",
+        "expectedOutput": "Original: 42\nModified: 100"
+      }
+    ],
+    "solvedPercentage": 80,
+    "order": 10
+  },
+  {
+    "day": 11,
+    "title": "Pointer Arithmetic",
+    "slug": "c-pointer-arithmetic",
+    "difficulty": "medium",
+    "topics": [
+      "pointers",
+      "arithmetic"
+    ],
+    "description": "Given an array, use pointer arithmetic to traverse and print each element.",
+    "tutorial": "Pointers can be incremented to move through array elements.\n\nKey Concept: p+1 advances the pointer by sizeof(type) bytes, not 1 byte.",
+    "inputDescription": "An array of 5 integers.",
+    "outputDescription": "Print each element accessed via pointer arithmetic.",
+    "examples": [
+      {
+        "input": "10 20 30 40 50",
+        "output": "10 20 30 40 50"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10 20 30 40 50",
+        "expectedOutput": "10 20 30 40 50"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 11
+  },
+  {
+    "day": 12,
+    "title": "Swap Two Numbers via Pointers",
+    "slug": "c-pass-by-pointer",
+    "difficulty": "easy",
+    "topics": [
+      "pointers",
+      "functions"
+    ],
+    "description": "Write a function that swaps two integers using pointers. Read two numbers, swap them, and print the result.",
+    "tutorial": "Pass addresses to the function and dereference them to swap values.\n\nKey Concept: C passes arguments by value. To modify the original, pass a pointer.",
+    "inputDescription": "Two integers.",
+    "outputDescription": "Print them swapped.",
+    "examples": [
+      {
+        "input": "3 7",
+        "output": "7 3"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 7",
+        "expectedOutput": "7 3"
+      }
+    ],
+    "solvedPercentage": 75,
+    "order": 12
+  },
+  {
+    "day": 13,
+    "title": "Dynamic Memory with malloc",
+    "slug": "c-malloc",
+    "difficulty": "easy",
+    "topics": [
+      "memory",
+      "malloc"
+    ],
+    "description": "Read N integers, store them in a dynamically allocated array using malloc, and print them.",
+    "tutorial": "Use malloc(N * sizeof(int)) to allocate memory at runtime.\n\nKey Concept: malloc returns NULL on failure. Always check for NULL and free memory when done.",
+    "inputDescription": "An integer N followed by N integers.",
+    "outputDescription": "Print the N integers.",
+    "examples": [
+      {
+        "input": "3 10 20 30",
+        "output": "10 20 30"
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 1000"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 10 20 30",
+        "expectedOutput": "10 20 30"
+      }
+    ],
+    "solvedPercentage": 72,
+    "order": 13
+  },
+  {
+    "day": 14,
+    "title": "calloc and realloc",
+    "slug": "c-calloc-realloc",
+    "difficulty": "medium",
+    "topics": [
+      "memory",
+      "calloc",
+      "realloc"
+    ],
+    "description": "Start with a dynamically allocated array using calloc, then resize it using realloc.",
+    "tutorial": "calloc initializes memory to zero. realloc resizes existing allocations.\n\nKey Concept: realloc may move the block to a new location. Always assign to a temp pointer first to avoid leaks.",
+    "inputDescription": "Initial size N, then N values, then the new size M.",
+    "outputDescription": "Print array before and after realloc.",
+    "examples": [
+      {
+        "input": "2 1 2 4",
+        "output": "1 2\n1 2 0 0"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "2 1 2 4",
+        "expectedOutput": "1 2\n1 2 0 0"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 14
+  },
+  {
+    "day": 15,
+    "title": "Struct Basics - Point Distance",
+    "slug": "c-struct-basics",
+    "difficulty": "easy",
+    "topics": [
+      "structs"
+    ],
+    "description": "Define a Point struct with x and y, read two points, and compute the Euclidean distance.",
+    "tutorial": "Use struct keyword to define and dot notation to access members.\n\nKey Concept: Structs group related data. Use typedef to avoid repeating 'struct'.",
+    "inputDescription": "Four integers: x1 y1 x2 y2.",
+    "outputDescription": "Print the Euclidean distance rounded to 2 decimal places.",
+    "examples": [
+      {
+        "input": "0 0 3 4",
+        "output": "5.00"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <math.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "0 0 3 4",
+        "expectedOutput": "5.00"
+      }
+    ],
+    "solvedPercentage": 78,
+    "order": 15
+  },
+  {
+    "day": 16,
+    "title": "Struct with Strings",
+    "slug": "c-struct-strings",
+    "difficulty": "easy",
+    "topics": [
+      "structs",
+      "strings"
+    ],
+    "description": "Define a Student struct with name, age, and GPA. Read a student and print their info.",
+    "tutorial": "Use char arrays for strings in structs.\n\nKey Concept: C strings are null-terminated char arrays. Be careful with buffer sizes.",
+    "inputDescription": "A name, an age, and a GPA.",
+    "outputDescription": "Print the student's information formatted.",
+    "examples": [
+      {
+        "input": "Alice 20 3.85",
+        "output": "Name: Alice\nAge: 20\nGPA: 3.85"
+      }
+    ],
+    "constraints": [
+      "Name length <= 50"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "Alice 20 3.85",
+        "expectedOutput": "Name: Alice\nAge: 20\nGPA: 3.85"
+      }
+    ],
+    "solvedPercentage": 82,
+    "order": 16
+  },
+  {
+    "day": 17,
+    "title": "File Reading - Word Count",
+    "slug": "c-file-reading",
+    "difficulty": "easy",
+    "topics": [
+      "file-io"
+    ],
+    "description": "Read a text file and count the number of words, lines, and characters.",
+    "tutorial": "Use fopen, fgetc, and fclose.\n\nKey Concept: Always check if fopen returns NULL. Use 'r' mode for reading.",
+    "inputDescription": "A filename.",
+    "outputDescription": "Print lines, words, and characters count.",
+    "examples": [
+      {
+        "input": "test.txt",
+        "output": "Lines: 2\nWords: 4\nCharacters: 19"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "test.txt",
+        "expectedOutput": "Lines: 2\nWords: 4\nCharacters: 19"
+      }
+    ],
+    "solvedPercentage": 68,
+    "order": 17
+  },
+  {
+    "day": 18,
+    "title": "File Writing",
+    "slug": "c-file-writing",
+    "difficulty": "easy",
+    "topics": [
+      "file-io"
+    ],
+    "description": "Read integers from stdin and write them to a file, one per line.",
+    "tutorial": "Use fopen with 'w' mode and fprintf.\n\nKey Concept: 'w' mode truncates the file. Use 'a' mode to append.",
+    "inputDescription": "N followed by N integers.",
+    "outputDescription": "Write integers to output.txt, one per line. Print confirmation.",
+    "examples": [
+      {
+        "input": "3 10 20 30",
+        "output": "Written 3 numbers to output.txt"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 10 20 30",
+        "expectedOutput": "Written 3 numbers to output.txt"
+      }
+    ],
+    "solvedPercentage": 65,
+    "order": 18
+  },
+  {
+    "day": 19,
+    "title": "Linked List Insert and Print",
+    "slug": "c-linked-list-basics",
+    "difficulty": "medium",
+    "topics": [
+      "linked-lists",
+      "pointers"
+    ],
+    "description": "Implement a singly linked list with insert at head and print all nodes.",
+    "tutorial": "Define a node struct with data and next pointer. Use malloc to create nodes.\n\nKey Concept: Linked lists use dynamic memory and pointers to connect nodes.",
+    "inputDescription": "A sequence of integers to insert.",
+    "outputDescription": "Print the linked list after all insertions.",
+    "examples": [
+      {
+        "input": "5 1 2 3 4 5",
+        "output": "5 4 3 2 1"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 1 2 3 4 5",
+        "expectedOutput": "5 4 3 2 1"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 19
+  },
+  {
+    "day": 20,
+    "title": "Linked List Deletion",
+    "slug": "c-linked-list-delete",
+    "difficulty": "medium",
+    "topics": [
+      "linked-lists",
+      "memory"
+    ],
+    "description": "Implement deletion of a node by value from a singly linked list, freeing the deleted node.",
+    "tutorial": "Traverse the list, find the node, adjust pointers, and free memory.\n\nKey Concept: Always free deleted nodes to prevent memory leaks.",
+    "inputDescription": "A count N, then N values, then a value to delete.",
+    "outputDescription": "Print the list after deletion.",
+    "examples": [
+      {
+        "input": "5 1 2 3 4 5 3",
+        "output": "1 2 4 5"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 1 2 3 4 5 3",
+        "expectedOutput": "1 2 4 5"
+      }
+    ],
+    "solvedPercentage": 40,
+    "order": 20
+  },
+  {
+    "day": 21,
+    "title": "Stack Using Array",
+    "slug": "c-stack-array",
+    "difficulty": "easy",
+    "topics": [
+      "stacks",
+      "arrays"
+    ],
+    "description": "Implement a stack with push, pop, and peek operations using an array.",
+    "tutorial": "Use an array and a top index variable.\n\nKey Concept: A stack is LIFO (Last In, First Out). Check for overflow and underflow.",
+    "inputDescription": "A sequence of operations: push N, pop, peek.",
+    "outputDescription": "Print results of pop and peek operations.",
+    "examples": [
+      {
+        "input": "push 10 push 20 peek pop pop",
+        "output": "20\n20\n10"
+      }
+    ],
+    "constraints": [
+      "Max size 100"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "push 10 push 20 peek pop pop",
+        "expectedOutput": "20\n20\n10"
+      }
+    ],
+    "solvedPercentage": 60,
+    "order": 21
+  },
+  {
+    "day": 22,
+    "title": "Queue Using Array",
+    "slug": "c-queue-array",
+    "difficulty": "easy",
+    "topics": [
+      "queues",
+      "arrays"
+    ],
+    "description": "Implement a circular queue with enqueue and dequeue operations.",
+    "tutorial": "Use front and rear indices with modular arithmetic.\n\nKey Concept: A circular queue reuses empty space by wrapping around using modulo.",
+    "inputDescription": "A sequence of operations: enqueue N, dequeue.",
+    "outputDescription": "Print results of dequeue operations.",
+    "examples": [
+      {
+        "input": "enqueue 1 enqueue 2 enqueue 3 dequeue dequeue",
+        "output": "1\n2"
+      }
+    ],
+    "constraints": [
+      "Max size 10"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "enqueue 1 enqueue 2 enqueue 3 dequeue dequeue",
+        "expectedOutput": "1\n2"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 22
+  },
+  {
+    "day": 23,
+    "title": "Recursion: Factorial",
+    "slug": "c-recursion-factorial",
+    "difficulty": "easy",
+    "topics": [
+      "recursion"
+    ],
+    "description": "Write a recursive function to compute the factorial of a non-negative integer.",
+    "tutorial": "Base case: 0! = 1. Recursive case: n! = n * (n-1)!.\n\nKey Concept: Recursion uses the call stack. Each call must have a base case to avoid infinite recursion.",
+    "inputDescription": "A non-negative integer N.",
+    "outputDescription": "Print N!.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "120"
+      }
+    ],
+    "constraints": [
+      "0 <= N <= 20"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "120"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "1"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 23
+  },
+  {
+    "day": 24,
+    "title": "Recursion: Fibonacci",
+    "slug": "c-recursion-fibonacci",
+    "difficulty": "easy",
+    "topics": [
+      "recursion"
+    ],
+    "description": "Write a recursive function to compute the Nth Fibonacci number.",
+    "tutorial": "Base cases: F(0)=0, F(1)=1. Recursive: F(n)=F(n-1)+F(n-2).\n\nKey Concept: Simple recursion for Fibonacci has exponential time complexity due to overlapping subproblems.",
+    "inputDescription": "A non-negative integer N.",
+    "outputDescription": "Print the Nth Fibonacci number.",
+    "examples": [
+      {
+        "input": "7",
+        "output": "13"
+      }
+    ],
+    "constraints": [
+      "0 <= N <= 30"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "7",
+        "expectedOutput": "13"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "0"
+      }
+    ],
+    "solvedPercentage": 78,
+    "order": 24
+  },
+  {
+    "day": 25,
+    "title": "Bitwise AND, OR, XOR",
+    "slug": "c-bitwise-ops",
+    "difficulty": "easy",
+    "topics": [
+      "bitwise"
+    ],
+    "description": "Read two integers and print their bitwise AND, OR, and XOR.",
+    "tutorial": "Use &, |, and ^ operators.\n\nKey Concept: Bitwise operations work on individual bits. Useful for flags, masks, and low-level programming.",
+    "inputDescription": "Two integers.",
+    "outputDescription": "Print AND, OR, XOR, each on a new line.",
+    "examples": [
+      {
+        "input": "12 10",
+        "output": "8\n14\n6"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "12 10",
+        "expectedOutput": "8\n14\n6"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 25
+  },
+  {
+    "day": 26,
+    "title": "Bit Counting",
+    "slug": "c-bit-counting",
+    "difficulty": "medium",
+    "topics": [
+      "bitwise"
+    ],
+    "description": "Count the number of set bits (1s) in the binary representation of an integer.",
+    "tutorial": "Use n & (n-1) to clear the lowest set bit repeatedly.\n\nKey Concept: Brian Kernighan's algorithm counts set bits in O(number of set bits) time.",
+    "inputDescription": "An integer.",
+    "outputDescription": "Print the number of set bits.",
+    "examples": [
+      {
+        "input": "13",
+        "output": "3",
+        "explanation": "13 in binary is 1101, which has 3 set bits."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "13",
+        "expectedOutput": "3"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "0"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 26
+  },
+  {
+    "day": 27,
+    "title": "Preprocessor Macros",
+    "slug": "c-preprocessor",
+    "difficulty": "easy",
+    "topics": [
+      "preprocessing",
+      "macros"
+    ],
+    "description": "Define macros for MIN, MAX, and SQUARE. Use them in a program.",
+    "tutorial": "Use #define to create macros. Macros are text substitutions before compilation.\n\nKey Concept: Macros are not type-safe. Use parentheses around parameters.",
+    "inputDescription": "Three integers.",
+    "outputDescription": "Print the min, max, and square of the third number.",
+    "examples": [
+      {
+        "input": "5 10 3",
+        "output": "Min: 5\nMax: 10\nSquare: 9"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 10 3",
+        "expectedOutput": "Min: 5\nMax: 10\nSquare: 9"
+      }
+    ],
+    "solvedPercentage": 72,
+    "order": 27
+  },
+  {
+    "day": 28,
+    "title": "Conditional Compilation",
+    "slug": "c-conditional-compilation",
+    "difficulty": "medium",
+    "topics": [
+      "preprocessing"
+    ],
+    "description": "Write a program that outputs different results based on a #define DEBUG flag.",
+    "tutorial": "Use #ifdef, #ifndef, #endif for conditional compilation.\n\nKey Concept: Conditional compilation lets you include/exclude code at compile time.",
+    "inputDescription": "An integer.",
+    "outputDescription": "In debug mode print extra info; in normal mode just the value.",
+    "examples": [
+      {
+        "input": "42",
+        "output": "DEBUG: x=42\nValue: 42"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "42",
+        "expectedOutput": "DEBUG: x=42\nValue: 42"
+      }
+    ],
+    "solvedPercentage": 50,
+    "order": 28
+  },
+  {
+    "day": 29,
+    "title": "Matrix Transpose",
+    "slug": "c-multidim-arrays",
+    "difficulty": "easy",
+    "topics": [
+      "arrays",
+      "matrices"
+    ],
+    "description": "Read a 3x3 matrix and print its transpose.",
+    "tutorial": "Access elements with arr[i][j]. Transpose swaps rows and columns.\n\nKey Concept: Multi-dimensional arrays are stored in row-major order in C.",
+    "inputDescription": "9 integers forming a 3x3 matrix.",
+    "outputDescription": "Print the transposed matrix.",
+    "examples": [
+      {
+        "input": "1 2 3 4 5 6 7 8 9",
+        "output": "1 4 7\n2 5 8\n3 6 9"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1 2 3 4 5 6 7 8 9",
+        "expectedOutput": "1 4 7\n2 5 8\n3 6 9"
+      }
+    ],
+    "solvedPercentage": 68,
+    "order": 29
+  },
+  {
+    "day": 30,
+    "title": "String Reversal with Pointers",
+    "slug": "c-string-reverse",
+    "difficulty": "medium",
+    "topics": [
+      "strings",
+      "pointers"
+    ],
+    "description": "Reverse a string in-place using two pointers.",
+    "tutorial": "Use two pointers, one at the start and one at the end, swapping characters.\n\nKey Concept: Strings in C are mutable char arrays terminated by null.",
+    "inputDescription": "A string.",
+    "outputDescription": "Print the reversed string.",
+    "examples": [
+      {
+        "input": "hello",
+        "output": "olleh"
+      }
+    ],
+    "constraints": [
+      "String length <= 100"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "hello",
+        "expectedOutput": "olleh"
+      },
+      {
+        "input": "abc",
+        "expectedOutput": "cba"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 30
+  },
+  {
+    "day": 31,
+    "title": "Dynamic Array (Resizable Buffer)",
+    "slug": "c-dynamic-array",
+    "difficulty": "medium",
+    "topics": [
+      "memory",
+      "data-structures"
+    ],
+    "description": "Implement a dynamic array that grows automatically when full.",
+    "tutorial": "Track capacity and size. When full, realloc to double the capacity.\n\nKey Concept: Dynamic arrays amortize the cost of resizing by doubling capacity.",
+    "inputDescription": "A sequence of integers to insert (0 to stop).",
+    "outputDescription": "Print the final array contents and size.",
+    "examples": [
+      {
+        "input": "1 2 3 4 5 0",
+        "output": "Size: 5\n1 2 3 4 5"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1 2 3 4 5 0",
+        "expectedOutput": "Size: 5\n1 2 3 4 5"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 31
+  },
+  {
+    "day": 32,
+    "title": "Hash Table with Chaining",
+    "slug": "c-hash-table",
+    "difficulty": "hard",
+    "topics": [
+      "hash-tables",
+      "data-structures"
+    ],
+    "description": "Implement a hash table with separate chaining for collision resolution.",
+    "tutorial": "Use an array of linked lists. Hash the key to find the bucket, then search the chain.\n\nKey Concept: Hash functions map keys to indices. Chaining handles collisions by storing multiple items per bucket.",
+    "inputDescription": "A sequence of put/get operations.",
+    "outputDescription": "Print the value for each get operation, or -1 if not found.",
+    "examples": [
+      {
+        "input": "put 1 100 put 2 200 get 1 get 3",
+        "output": "100\n-1"
+      }
+    ],
+    "constraints": [
+      "Table size: 10"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n#include <string.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "put 1 100 put 2 200 get 1 get 3",
+        "expectedOutput": "100\n-1"
+      }
+    ],
+    "solvedPercentage": 20,
+    "order": 32
+  },
+  {
+    "day": 33,
+    "title": "Binary Tree Traversal",
+    "slug": "c-binary-tree",
+    "difficulty": "medium",
+    "topics": [
+      "binary-trees",
+      "recursion"
+    ],
+    "description": "Build a binary search tree from input and print inorder, preorder, and postorder traversals.",
+    "tutorial": "Use recursion: visit left, process node, visit right (inorder).\n\nKey Concept: Binary trees are naturally recursive structures. Each traversal order serves different purposes.",
+    "inputDescription": "A sequence of values to insert into a BST.",
+    "outputDescription": "Print all three traversals.",
+    "examples": [
+      {
+        "input": "5 3 7 1 4",
+        "output": "Inorder: 1 3 4 5 7\nPreorder: 5 3 1 4 7\nPostorder: 1 4 3 7 5"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 5 3 7 1 4",
+        "expectedOutput": "Inorder: 1 3 4 5 7\nPreorder: 5 3 1 4 7\nPostorder: 1 4 3 7 5"
+      }
+    ],
+    "solvedPercentage": 38,
+    "order": 33
+  },
+  {
+    "day": 34,
+    "title": "BST Search and Min/Max",
+    "slug": "c-bst-operations",
+    "difficulty": "medium",
+    "topics": [
+      "bst",
+      "trees"
+    ],
+    "description": "Implement BST insert, search, and find min/max operations.",
+    "tutorial": "BST property: left < root < right. Search and insert follow this ordering.\n\nKey Concept: BST operations are O(h) where h is the height.",
+    "inputDescription": "A sequence of insertions and search queries.",
+    "outputDescription": "Print found/not found for searches, and min/max values.",
+    "examples": [
+      {
+        "input": "5 3 7 search 3 search 6 min max",
+        "output": "Found\nNot Found\nMin: 3\nMax: 7"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n#include <string.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 3 7 search 3 search 6 min max",
+        "expectedOutput": "Found\nNot Found\nMin: 3\nMax: 7"
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 34
+  },
+  {
+    "day": 35,
+    "title": "Min Heap Implementation",
+    "slug": "c-min-heap",
+    "difficulty": "hard",
+    "topics": [
+      "heaps",
+      "data-structures"
+    ],
+    "description": "Implement a min heap with insert and extract-min operations using an array.",
+    "tutorial": "Use an array. Parent of i is (i-1)/2. Children are 2i+1 and 2i+2.\n\nKey Concept: Heap property: parent <= children. Sift-up after insert, sift-down after extract.",
+    "inputDescription": "A sequence of operations: insert N, extract.",
+    "outputDescription": "Print results of extract operations.",
+    "examples": [
+      {
+        "input": "insert 5 insert 3 insert 7 insert 1 extract extract",
+        "output": "1\n3"
+      }
+    ],
+    "constraints": [
+      "Max size 100"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "insert 5 insert 3 insert 7 insert 1 extract extract",
+        "expectedOutput": "1\n3"
+      }
+    ],
+    "solvedPercentage": 18,
+    "order": 35
+  },
+  {
+    "day": 36,
+    "title": "Graph Basics - Adjacency List",
+    "slug": "c-graph-basics",
+    "difficulty": "medium",
+    "topics": [
+      "graphs"
+    ],
+    "description": "Represent a graph using adjacency lists and print the adjacency list representation.",
+    "tutorial": "Use an array of linked lists, one per vertex.\n\nKey Concept: Adjacency lists are memory-efficient for sparse graphs compared to adjacency matrices.",
+    "inputDescription": "Number of vertices V, number of edges E, then E pairs (u, v).",
+    "outputDescription": "Print the adjacency list for each vertex.",
+    "examples": [
+      {
+        "input": "4 4 0 1 0 2 1 3 2 3",
+        "output": "0: 1 2\n1: 0 3\n2: 0 3\n3: 1 2"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4 4 0 1 0 2 1 3 2 3",
+        "expectedOutput": "0: 1 2\n1: 0 3\n2: 0 3\n3: 1 2"
+      }
+    ],
+    "solvedPercentage": 30,
+    "order": 36
+  },
+  {
+    "day": 37,
+    "title": "Bubble Sort",
+    "slug": "c-bubble-sort",
+    "difficulty": "easy",
+    "topics": [
+      "sorting",
+      "algorithms"
+    ],
+    "description": "Implement bubble sort to sort an array of integers in ascending order.",
+    "tutorial": "Repeatedly compare adjacent elements and swap if out of order.\n\nKey Concept: Bubble sort has O(n^2) time complexity. Optimized version stops early if no swaps occur.",
+    "inputDescription": "An integer N followed by N integers.",
+    "outputDescription": "Print the sorted array.",
+    "examples": [
+      {
+        "input": "5 5 3 1 4 2",
+        "output": "1 2 3 4 5"
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 100"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 5 3 1 4 2",
+        "expectedOutput": "1 2 3 4 5"
+      }
+    ],
+    "solvedPercentage": 75,
+    "order": 37
+  },
+  {
+    "day": 38,
+    "title": "Selection Sort",
+    "slug": "c-selection-sort",
+    "difficulty": "easy",
+    "topics": [
+      "sorting",
+      "algorithms"
+    ],
+    "description": "Implement selection sort to sort an array of integers.",
+    "tutorial": "Find the minimum element in the unsorted portion and swap it into position.\n\nKey Concept: Selection sort performs exactly n(n-1)/2 comparisons regardless of input.",
+    "inputDescription": "An integer N followed by N integers.",
+    "outputDescription": "Print the sorted array.",
+    "examples": [
+      {
+        "input": "5 64 25 12 22 11",
+        "output": "11 12 22 25 64"
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 100"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 64 25 12 22 11",
+        "expectedOutput": "11 12 22 25 64"
+      }
+    ],
+    "solvedPercentage": 72,
+    "order": 38
+  },
+  {
+    "day": 39,
+    "title": "Insertion Sort",
+    "slug": "c-insertion-sort",
+    "difficulty": "easy",
+    "topics": [
+      "sorting",
+      "algorithms"
+    ],
+    "description": "Implement insertion sort to sort an array of integers.",
+    "tutorial": "Build the sorted array one element at a time by inserting each element into its correct position.\n\nKey Concept: Insertion sort is efficient for nearly sorted data and runs in O(n) for best case.",
+    "inputDescription": "An integer N followed by N integers.",
+    "outputDescription": "Print the sorted array.",
+    "examples": [
+      {
+        "input": "5 12 11 13 5 6",
+        "output": "5 6 11 12 13"
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 100"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 12 11 13 5 6",
+        "expectedOutput": "5 6 11 12 13"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 39
+  },
+  {
+    "day": 40,
+    "title": "Merge Sort",
+    "slug": "c-merge-sort",
+    "difficulty": "medium",
+    "topics": [
+      "sorting",
+      "algorithms",
+      "recursion"
+    ],
+    "description": "Implement merge sort to sort an array of integers.",
+    "tutorial": "Divide the array in half, recursively sort each half, then merge.\n\nKey Concept: Merge sort has O(n log n) time complexity and requires O(n) extra space.",
+    "inputDescription": "An integer N followed by N integers.",
+    "outputDescription": "Print the sorted array.",
+    "examples": [
+      {
+        "input": "7 38 27 43 3 9 82 10",
+        "output": "3 9 10 27 38 43 82"
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 1000"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "7 38 27 43 3 9 82 10",
+        "expectedOutput": "3 9 10 27 38 43 82"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 40
+  },
+  {
+    "day": 41,
+    "title": "Quick Sort",
+    "slug": "c-quick-sort",
+    "difficulty": "medium",
+    "topics": [
+      "sorting",
+      "algorithms"
+    ],
+    "description": "Implement quick sort to sort an array of integers.",
+    "tutorial": "Choose a pivot, partition the array so smaller elements go left and larger go right, then recurse.\n\nKey Concept: Quick sort has O(n log n) average time but O(n^2) worst case. In-place sorting.",
+    "inputDescription": "An integer N followed by N integers.",
+    "outputDescription": "Print the sorted array.",
+    "examples": [
+      {
+        "input": "6 10 7 8 9 1 5",
+        "output": "1 5 7 8 9 10"
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 1000"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "6 10 7 8 9 1 5",
+        "expectedOutput": "1 5 7 8 9 10"
+      }
+    ],
+    "solvedPercentage": 32,
+    "order": 41
+  },
+  {
+    "day": 42,
+    "title": "Linear Search",
+    "slug": "c-linear-search",
+    "difficulty": "easy",
+    "topics": [
+      "searching",
+      "algorithms"
+    ],
+    "description": "Implement linear search to find an element in an array.",
+    "tutorial": "Iterate through each element and check for a match.\n\nKey Concept: Linear search works on unsorted arrays and has O(n) time complexity.",
+    "inputDescription": "Array size N, N integers, then the target value.",
+    "outputDescription": "Print the index of the target (0-based) or -1 if not found.",
+    "examples": [
+      {
+        "input": "5 2 4 6 8 10 6",
+        "output": "2"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 2 4 6 8 10 6",
+        "expectedOutput": "2"
+      },
+      {
+        "input": "3 1 2 3 5",
+        "expectedOutput": "-1"
+      }
+    ],
+    "solvedPercentage": 80,
+    "order": 42
+  },
+  {
+    "day": 43,
+    "title": "Binary Search",
+    "slug": "c-binary-search",
+    "difficulty": "easy",
+    "topics": [
+      "searching",
+      "algorithms"
+    ],
+    "description": "Implement binary search on a sorted array.",
+    "tutorial": "Compare the target with the middle element and eliminate half the search space.\n\nKey Concept: Binary search requires a sorted array and runs in O(log n) time.",
+    "inputDescription": "Array size N, N sorted integers, then the target value.",
+    "outputDescription": "Print the index of the target (0-based) or -1 if not found.",
+    "examples": [
+      {
+        "input": "6 2 5 8 12 16 23 8",
+        "output": "2"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "6 2 5 8 12 16 23 8",
+        "expectedOutput": "2"
+      },
+      {
+        "input": "3 1 3 5 4",
+        "expectedOutput": "-1"
+      }
+    ],
+    "solvedPercentage": 68,
+    "order": 43
+  },
+  {
+    "day": 44,
+    "title": "BFS on a Graph",
+    "slug": "c-bfs",
+    "difficulty": "medium",
+    "topics": [
+      "graphs",
+      "bfs"
+    ],
+    "description": "Implement breadth-first search on a graph using an adjacency list.",
+    "tutorial": "Use a queue to visit nodes level by level.\n\nKey Concept: BFS explores all neighbors at the current depth before moving to the next level. Useful for shortest path in unweighted graphs.",
+    "inputDescription": "V, E, then E edges (u, v), then the starting vertex.",
+    "outputDescription": "Print the BFS traversal order.",
+    "examples": [
+      {
+        "input": "4 4 0 1 0 2 1 3 2 3 0",
+        "output": "0 1 2 3"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4 4 0 1 0 2 1 3 2 3 0",
+        "expectedOutput": "0 1 2 3"
+      }
+    ],
+    "solvedPercentage": 28,
+    "order": 44
+  },
+  {
+    "day": 45,
+    "title": "DFS on a Graph",
+    "slug": "c-dfs",
+    "difficulty": "medium",
+    "topics": [
+      "graphs",
+      "dfs"
+    ],
+    "description": "Implement depth-first search on a graph using an adjacency list.",
+    "tutorial": "Use recursion (call stack) or an explicit stack to explore as deep as possible before backtracking.\n\nKey Concept: DFS is useful for detecting cycles, topological sorting, and finding connected components.",
+    "inputDescription": "V, E, then E edges (u, v), then the starting vertex.",
+    "outputDescription": "Print the DFS traversal order.",
+    "examples": [
+      {
+        "input": "4 4 0 1 0 2 1 3 2 3 0",
+        "output": "0 1 3 2"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4 4 0 1 0 2 1 3 2 3 0",
+        "expectedOutput": "0 1 3 2"
+      }
+    ],
+    "solvedPercentage": 25,
+    "order": 45
+  },
+  {
+    "day": 46,
+    "title": "Dynamic Programming: Coin Change",
+    "slug": "c-dp-coin-change",
+    "difficulty": "medium",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "description": "Given coin denominations and a target amount, find the minimum number of coins needed.",
+    "tutorial": "Use a bottom-up DP table. dp[i] = min coins needed for amount i.\n\nKey Concept: Optimal substructure: dp[i] = min(dp[i - coin] + 1) for each coin.",
+    "inputDescription": "Number of coin types, denominations, then the target amount.",
+    "outputDescription": "Print the minimum number of coins, or -1 if impossible.",
+    "examples": [
+      {
+        "input": "3 1 2 5 11",
+        "output": "3",
+        "explanation": "5 + 5 + 1 = 11"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <limits.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 1 2 5 11",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 30,
+    "order": 46
+  },
+  {
+    "day": 47,
+    "title": "Dynamic Programming: Knapsack 0/1",
+    "slug": "c-dp-knapsack",
+    "difficulty": "hard",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "description": "Given items with weights and values and a knapsack capacity, find the maximum value.",
+    "tutorial": "Use a 2D DP table. dp[i][w] = max value using first i items with capacity w.\n\nKey Concept: For each item, decide to include or exclude it based on capacity.",
+    "inputDescription": "Number of items, then weight and value for each, then capacity.",
+    "outputDescription": "Print the maximum value achievable.",
+    "examples": [
+      {
+        "input": "3 10 60 20 100 30 120 50",
+        "output": "220"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 10 60 20 100 30 120 50",
+        "expectedOutput": "220"
+      }
+    ],
+    "solvedPercentage": 15,
+    "order": 47
+  },
+  {
+    "day": 48,
+    "title": "Dijkstra's Shortest Path",
+    "slug": "c-dijkstra",
+    "difficulty": "hard",
+    "topics": [
+      "graphs",
+      "shortest-path"
+    ],
+    "description": "Implement Dijkstra's algorithm to find the shortest path from a source to all vertices.",
+    "tutorial": "Use a priority queue (or simple array) to greedily select the closest unvisited vertex.\n\nKey Concept: Dijkstra's works on weighted graphs with non-negative weights. O(V^2) with array, O((V+E)logV) with heap.",
+    "inputDescription": "V, E, then E weighted edges (u, v, w), then the source vertex.",
+    "outputDescription": "Print shortest distance to each vertex.",
+    "examples": [
+      {
+        "input": "5 7 0 1 4 0 2 1 1 3 1 2 1 2 3 5 3 4 3 4 4 2 0",
+        "output": "0 2 1 3 6"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <limits.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5 7 0 1 4 0 2 1 1 3 1 2 1 2 3 5 3 4 3 4 4 2 0",
+        "expectedOutput": "0 2 1 3 6"
+      }
+    ],
+    "solvedPercentage": 12,
+    "order": 48
+  },
+  {
+    "day": 49,
+    "title": "Dynamic Programming: Longest Common Subsequence",
+    "slug": "c-dp-lcs",
+    "difficulty": "medium",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "description": "Find the length of the longest common subsequence of two strings.",
+    "tutorial": "Use a 2D DP table. If characters match, dp[i][j] = dp[i-1][j-1]+1, else max of neighbors.\n\nKey Concept: LCS is a classic DP problem with O(mn) time and space.",
+    "inputDescription": "Two strings.",
+    "outputDescription": "Print the length of the LCS.",
+    "examples": [
+      {
+        "input": "abcde ace",
+        "output": "3",
+        "explanation": "LCS is ace."
+      }
+    ],
+    "constraints": [
+      "String lengths <= 1000"
+    ],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "abcde ace",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 25,
+    "order": 49
+  },
+  {
+    "day": 50,
+    "title": "Dynamic Programming: Longest Increasing Subsequence",
+    "slug": "c-dp-lis",
+    "difficulty": "medium",
+    "topics": [
+      "dynamic-programming"
+    ],
+    "description": "Find the length of the longest strictly increasing subsequence in an array.",
+    "tutorial": "Use DP where dp[i] = length of LIS ending at index i.\n\nKey Concept: For each element, check all previous elements to find the longest subsequence it can extend.",
+    "inputDescription": "Array size N followed by N integers.",
+    "outputDescription": "Print the length of the LIS.",
+    "examples": [
+      {
+        "input": "6 10 9 2 5 3 7",
+        "output": "4",
+        "explanation": "LIS is 2, 3, 7 or 2, 5, 7."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "6 10 9 2 5 3 7",
+        "expectedOutput": "4"
+      }
+    ],
+    "solvedPercentage": 22,
+    "order": 50
+  },
+  {
+    "day": 51,
+    "title": "System Programming: File Metadata",
+    "slug": "c-file-metadata",
+    "difficulty": "medium",
+    "topics": [
+      "system-programming",
+      "file-io"
+    ],
+    "description": "Use stat() to read file metadata: size, permissions, and modification time.",
+    "tutorial": "Include <sys/stat.h> and use stat() to fill a struct stat.\n\nKey Concept: The stat struct contains detailed filesystem information about a file.",
+    "inputDescription": "A filename.",
+    "outputDescription": "Print file size and modification time.",
+    "examples": [
+      {
+        "input": "test.txt",
+        "output": "Size: 1234\nModified: 1690000000"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <sys/stat.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "test.txt",
+        "expectedOutput": "Size: 1234\nModified: 1690000000"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 51
+  },
+  {
+    "day": 52,
+    "title": "Socket Programming: TCP Client",
+    "slug": "c-tcp-client",
+    "difficulty": "hard",
+    "topics": [
+      "networking",
+      "sockets"
+    ],
+    "description": "Write a TCP client that connects to a server, sends a message, and reads the response.",
+    "tutorial": "Use socket(), connect(), send(), and recv() system calls.\n\nKey Concept: TCP provides reliable, ordered, byte-stream communication between processes.",
+    "inputDescription": "A server address and port, then a message to send.",
+    "outputDescription": "Print the server's response.",
+    "examples": [
+      {
+        "input": "localhost 8080 Hello",
+        "output": "Server: Hello received"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <string.h>\n#include <sys/socket.h>\n#include <arpa/inet.h>\n#include <unistd.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "localhost 8080 Hello",
+        "expectedOutput": "Server: Hello received"
+      }
+    ],
+    "solvedPercentage": 10,
+    "order": 52
+  },
+  {
+    "day": 53,
+    "title": "Custom Memory Allocator",
+    "slug": "c-memory-allocator",
+    "difficulty": "hard",
+    "topics": [
+      "memory",
+      "system-programming"
+    ],
+    "description": "Implement a simple memory allocator with my_malloc and my_free using sbrk.",
+    "tutorial": "Use sbrk() to request memory from the OS. Maintain a linked list of free blocks.\n\nKey Concept: A basic allocator manages a heap, splitting and coalescing free blocks.",
+    "inputDescription": "A sequence of allocate and free operations.",
+    "outputDescription": "Print allocated addresses and confirm frees.",
+    "examples": [
+      {
+        "input": "alloc 64 alloc 128 free 0",
+        "output": "Allocated at 0x...\nAllocated at 0x...\nFreed block 0"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <unistd.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "alloc 64 alloc 128 free 0",
+        "expectedOutput": "Allocated at 0x...\nAllocated at 0x...\nFreed block 0"
+      }
+    ],
+    "solvedPercentage": 8,
+    "order": 53
+  },
+  {
+    "day": 54,
+    "title": "Simple Interpreter: Expression Evaluator",
+    "slug": "c-interpreter",
+    "difficulty": "medium",
+    "topics": [
+      "interpreters",
+      "parsing"
+    ],
+    "description": "Build a simple interpreter that evaluates arithmetic expressions with +, -, *, and parentheses.",
+    "tutorial": "Implement a recursive descent parser with operator precedence.\n\nKey Concept: Recursive descent parsing maps grammar rules to recursive functions.",
+    "inputDescription": "An arithmetic expression string.",
+    "outputDescription": "Print the evaluated result.",
+    "examples": [
+      {
+        "input": "3 + 5 * (2 - 1)",
+        "output": "8"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <ctype.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3 + 5 * (2 - 1)",
+        "expectedOutput": "8"
+      }
+    ],
+    "solvedPercentage": 18,
+    "order": 54
+  },
+  {
+    "day": 55,
+    "title": "Compiler Basics: Tokenizer",
+    "slug": "c-compiler-tokenizer",
+    "difficulty": "medium",
+    "topics": [
+      "compilers",
+      "parsing"
+    ],
+    "description": "Write a lexer that tokenizes a simple language into TOKEN_INT, TOKEN_PLUS, TOKEN_MINUS, TOKEN_LPAREN, TOKEN_RPAREN, and TOKEN_NUMBER.",
+    "tutorial": "Scan the input character by character, classifying each token.\n\nKey Concept: Lexical analysis is the first phase of compilation. It converts characters into tokens.",
+    "inputDescription": "A string of arithmetic tokens.",
+    "outputDescription": "Print each token and its type.",
+    "examples": [
+      {
+        "input": "3+5*(2-1)",
+        "output": "NUMBER(3)\nPLUS\nNUMBER(5)\nLPAREN\nNUMBER(2)\nMINUS\nNUMBER(1)\nRPAREN"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <ctype.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3+5*(2-1)",
+        "expectedOutput": "NUMBER(3)\nPLUS\nNUMBER(5)\nLPAREN\nNUMBER(2)\nMINUS\nNUMBER(1)\nRPAREN"
+      }
+    ],
+    "solvedPercentage": 15,
+    "order": 55
+  },
+  {
+    "day": 56,
+    "title": "Operating System Concepts: Process Fork",
+    "slug": "c-fork",
+    "difficulty": "medium",
+    "topics": [
+      "os",
+      "processes"
+    ],
+    "description": "Use fork() to create a child process. The child prints its PID and the parent prints the child's PID.",
+    "tutorial": "fork() returns 0 in the child and the child PID in the parent.\n\nKey Concept: fork() creates a copy of the process. Both processes continue from the fork() call.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print child PID and parent PID.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Child PID: 12345\nParent PID: 12344"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <unistd.h>\n#include <sys/types.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Child PID: 12345\nParent PID: 12344"
+      }
+    ],
+    "solvedPercentage": 20,
+    "order": 56
+  },
+  {
+    "day": 57,
+    "title": "Data Serialization: CSV Parser",
+    "slug": "c-csv-parser",
+    "difficulty": "medium",
+    "topics": [
+      "parsing",
+      "file-io"
+    ],
+    "description": "Parse a CSV file and print each field on a separate line.",
+    "tutorial": "Read the file character by character, splitting on commas and newlines.\n\nKey Concept: CSV parsing must handle quoted fields, escaped characters, and different line endings.",
+    "inputDescription": "A CSV string with headers and data rows.",
+    "outputDescription": "Print each field, one per line.",
+    "examples": [
+      {
+        "input": "name,age,city\nAlice,30,NYC\nBob,25,LA",
+        "output": "name\nage\ncity\nAlice\n30\nNYC\nBob\n25\nLA"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "name,age,city\nAlice,30,NYC\nBob,25,LA",
+        "expectedOutput": "name\nage\ncity\nAlice\n30\nNYC\nBob\n25\nLA"
+      }
+    ],
+    "solvedPercentage": 28,
+    "order": 57
+  },
+  {
+    "day": 58,
+    "title": "Error Handling and Debugging",
+    "slug": "c-error-handling",
+    "difficulty": "easy",
+    "topics": [
+      "error-handling",
+      "debugging"
+    ],
+    "description": "Write a robust program that handles file open errors, invalid input, and uses errno for error reporting.",
+    "tutorial": "Check return values of system calls. Use errno and perror() for error messages.\n\nKey Concept: In C, errors are signaled by return values, not exceptions. Always check for errors.",
+    "inputDescription": "A filename to open.",
+    "outputDescription": "Print success message or error details.",
+    "examples": [
+      {
+        "input": "nonexistent.txt",
+        "output": "Error: No such file or directory"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <errno.h>\n#include <string.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "nonexistent.txt",
+        "expectedOutput": "Error: No such file or directory"
+      }
+    ],
+    "solvedPercentage": 60,
+    "order": 58
+  },
+  {
+    "day": 59,
+    "title": "Performance Profiling",
+    "slug": "c-profiling",
+    "difficulty": "medium",
+    "topics": [
+      "optimization",
+      "performance"
+    ],
+    "description": "Measure the execution time of a sorting algorithm using clock() and compute operations per second.",
+    "tutorial": "Use clock() to measure CPU time consumed.\n\nKey Concept: Performance profiling helps identify bottlenecks. clock() measures CPU time, not wall time.",
+    "inputDescription": "An integer N (array size).",
+    "outputDescription": "Print the sorted array, execution time, and operations per second.",
+    "examples": [
+      {
+        "input": "10000",
+        "output": "Sorted 10000 elements in 0.012s\n769230 ops/sec"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n#include <time.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10000",
+        "expectedOutput": "Sorted 10000 elements in 0.012s\n769230 ops/sec"
+      }
+    ],
+    "solvedPercentage": 25,
+    "order": 59
+  },
+  {
+    "day": 60,
+    "title": "Final Project: Build a Shell",
+    "slug": "c-shell",
+    "difficulty": "hard",
+    "topics": [
+      "system-programming",
+      "processes",
+      "io"
+    ],
+    "description": "Build a simple Unix shell that can execute commands, handle cd, and support piping.",
+    "tutorial": "Use fork(), execvp(), and pipe() to run commands.\n\nKey Concept: A shell reads commands, parses them, forks child processes, and replaces them with exec.",
+    "inputDescription": "A sequence of shell commands (ls, echo, cd, exit).",
+    "outputDescription": "Execute commands and print their output.",
+    "examples": [
+      {
+        "input": "echo hello\nexit",
+        "output": "hello"
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "c": "#include <stdio.h>\n#include <stdlib.h>\n#include <string.h>\n#include <unistd.h>\n#include <sys/wait.h>\n\nint main() {\n    // Write your solution here\n    return 0;\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "echo hello\nexit",
+        "expectedOutput": "hello"
+      }
+    ],
+    "solvedPercentage": 5,
+    "order": 60
+  }
+]

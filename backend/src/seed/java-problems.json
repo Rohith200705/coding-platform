@@ -1,0 +1,1991 @@
+[
+  {
+    "day": 1,
+    "title": "Hello World in Java",
+    "slug": "java-hello-world",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "output"
+    ],
+    "description": "Write a Java program that prints Hello, World! to stdout.",
+    "tutorial": "Use System.out.println().\n\nKey Concept: Java programs live inside classes. The main method is the entry point: public static void main(String[] args).",
+    "inputDescription": "No input.",
+    "outputDescription": "Output exactly: Hello, World!",
+    "examples": [
+      {
+        "input": "",
+        "output": "Hello, World!",
+        "explanation": "Print the greeting."
+      }
+    ],
+    "constraints": [
+      "Output must match exactly"
+    ],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Hello, World!"
+      }
+    ],
+    "solvedPercentage": 95,
+    "order": 1
+  },
+  {
+    "day": 2,
+    "title": "Variables and Data Types",
+    "slug": "java-variables-types",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "variables"
+    ],
+    "description": "Declare variables of different types and print their values.",
+    "tutorial": "Java has primitive types: int, double, char, boolean. Use String for text.\n\nKey Concept: Variables must be declared with a type before use.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print an int, double, char, boolean, and String each on its own line.",
+    "examples": [
+      {
+        "input": "",
+        "output": "42\n3.14\nA\ntrue\nHello",
+        "explanation": "Print sample values."
+      }
+    ],
+    "constraints": [
+      "Use the exact values shown."
+    ],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "42\n3.14\nA\ntrue\nHello"
+      }
+    ],
+    "solvedPercentage": 90,
+    "order": 2
+  },
+  {
+    "day": 3,
+    "title": "Reading Input with Scanner",
+    "slug": "java-scanner-input",
+    "difficulty": "easy",
+    "topics": [
+      "basics",
+      "input"
+    ],
+    "description": "Read an integer and a string from stdin using Scanner.",
+    "tutorial": "Import java.util.Scanner. Create a Scanner object with System.in. Use nextInt() and next().\n\nKey Concept: Always close the Scanner or use try-with-resources.",
+    "inputDescription": "Line 1: an integer n.\nLine 2: a word.",
+    "outputDescription": "Print the integer, then the word.",
+    "examples": [
+      {
+        "input": "10\nhello",
+        "output": "10\nhello",
+        "explanation": "Echo the inputs."
+      }
+    ],
+    "constraints": [
+      "The integer fits in 32 bits."
+    ],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10\nhello",
+        "expectedOutput": "10\nhello"
+      }
+    ],
+    "solvedPercentage": 88,
+    "order": 3
+  },
+  {
+    "day": 4,
+    "title": "Arithmetic Operators",
+    "slug": "java-arithmetic-operators",
+    "difficulty": "easy",
+    "topics": [
+      "operators",
+      "arithmetic"
+    ],
+    "description": "Given two integers, print their sum, difference, product, quotient, and remainder.",
+    "tutorial": "Use +, -, *, /, and % operators.\n\nKey Concept: Integer division truncates toward zero.",
+    "inputDescription": "Two integers a and b on separate lines.",
+    "outputDescription": "Print sum, difference, product, quotient, and remainder each on a new line.",
+    "examples": [
+      {
+        "input": "10\n3",
+        "output": "13\n7\n30\n3\n1",
+        "explanation": "Standard arithmetic."
+      }
+    ],
+    "constraints": [
+      "b != 0."
+    ],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10\n3",
+        "expectedOutput": "13\n7\n30\n3\n1"
+      }
+    ],
+    "solvedPercentage": 92,
+    "order": 4
+  },
+  {
+    "day": 5,
+    "title": "If-Else Conditionals",
+    "slug": "java-conditionals",
+    "difficulty": "easy",
+    "topics": [
+      "conditionals"
+    ],
+    "description": "Given an integer, print positive, negative, or zero.",
+    "tutorial": "Use if, else if, and else to branch on conditions.\n\nKey Concept: Comparison operators return boolean values.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print positive, negative, or zero.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "positive",
+        "explanation": "5 is positive."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "positive"
+      },
+      {
+        "input": "-3",
+        "expectedOutput": "negative"
+      },
+      {
+        "input": "0",
+        "expectedOutput": "zero"
+      }
+    ],
+    "solvedPercentage": 91,
+    "order": 5
+  },
+  {
+    "day": 6,
+    "title": "For Loop Basics",
+    "slug": "java-for-loop",
+    "difficulty": "easy",
+    "topics": [
+      "loops"
+    ],
+    "description": "Print numbers from 1 to n using a for loop.",
+    "tutorial": "Use for (int i = 1; i <= n; i++) to iterate.\n\nKey Concept: The loop variable is scoped to the for block.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print numbers 1 through n separated by spaces.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "1 2 3 4 5",
+        "explanation": "Count from 1 to 5."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 1000."
+    ],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "1 2 3 4 5"
+      }
+    ],
+    "solvedPercentage": 93,
+    "order": 6
+  },
+  {
+    "day": 7,
+    "title": "While Loop Countdown",
+    "slug": "java-while-loop",
+    "difficulty": "easy",
+    "topics": [
+      "loops"
+    ],
+    "description": "Count down from n to 1 using a while loop.",
+    "tutorial": "Use while (n > 0) and decrement n each iteration.\n\nKey Concept: Ensure the loop terminates by modifying the condition variable.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print numbers n down to 1 separated by spaces.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "5 4 3 2 1",
+        "explanation": "Countdown from 5."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 1000."
+    ],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "5 4 3 2 1"
+      }
+    ],
+    "solvedPercentage": 89,
+    "order": 7
+  },
+  {
+    "day": 8,
+    "title": "Arrays Basics",
+    "slug": "java-arrays",
+    "difficulty": "easy",
+    "topics": [
+      "arrays"
+    ],
+    "description": "Read n integers into an array and print them in reverse.",
+    "tutorial": "Declare an array with int[] arr = new int[n]. Fill it in a loop and print in reverse.\n\nKey Concept: Array indices are zero-based.",
+    "inputDescription": "Line 1: n. Line 2: n integers.",
+    "outputDescription": "Print the array reversed, space-separated.",
+    "examples": [
+      {
+        "input": "4\n1 2 3 4",
+        "output": "4 3 2 1",
+        "explanation": "Reverse the array."
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 100."
+    ],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4\n1 2 3 4",
+        "expectedOutput": "4 3 2 1"
+      }
+    ],
+    "solvedPercentage": 87,
+    "order": 8
+  },
+  {
+    "day": 9,
+    "title": "String Methods",
+    "slug": "java-string-methods",
+    "difficulty": "easy",
+    "topics": [
+      "strings"
+    ],
+    "description": "Given a string, print its length, uppercase, lowercase, and whether it contains a substring.",
+    "tutorial": "Use .length(), .toUpperCase(), .toLowerCase(), .contains().\n\nKey Concept: Strings are immutable in Java.",
+    "inputDescription": "Line 1: a string.\nLine 2: a substring to search for.",
+    "outputDescription": "Print length, uppercase, lowercase, and true/false for contains.",
+    "examples": [
+      {
+        "input": "Hello\nell",
+        "output": "5\nHELLO\nhello\ntrue",
+        "explanation": "Apply string methods."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "Hello\nell",
+        "expectedOutput": "5\nHELLO\nhello\ntrue"
+      }
+    ],
+    "solvedPercentage": 86,
+    "order": 9
+  },
+  {
+    "day": 10,
+    "title": "Methods in Java",
+    "slug": "java-methods",
+    "difficulty": "easy",
+    "topics": [
+      "methods",
+      "oop intro"
+    ],
+    "description": "Write a method that takes two integers and returns their sum. Call it from main.",
+    "tutorial": "Define a static method: public static int add(int a, int b) { return a + b; }\n\nKey Concept: Methods must be inside a class. Use static to call from main.",
+    "inputDescription": "Two integers.",
+    "outputDescription": "Print their sum.",
+    "examples": [
+      {
+        "input": "3\n4",
+        "output": "7",
+        "explanation": "3 + 4 = 7."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "3\n4",
+        "expectedOutput": "7"
+      }
+    ],
+    "solvedPercentage": 85,
+    "order": 10
+  },
+  {
+    "day": 11,
+    "title": "Classes and Objects",
+    "slug": "java-classes-objects",
+    "difficulty": "easy",
+    "topics": [
+      "oop",
+      "classes"
+    ],
+    "description": "Create a Person class with name and age fields, a constructor, and a toString method.",
+    "tutorial": "Define a class with fields, a constructor, and override toString().\n\nKey Concept: Objects are instances of classes.",
+    "inputDescription": "A name and an age.",
+    "outputDescription": "Print the Person object.",
+    "examples": [
+      {
+        "input": "Alice\n30",
+        "output": "Person{name='Alice', age=30}",
+        "explanation": "Construct and print a Person."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "Alice\n30",
+        "expectedOutput": "Person{name='Alice', age=30}"
+      }
+    ],
+    "solvedPercentage": 84,
+    "order": 11
+  },
+  {
+    "day": 12,
+    "title": "Inheritance",
+    "slug": "java-inheritance",
+    "difficulty": "easy",
+    "topics": [
+      "oop",
+      "inheritance"
+    ],
+    "description": "Create an Animal class and a Dog subclass that overrides speak().",
+    "tutorial": "Use extends to inherit. Override methods with @Override.\n\nKey Concept: Inheritance promotes code reuse.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print the Dog's speak output.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Woof!",
+        "explanation": "Dog overrides speak."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Woof!"
+      }
+    ],
+    "solvedPercentage": 82,
+    "order": 12
+  },
+  {
+    "day": 13,
+    "title": "Interfaces",
+    "slug": "java-interfaces",
+    "difficulty": "easy",
+    "topics": [
+      "oop",
+      "interfaces"
+    ],
+    "description": "Define a Drawable interface with a draw() method. Implement it in a Circle class.",
+    "tutorial": "Use interface关键字定义接口，class implements接口.\n\nKey Concept: Interfaces define contracts that classes must fulfill.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print the Circle's draw output.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Drawing a circle",
+        "explanation": "Circle implements Drawable."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Drawing a circle"
+      }
+    ],
+    "solvedPercentage": 80,
+    "order": 13
+  },
+  {
+    "day": 14,
+    "title": "Abstract Classes",
+    "slug": "java-abstract-classes",
+    "difficulty": "easy",
+    "topics": [
+      "oop",
+      "abstract"
+    ],
+    "description": "Create an abstract Shape class with an abstract area() method. Implement it in Rectangle.",
+    "tutorial": "Use the abstract keyword. Subclasses must implement all abstract methods.\n\nKey Concept: Abstract classes cannot be instantiated directly.",
+    "inputDescription": "Width and height of a rectangle.",
+    "outputDescription": "Print the area.",
+    "examples": [
+      {
+        "input": "5\n3",
+        "output": "15",
+        "explanation": "5 * 3 = 15."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n3",
+        "expectedOutput": "15"
+      }
+    ],
+    "solvedPercentage": 79,
+    "order": 14
+  },
+  {
+    "day": 15,
+    "title": "Enums",
+    "slug": "java-enums",
+    "difficulty": "easy",
+    "topics": [
+      "oop",
+      "enums"
+    ],
+    "description": "Define a Day enum with MONDAY through SUNDAY. Print the ordinal and name of MONDAY.",
+    "tutorial": "Enums are special classes with a fixed set of constants.\n\nKey Concept: Each enum constant is an object with ordinal() and name() methods.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print ordinal and name of MONDAY.",
+    "examples": [
+      {
+        "input": "",
+        "output": "0\nMONDAY",
+        "explanation": "MONDAY is ordinal 0."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "0\nMONDAY"
+      }
+    ],
+    "solvedPercentage": 83,
+    "order": 15
+  },
+  {
+    "day": 16,
+    "title": "Collections Intro - List",
+    "slug": "java-collections-list",
+    "difficulty": "easy",
+    "topics": [
+      "collections",
+      "list"
+    ],
+    "description": "Use an ArrayList to store integers, add elements, and print them.",
+    "tutorial": "Import java.util.ArrayList. Use add(), size(), get().\n\nKey Concept: ArrayList is a resizable array implementation of List.",
+    "inputDescription": "Three integers.",
+    "outputDescription": "Print the list contents.",
+    "examples": [
+      {
+        "input": "10\n20\n30",
+        "output": "[10, 20, 30]",
+        "explanation": "Add three integers to ArrayList."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10\n20\n30",
+        "expectedOutput": "[10, 20, 30]"
+      }
+    ],
+    "solvedPercentage": 81,
+    "order": 16
+  },
+  {
+    "day": 17,
+    "title": "ArrayList Operations",
+    "slug": "java-arraylist-ops",
+    "difficulty": "easy",
+    "topics": [
+      "collections",
+      "arraylist"
+    ],
+    "description": "Perform add, remove, contains, and size operations on an ArrayList.",
+    "tutorial": "Use add(e), remove(index), contains(e), size().\n\nKey Concept: ArrayList maintains insertion order.",
+    "inputDescription": "Five integers to add, then an index to remove.",
+    "outputDescription": "Print the list after each operation.",
+    "examples": [
+      {
+        "input": "1\n2\n3\n4\n5\n2",
+        "output": "[1, 2, 3, 4, 5]\n[1, 2, 4, 5]\ntrue\n4",
+        "explanation": "Add 5, remove index 2, check contains 4, print size."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1\n2\n3\n4\n5\n2",
+        "expectedOutput": "[1, 2, 3, 4, 5]\n[1, 2, 4, 5]\ntrue\n4"
+      }
+    ],
+    "solvedPercentage": 78,
+    "order": 17
+  },
+  {
+    "day": 18,
+    "title": "HashMap Basics",
+    "slug": "java-hashmap",
+    "difficulty": "easy",
+    "topics": [
+      "collections",
+      "hashmap"
+    ],
+    "description": "Use a HashMap to store word-frequency pairs and print them.",
+    "tutorial": "Use put(k, v), get(k), containsKey(k). Iterate with entrySet().\n\nKey Concept: HashMap provides O(1) average lookup.",
+    "inputDescription": "Three lines of word:frequency pairs.",
+    "outputDescription": "Print each word and its frequency.",
+    "examples": [
+      {
+        "input": "hello:3\nworld:2\njava:5",
+        "output": "hello=3\nworld=2\njava=5",
+        "explanation": "Store and print map entries."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "hello:3\nworld:2\njava:5",
+        "expectedOutput": "hello=3\nworld=2\njava=5"
+      }
+    ],
+    "solvedPercentage": 77,
+    "order": 18
+  },
+  {
+    "day": 19,
+    "title": "Exception Handling",
+    "slug": "java-exceptions",
+    "difficulty": "easy",
+    "topics": [
+      "exceptions"
+    ],
+    "description": "Read two integers and divide them. Handle ArithmeticException for division by zero.",
+    "tutorial": "Use try-catch blocks. Catch specific exceptions.\n\nKey Concept: Checked exceptions must be declared or caught; unchecked can be caught optionally.",
+    "inputDescription": "Two integers a and b.",
+    "outputDescription": "Print a/b or an error message if b is zero.",
+    "examples": [
+      {
+        "input": "10\n0",
+        "output": "Error: Division by zero",
+        "explanation": "Handle the exception."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10\n0",
+        "expectedOutput": "Error: Division by zero"
+      },
+      {
+        "input": "10\n2",
+        "expectedOutput": "5"
+      }
+    ],
+    "solvedPercentage": 80,
+    "order": 19
+  },
+  {
+    "day": 20,
+    "title": "Generics Intro",
+    "slug": "java-generics",
+    "difficulty": "easy",
+    "topics": [
+      "generics"
+    ],
+    "description": "Write a generic Box class that can hold any type.",
+    "tutorial": "Use type parameters: class Box<T> { T value; }\n\nKey Concept: Generics provide compile-time type safety.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print the contents of a Box<Integer> and a Box<String>.",
+    "examples": [
+      {
+        "input": "",
+        "output": "42\nHello",
+        "explanation": "Box holds different types."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "42\nHello"
+      }
+    ],
+    "solvedPercentage": 76,
+    "order": 20
+  },
+  {
+    "day": 21,
+    "title": "LinkedList",
+    "slug": "java-linkedlist",
+    "difficulty": "easy",
+    "topics": [
+      "collections",
+      "linkedlist"
+    ],
+    "description": "Use a LinkedList to add elements at head and tail, then traverse it.",
+    "tutorial": "LinkedList implements Deque. Use addFirst(), addLast(), getFirst(), getLast().\n\nKey Concept: LinkedList has O(1) insert/remove at ends but O(n) random access.",
+    "inputDescription": "Five integers.",
+    "outputDescription": "Print the list after adding first and last.",
+    "examples": [
+      {
+        "input": "1\n2\n3\n4\n5",
+        "output": "[5, 1, 2, 3, 4]",
+        "explanation": "Add 5 at first, then 1-4 at last."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1\n2\n3\n4\n5",
+        "expectedOutput": "[5, 1, 2, 3, 4]"
+      }
+    ],
+    "solvedPercentage": 75,
+    "order": 21
+  },
+  {
+    "day": 22,
+    "title": "TreeSet",
+    "slug": "java-treeset",
+    "difficulty": "easy",
+    "topics": [
+      "collections",
+      "treeset"
+    ],
+    "description": "Use a TreeSet to store and print integers in sorted order.",
+    "tutorial": "TreeSet implements SortedSet. Elements are naturally sorted.\n\nKey Concept: TreeSet does not allow duplicates and keeps elements sorted.",
+    "inputDescription": "Five integers.",
+    "outputDescription": "Print the sorted set.",
+    "examples": [
+      {
+        "input": "5\n3\n1\n4\n2",
+        "output": "[1, 2, 3, 4, 5]",
+        "explanation": "TreeSet sorts elements."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n3\n1\n4\n2",
+        "expectedOutput": "[1, 2, 3, 4, 5]"
+      }
+    ],
+    "solvedPercentage": 74,
+    "order": 22
+  },
+  {
+    "day": 23,
+    "title": "PriorityQueue",
+    "slug": "java-priorityqueue",
+    "difficulty": "easy",
+    "topics": [
+      "collections",
+      "priorityqueue"
+    ],
+    "description": "Use a PriorityQueue to store integers and poll them in ascending order.",
+    "tutorial": "PriorityQueue implements Queue. Use offer() and poll().\n\nKey Concept: PriorityQueue is a min-heap by default.",
+    "inputDescription": "Five integers.",
+    "outputDescription": "Print elements polled from the queue.",
+    "examples": [
+      {
+        "input": "5\n3\n1\n4\n2",
+        "output": "1\n2\n3\n4\n5",
+        "explanation": "Poll in ascending order."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n3\n1\n4\n2",
+        "expectedOutput": "1\n2\n3\n4\n5"
+      }
+    ],
+    "solvedPercentage": 73,
+    "order": 23
+  },
+  {
+    "day": 24,
+    "title": "TreeMap",
+    "slug": "java-treemap",
+    "difficulty": "easy",
+    "topics": [
+      "collections",
+      "treemap"
+    ],
+    "description": "Use a TreeMap to store key-value pairs sorted by key.",
+    "tutorial": "TreeMap implements SortedMap. Keys are naturally sorted.\n\nKey Concept: TreeMap maintains keys in sorted order.",
+    "inputDescription": "Three key:value pairs.",
+    "outputDescription": "Print entries in sorted key order.",
+    "examples": [
+      {
+        "input": "banana:2\napple:5\ncherry:1",
+        "output": "apple=5\nbanana=2\ncherry=1",
+        "explanation": "TreeMap sorts by key."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "banana:2\napple:5\ncherry:1",
+        "expectedOutput": "apple=5\nbanana=2\ncherry=1"
+      }
+    ],
+    "solvedPercentage": 72,
+    "order": 24
+  },
+  {
+    "day": 25,
+    "title": "Iterator Pattern",
+    "slug": "java-iterator",
+    "difficulty": "easy",
+    "topics": [
+      "collections",
+      "iterator"
+    ],
+    "description": "Use an Iterator to traverse an ArrayList.",
+    "tutorial": "Call list.iterator(). Use hasNext() and next() in a while loop.\n\nKey Concept: Iterator provides a uniform way to traverse collections.",
+    "inputDescription": "Four integers.",
+    "outputDescription": "Print each using iterator.",
+    "examples": [
+      {
+        "input": "10\n20\n30\n40",
+        "output": "10 20 30 40",
+        "explanation": "Traverse with iterator."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10\n20\n30\n40",
+        "expectedOutput": "10 20 30 40"
+      }
+    ],
+    "solvedPercentage": 71,
+    "order": 25
+  },
+  {
+    "day": 26,
+    "title": "Comparable Interface",
+    "slug": "java-comparable",
+    "difficulty": "easy",
+    "topics": [
+      "comparable",
+      "sorting"
+    ],
+    "description": "Create a Student class implementing Comparable to sort by grade.",
+    "tutorial": "Implement compareTo(Student other) to define natural ordering.\n\nKey Concept: Comparable defines the natural ordering of a class.",
+    "inputDescription": "Three students with name and grade.",
+    "outputDescription": "Print students sorted by grade descending.",
+    "examples": [
+      {
+        "input": "Alice:85\nBob:92\nCharlie:78",
+        "output": "Bob=92\nAlice=85\nCharlie=78",
+        "explanation": "Sort by grade."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "Alice:85\nBob:92\nCharlie:78",
+        "expectedOutput": "Bob=92\nAlice=85\nCharlie=78"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 26
+  },
+  {
+    "day": 27,
+    "title": "Comparator",
+    "slug": "java-comparator",
+    "difficulty": "easy",
+    "topics": [
+      "comparator",
+      "sorting"
+    ],
+    "description": "Sort a list of strings by length using a Comparator.",
+    "tutorial": "Use Comparator.comparingInt(String::length) or a lambda.\n\nKey Concept: Comparator defines external ordering separate from the class.",
+    "inputDescription": "Four strings.",
+    "outputDescription": "Print strings sorted by length.",
+    "examples": [
+      {
+        "input": "hi\nhello\nhey\nhola",
+        "output": "hi\nhey\nhola\nhello",
+        "explanation": "Sort by string length."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "hi\nhello\nhey\nhola",
+        "expectedOutput": "hi\nhey\nhola\nhello"
+      }
+    ],
+    "solvedPercentage": 69,
+    "order": 27
+  },
+  {
+    "day": 28,
+    "title": "Streams Intro",
+    "slug": "java-streams",
+    "difficulty": "easy",
+    "topics": [
+      "streams"
+    ],
+    "description": "Use streams to filter even numbers and collect them into a list.",
+    "tutorial": "Use list.stream().filter().collect(Collectors.toList()).\n\nKey Concept: Streams provide a functional API for processing collections.",
+    "inputDescription": "Five integers.",
+    "outputDescription": "Print even numbers.",
+    "examples": [
+      {
+        "input": "1\n2\n3\n4\n5",
+        "output": "[2, 4]",
+        "explanation": "Filter even numbers."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1\n2\n3\n4\n5",
+        "expectedOutput": "[2, 4]"
+      }
+    ],
+    "solvedPercentage": 68,
+    "order": 28
+  },
+  {
+    "day": 29,
+    "title": "Lambda Expressions",
+    "slug": "java-lambdas",
+    "difficulty": "easy",
+    "topics": [
+      "lambdas"
+    ],
+    "description": "Use a lambda to implement a Comparator that sorts strings reverse-alphabetically.",
+    "tutorial": "Lambda syntax: (a, b) -> b.compareTo(a).\n\nKey Concept: Lambdas provide a concise way to implement functional interfaces.",
+    "inputDescription": "Three strings.",
+    "outputDescription": "Print strings in reverse alphabetical order.",
+    "examples": [
+      {
+        "input": "apple\nbanana\ncherry",
+        "output": "cherry\nbanana\napple",
+        "explanation": "Reverse sort with lambda."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "apple\nbanana\ncherry",
+        "expectedOutput": "cherry\nbanana\napple"
+      }
+    ],
+    "solvedPercentage": 67,
+    "order": 29
+  },
+  {
+    "day": 30,
+    "title": "File I/O",
+    "slug": "java-file-io",
+    "difficulty": "medium",
+    "topics": [
+      "fileio"
+    ],
+    "description": "Write a string to a file and read it back.",
+    "tutorial": "Use Files.writeString() and Files.readString().\n\nKey Concept: Always handle IOExceptions when doing file I/O.",
+    "inputDescription": "A string to write.",
+    "outputDescription": "Print the string read from the file.",
+    "examples": [
+      {
+        "input": "Hello File",
+        "output": "Hello File",
+        "explanation": "Write and read back."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "Hello File",
+        "expectedOutput": "Hello File"
+      }
+    ],
+    "solvedPercentage": 65,
+    "order": 30
+  },
+  {
+    "day": 31,
+    "title": "Implement a Linked List",
+    "slug": "java-implement-linkedlist",
+    "difficulty": "medium",
+    "topics": [
+      "data structures",
+      "linked list"
+    ],
+    "description": "Implement a singly linked list with add, remove, and print operations.",
+    "tutorial": "Create a Node class with value and next pointer. Manage head pointer.\n\nKey Concept: Each node points to the next node in the chain.",
+    "inputDescription": "Operations: add value, remove value.",
+    "outputDescription": "Print the list after each operation.",
+    "examples": [
+      {
+        "input": "add 1\nadd 2\nadd 3\nremove 2",
+        "output": "[1]\n[1, 2]\n[1, 2, 3]\n[1, 3]",
+        "explanation": "Add and remove nodes."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "add 1\nadd 2\nadd 3\nremove 2",
+        "expectedOutput": "[1]\n[1, 2]\n[1, 2, 3]\n[1, 3]"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 31
+  },
+  {
+    "day": 32,
+    "title": "Binary Tree",
+    "slug": "java-binary-tree",
+    "difficulty": "medium",
+    "topics": [
+      "data structures",
+      "tree"
+    ],
+    "description": "Implement a binary tree with insert and in-order traversal.",
+    "tutorial": "Each node has left and right children. In-order: left, root, right.\n\nKey Concept: Binary trees are recursive data structures.",
+    "inputDescription": "Integers to insert into the tree.",
+    "outputDescription": "Print in-order traversal.",
+    "examples": [
+      {
+        "input": "5\n3\n7\n1\n4",
+        "output": "1 3 4 5 7",
+        "explanation": "In-order traversal of BST."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n3\n7\n1\n4",
+        "expectedOutput": "1 3 4 5 7"
+      }
+    ],
+    "solvedPercentage": 50,
+    "order": 32
+  },
+  {
+    "day": 33,
+    "title": "Graph Basics - BFS",
+    "slug": "java-graph-bfs",
+    "difficulty": "medium",
+    "topics": [
+      "data structures",
+      "graph"
+    ],
+    "description": "Implement BFS traversal on an adjacency list graph.",
+    "tutorial": "Use a Queue to visit nodes level by level.\n\nKey Concept: BFS explores all neighbors before moving to the next level.",
+    "inputDescription": "Number of vertices and edges, then edges.",
+    "outputDescription": "Print BFS traversal starting from vertex 0.",
+    "examples": [
+      {
+        "input": "5\n4\n0 1\n0 2\n1 3\n2 4",
+        "output": "0 1 2 3 4",
+        "explanation": "BFS from vertex 0."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5\n4\n0 1\n0 2\n1 3\n2 4",
+        "expectedOutput": "0 1 2 3 4"
+      }
+    ],
+    "solvedPercentage": 48,
+    "order": 33
+  },
+  {
+    "day": 34,
+    "title": "Hash Map Implementation",
+    "slug": "java-hashmap-impl",
+    "difficulty": "medium",
+    "topics": [
+      "data structures",
+      "hashmap"
+    ],
+    "description": "Implement a simple hash map with put, get, and remove using an array of buckets.",
+    "tutorial": "Use an array of linked lists for chaining. Hash the key to find the bucket.\n\nKey Concept: Hash maps provide O(1) average case operations.",
+    "inputDescription": "Operations: put key value, get key, remove key.",
+    "outputDescription": "Print results of operations.",
+    "examples": [
+      {
+        "input": "put a 1\nput b 2\nget a\nremove b\nget b",
+        "output": "null\nnull\n1\n2\nnull",
+        "explanation": "Test hash map operations."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "put a 1\nput b 2\nget a\nremove b\nget b",
+        "expectedOutput": "null\nnull\n1\n2\nnull"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 34
+  },
+  {
+    "day": 35,
+    "title": "Merge Sort",
+    "slug": "java-merge-sort",
+    "difficulty": "medium",
+    "topics": [
+      "sorting",
+      "divide and conquer"
+    ],
+    "description": "Implement merge sort to sort an array of integers.",
+    "tutorial": "Divide array in half, recursively sort halves, then merge.\n\nKey Concept: Merge sort is O(n log n) and stable.",
+    "inputDescription": "Array of integers.",
+    "outputDescription": "Print sorted array.",
+    "examples": [
+      {
+        "input": "5\n38 27 43 3 9 82 10",
+        "output": "3 9 10 27 38 43 82",
+        "explanation": "Merge sort the array."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "7\n38 27 43 3 9 82 10",
+        "expectedOutput": "3 9 10 27 38 43 82"
+      }
+    ],
+    "solvedPercentage": 47,
+    "order": 35
+  },
+  {
+    "day": 36,
+    "title": "Binary Search",
+    "slug": "java-binary-search",
+    "difficulty": "easy",
+    "topics": [
+      "searching"
+    ],
+    "description": "Implement binary search on a sorted array.",
+    "tutorial": "Compare target with mid element. Narrow search to left or right half.\n\nKey Concept: Binary search is O(log n) on sorted data.",
+    "inputDescription": "Sorted array and a target value.",
+    "outputDescription": "Print index of target or -1.",
+    "examples": [
+      {
+        "input": "1\n2\n3\n4\n5\n3",
+        "output": "2",
+        "explanation": "Target 3 is at index 2."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "1\n2\n3\n4\n5\n3",
+        "expectedOutput": "2"
+      }
+    ],
+    "solvedPercentage": 52,
+    "order": 36
+  },
+  {
+    "day": 37,
+    "title": "Recursion - Factorial",
+    "slug": "java-recursion-factorial",
+    "difficulty": "easy",
+    "topics": [
+      "recursion"
+    ],
+    "description": "Calculate factorial using recursion.",
+    "tutorial": "Base case: factorial(0) = 1. Recursive: factorial(n) = n * factorial(n-1).\n\nKey Concept: Every recursive call must have a base case.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print n!.",
+    "examples": [
+      {
+        "input": "5",
+        "output": "120",
+        "explanation": "5! = 120."
+      }
+    ],
+    "constraints": [
+      "0 <= n <= 20."
+    ],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "120"
+      }
+    ],
+    "solvedPercentage": 70,
+    "order": 37
+  },
+  {
+    "day": 38,
+    "title": "Backtracking - N-Queens",
+    "slug": "java-n-queens",
+    "difficulty": "hard",
+    "topics": [
+      "backtracking"
+    ],
+    "description": "Place N queens on an NxN chessboard so no two attack each other.",
+    "tutorial": "Try placing a queen in each row. Check column and diagonal conflicts. Backtrack if needed.\n\nKey Concept: Backtracking explores all possibilities and prunes invalid paths.",
+    "inputDescription": "An integer N.",
+    "outputDescription": "Print the number of solutions.",
+    "examples": [
+      {
+        "input": "4",
+        "output": "2",
+        "explanation": "4-Queens has 2 solutions."
+      }
+    ],
+    "constraints": [
+      "1 <= N <= 12."
+    ],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "4",
+        "expectedOutput": "2"
+      },
+      {
+        "input": "8",
+        "expectedOutput": "92"
+      }
+    ],
+    "solvedPercentage": 25,
+    "order": 38
+  },
+  {
+    "day": 39,
+    "title": "Dynamic Programming - Fibonacci",
+    "slug": "java-dp-fibonacci",
+    "difficulty": "medium",
+    "topics": [
+      "dynamic programming"
+    ],
+    "description": "Calculate the nth Fibonacci number using dynamic programming.",
+    "tutorial": "Use a memoization array. fib(n) = fib(n-1) + fib(n-2).\n\nKey Concept: DP stores subproblem results to avoid redundant computation.",
+    "inputDescription": "An integer n.",
+    "outputDescription": "Print fib(n).",
+    "examples": [
+      {
+        "input": "10",
+        "output": "55",
+        "explanation": "fib(10) = 55."
+      }
+    ],
+    "constraints": [
+      "0 <= n <= 45."
+    ],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "10",
+        "expectedOutput": "55"
+      }
+    ],
+    "solvedPercentage": 50,
+    "order": 39
+  },
+  {
+    "day": 40,
+    "title": "Greedy - Coin Change",
+    "slug": "java-greedy-coinchange",
+    "difficulty": "medium",
+    "topics": [
+      "greedy"
+    ],
+    "description": "Find the minimum number of coins to make a given amount using greedy approach.",
+    "tutorial": "Use the largest coin first. Works for standard coin denominations.\n\nKey Concept: Greedy makes the locally optimal choice at each step.",
+    "inputDescription": "An amount and coin denominations.",
+    "outputDescription": "Print minimum number of coins.",
+    "examples": [
+      {
+        "input": "27\n1 5 10 25",
+        "output": "3",
+        "explanation": "25 + 1 + 1 = 27."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "27\n1 5 10 25",
+        "expectedOutput": "3"
+      }
+    ],
+    "solvedPercentage": 53,
+    "order": 40
+  },
+  {
+    "day": 41,
+    "title": "Multithreading Basics",
+    "slug": "java-threading-basics",
+    "difficulty": "medium",
+    "topics": [
+      "multithreading"
+    ],
+    "description": "Create two threads that print numbers concurrently.",
+    "tutorial": "Extend Thread class or implement Runnable. Call start() not run().\n\nKey Concept: Threads execute concurrently, sharing the same process.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print numbers from two threads interleaved.",
+    "examples": [
+      {
+        "input": "",
+        "output": "T1: 1\nT2: 1\nT1: 2\nT2: 2\nT1: 3\nT2: 3",
+        "explanation": "Two threads print 1-3."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "T1: 1\nT2: 1\nT1: 2\nT2: 2\nT1: 3\nT2: 3"
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 41
+  },
+  {
+    "day": 42,
+    "title": "Synchronization",
+    "slug": "java-synchronization",
+    "difficulty": "medium",
+    "topics": [
+      "concurrency"
+    ],
+    "description": "Use synchronized to prevent race conditions when incrementing a shared counter.",
+    "tutorial": "Use the synchronized keyword on methods or blocks.\n\nKey Concept: Synchronization ensures only one thread accesses a critical section at a time.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print the final counter value (should be correct).",
+    "examples": [
+      {
+        "input": "",
+        "output": "20000",
+        "explanation": "Two threads each increment 10000 times."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "20000"
+      }
+    ],
+    "solvedPercentage": 38,
+    "order": 42
+  },
+  {
+    "day": 43,
+    "title": "Socket Programming",
+    "slug": "java-sockets",
+    "difficulty": "medium",
+    "topics": [
+      "networking"
+    ],
+    "description": "Create a simple TCP echo server and client.",
+    "tutorial": "Use ServerSocket and Socket classes. Read and write with streams.\n\nKey Concept: TCP provides reliable, ordered data delivery.",
+    "inputDescription": "A message to echo.",
+    "outputDescription": "Server echoes back the message.",
+    "examples": [
+      {
+        "input": "Hello Server",
+        "output": "Hello Server",
+        "explanation": "Echo the message."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "Hello Server",
+        "expectedOutput": "Hello Server"
+      }
+    ],
+    "solvedPercentage": 35,
+    "order": 43
+  },
+  {
+    "day": 44,
+    "title": "JDBC Basics",
+    "slug": "java-jdbc",
+    "difficulty": "medium",
+    "topics": [
+      "jdbc",
+      "database"
+    ],
+    "description": "Connect to an in-memory H2 database and perform CRUD operations.",
+    "tutorial": "Use DriverManager.getConnection(), PreparedStatement, ResultSet.\n\nKey Concept: JDBC provides a standard API for database access.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print results of insert, select, update, delete.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Inserted\nAlice\nUpdated\nDeleted",
+        "explanation": "CRUD operations on database."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Inserted\nAlice\nUpdated\nDeleted"
+      }
+    ],
+    "solvedPercentage": 37,
+    "order": 44
+  },
+  {
+    "day": 45,
+    "title": "Singleton Pattern",
+    "slug": "java-singleton",
+    "difficulty": "easy",
+    "topics": [
+      "design patterns"
+    ],
+    "description": "Implement a thread-safe Singleton class.",
+    "tutorial": "Use double-checked locking or an enum.\n\nKey Concept: Singleton ensures only one instance of a class exists.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print that both references point to the same instance.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Same instance: true",
+        "explanation": "Singleton works."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Same instance: true"
+      }
+    ],
+    "solvedPercentage": 55,
+    "order": 45
+  },
+  {
+    "day": 46,
+    "title": "SOLID Principles",
+    "slug": "java-solid",
+    "difficulty": "medium",
+    "topics": [
+      "solid",
+      "design principles"
+    ],
+    "description": "Refactor a notification system to follow SOLID principles.",
+    "tutorial": "Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion.\n\nKey Concept: SOLID leads to maintainable, extensible code.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print notification sent messages.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Email sent\nSMS sent\nPush sent",
+        "explanation": "Each notification type sends correctly."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Email sent\nSMS sent\nPush sent"
+      }
+    ],
+    "solvedPercentage": 40,
+    "order": 46
+  },
+  {
+    "day": 47,
+    "title": "JUnit Testing",
+    "slug": "java-junit",
+    "difficulty": "easy",
+    "topics": [
+      "testing",
+      "junit"
+    ],
+    "description": "Write JUnit tests for a Calculator class.",
+    "tutorial": "Use @Test annotation and assertEquals.\n\nKey Concept: Unit tests verify individual components in isolation.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print test results.",
+    "examples": [
+      {
+        "input": "",
+        "output": "All tests passed",
+        "explanation": "Calculator methods work correctly."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "All tests passed"
+      }
+    ],
+    "solvedPercentage": 58,
+    "order": 47
+  },
+  {
+    "day": 48,
+    "title": "Maven Basics",
+    "slug": "java-maven",
+    "difficulty": "easy",
+    "topics": [
+      "maven",
+      "build tools"
+    ],
+    "description": "Understand Maven project structure and create a basic pom.xml.",
+    "tutorial": "Maven uses pom.xml for project configuration. groupId, artifactId, version define coordinates.\n\nKey Concept: Maven manages dependencies, builds, and project lifecycle.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print the parsed groupId and artifactId.",
+    "examples": [
+      {
+        "input": "",
+        "output": "com.example\nmy-app",
+        "explanation": "Parse pom.xml values."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "com.example\nmy-app"
+      }
+    ],
+    "solvedPercentage": 60,
+    "order": 48
+  },
+  {
+    "day": 49,
+    "title": "Reflection API",
+    "slug": "java-reflection",
+    "difficulty": "medium",
+    "topics": [
+      "reflection"
+    ],
+    "description": "Use reflection to inspect and invoke methods of a class at runtime.",
+    "tutorial": "Use Class.forName(), getDeclaredMethods(), setAccessible(true).\n\nKey Concept: Reflection allows examining and modifying classes at runtime.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print class methods and invoke one.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Methods: [greet, add]\nGreeting: Hello!",
+        "explanation": "Reflect and invoke methods."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Methods: [greet, add]\nGreeting: Hello!"
+      }
+    ],
+    "solvedPercentage": 36,
+    "order": 49
+  },
+  {
+    "day": 50,
+    "title": "Custom Annotations",
+    "slug": "java-annotations",
+    "difficulty": "medium",
+    "topics": [
+      "annotations"
+    ],
+    "description": "Create a custom annotation and process it at runtime.",
+    "tutorial": "Define annotation with @interface. Use RetentionPolicy.RUNTIME.\n\nKey Concept: Annotations add metadata to code that can be processed at compile or runtime.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print annotation values.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Author: Alice\nVersion: 1.0",
+        "explanation": "Read custom annotation values."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Author: Alice\nVersion: 1.0"
+      }
+    ],
+    "solvedPercentage": 34,
+    "order": 50
+  },
+  {
+    "day": 51,
+    "title": "Spring Boot Intro",
+    "slug": "java-spring-boot",
+    "difficulty": "medium",
+    "topics": [
+      "spring boot"
+    ],
+    "description": "Create a minimal Spring Boot application with a single endpoint.",
+    "tutorial": "Use @SpringBootApplication and @RestController. Define @GetMapping.\n\nKey Concept: Spring Boot simplifies Spring application setup with auto-configuration.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print the response from GET /hello.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Hello, Spring Boot!",
+        "explanation": "GET /hello returns greeting."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Hello, Spring Boot!"
+      }
+    ],
+    "solvedPercentage": 33,
+    "order": 51
+  },
+  {
+    "day": 52,
+    "title": "REST API - CRUD",
+    "slug": "java-rest-crud",
+    "difficulty": "medium",
+    "topics": [
+      "rest api"
+    ],
+    "description": "Implement a REST API with GET, POST, PUT, DELETE for a Book resource.",
+    "tutorial": "Use @GetMapping, @PostMapping, @PutMapping, @DeleteMapping.\n\nKey Concept: REST uses HTTP methods to perform CRUD operations on resources.",
+    "inputDescription": "HTTP requests.",
+    "outputDescription": "Print responses for each operation.",
+    "examples": [
+      {
+        "input": "",
+        "output": "GET: [books]\nPOST: book added\nPUT: book updated\nDELETE: book removed",
+        "explanation": "CRUD operations on books."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "GET: [books]\nPOST: book added\nPUT: book updated\nDELETE: book removed"
+      }
+    ],
+    "solvedPercentage": 32,
+    "order": 52
+  },
+  {
+    "day": 53,
+    "title": "Microservices Concepts",
+    "slug": "java-microservices",
+    "difficulty": "medium",
+    "topics": [
+      "microservices"
+    ],
+    "description": "Design a microservices architecture with service discovery and communication.",
+    "tutorial": "Each microservice is an independent unit. Use REST or messaging for communication.\n\nKey Concept: Microservices decompose monoliths into smaller, independently deployable services.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print service names and their communication flow.",
+    "examples": [
+      {
+        "input": "",
+        "output": "UserService -> OrderService\nOrderService -> PaymentService",
+        "explanation": "Service communication flow."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "UserService -> OrderService\nOrderService -> PaymentService"
+      }
+    ],
+    "solvedPercentage": 30,
+    "order": 53
+  },
+  {
+    "day": 54,
+    "title": "Docker Basics",
+    "slug": "java-docker",
+    "difficulty": "easy",
+    "topics": [
+      "docker"
+    ],
+    "description": "Write a Dockerfile to containerize a Java application.",
+    "tutorial": "Use FROM, WORKDIR, COPY, RUN, CMD instructions.\n\nKey Concept: Docker packages applications with their dependencies into containers.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print the Dockerfile contents.",
+    "examples": [
+      {
+        "input": "",
+        "output": "FROM openjdk:17\nWORKDIR /app\nCOPY . .\nRUN javac Main.java\nCMD [\"java\", \"Main\"]",
+        "explanation": "Dockerfile for Java app."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "FROM openjdk:17\nWORKDIR /app\nCOPY . .\nRUN javac Main.java\nCMD [\"java\", \"Main\"]"
+      }
+    ],
+    "solvedPercentage": 45,
+    "order": 54
+  },
+  {
+    "day": 55,
+    "title": "CI/CD Pipeline",
+    "slug": "java-cicd",
+    "difficulty": "easy",
+    "topics": [
+      "ci/cd"
+    ],
+    "description": "Understand CI/CD concepts and create a basic GitHub Actions workflow.",
+    "tutorial": "CI: build and test on every commit. CD: deploy automatically.\n\nKey Concept: CI/CD automates software delivery from code to production.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print the workflow YAML structure.",
+    "examples": [
+      {
+        "input": "",
+        "output": "name: CI/CD\non: push\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v3\n      - run: mvn package",
+        "explanation": "GitHub Actions workflow."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "name: CI/CD\non: push\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v3\n      - run: mvn package"
+      }
+    ],
+    "solvedPercentage": 42,
+    "order": 55
+  },
+  {
+    "day": 56,
+    "title": "Performance Tuning",
+    "slug": "java-performance",
+    "difficulty": "hard",
+    "topics": [
+      "performance"
+    ],
+    "description": "Optimize a slow algorithm using profiling and data structure selection.",
+    "tutorial": "Profile with VisualVM or JMH. Choose appropriate data structures.\n\nKey Concept: Performance tuning involves measuring, analyzing, and optimizing bottlenecks.",
+    "inputDescription": "A large dataset description.",
+    "outputDescription": "Print execution time before and after optimization.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Before: 1500ms\nAfter: 45ms",
+        "explanation": "Optimization improved performance."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Before: 1500ms\nAfter: 45ms"
+      }
+    ],
+    "solvedPercentage": 22,
+    "order": 56
+  },
+  {
+    "day": 57,
+    "title": "JVM Internals",
+    "slug": "java-jvm-internals",
+    "difficulty": "hard",
+    "topics": [
+      "jvm",
+      "internals"
+    ],
+    "description": "Understand JVM memory areas: heap, stack, method area, and program counter.",
+    "tutorial": "Heap stores objects. Stack stores method frames. Method area stores class data.\n\nKey Concept: The JVM manages memory automatically via garbage collection.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print JVM memory area descriptions.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Heap: Object storage\nStack: Method frames\nMethodArea: Class metadata\nPC: Current instruction",
+        "explanation": "Describe JVM memory areas."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Heap: Object storage\nStack: Method frames\nMethodArea: Class metadata\nPC: Current instruction"
+      }
+    ],
+    "solvedPercentage": 20,
+    "order": 57
+  },
+  {
+    "day": 58,
+    "title": "Memory Management",
+    "slug": "java-memory-mgmt",
+    "difficulty": "hard",
+    "topics": [
+      "memory",
+      "garbage collection"
+    ],
+    "description": "Understand garbage collection algorithms and tune GC parameters.",
+    "tutorial": "Use -Xmx, -Xms for heap size. Select GC with -XX:+UseG1GC.\n\nKey Concept: Garbage collection automatically reclaims unused memory.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print GC algorithm recommendations.",
+    "examples": [
+      {
+        "input": "",
+        "output": "Use G1GC for low latency\nUse ParallelGC for throughput\nHeap: -Xmx2g -Xms2g",
+        "explanation": "GC tuning recommendations."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Use G1GC for low latency\nUse ParallelGC for throughput\nHeap: -Xmx2g -Xms2g"
+      }
+    ],
+    "solvedPercentage": 18,
+    "order": 58
+  },
+  {
+    "day": 59,
+    "title": "Advanced Design Patterns",
+    "slug": "java-advanced-patterns",
+    "difficulty": "hard",
+    "topics": [
+      "design patterns",
+      "advanced"
+    ],
+    "description": "Implement the Builder and Observer design patterns.",
+    "tutorial": "Builder separates object construction from representation. Observer defines a subscription mechanism.\n\nKey Concept: Design patterns are proven solutions to common software design problems.",
+    "inputDescription": "No input.",
+    "outputDescription": "Print Builder output and Observer notifications.",
+    "examples": [
+      {
+        "input": "",
+        "output": "House: 3 rooms, 2 bathrooms\nObserver notified: Event happened",
+        "explanation": "Builder and Observer patterns work."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "House: 3 rooms, 2 bathrooms\nObserver notified: Event happened"
+      }
+    ],
+    "solvedPercentage": 19,
+    "order": 59
+  },
+  {
+    "day": 60,
+    "title": "Final Project - Task Manager",
+    "slug": "java-final-project",
+    "difficulty": "hard",
+    "topics": [
+      "project",
+      "full stack"
+    ],
+    "description": "Build a command-line task manager with persistence, sorting, and filtering.",
+    "tutorial": "Combine OOP, collections, file I/O, exceptions, and design patterns.\n\nKey Concept: A full project integrates all concepts learned throughout the course.",
+    "inputDescription": "Commands: add, list, complete, delete, save, load.",
+    "outputDescription": "Interactive task manager output.",
+    "examples": [
+      {
+        "input": "add Buy groceries\nlist\ncomplete 1\nsave",
+        "output": "Task added: Buy groceries\nTasks:\n1. [ ] Buy groceries\nTask 1 completed\nSaved to tasks.txt",
+        "explanation": "Task manager operations."
+      }
+    ],
+    "constraints": [],
+    "starterCode": {
+      "java": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // Write your solution here\n        sc.close();\n    }\n}\n"
+    },
+    "testCases": [
+      {
+        "input": "add Buy groceries\nlist\ncomplete 1\nsave",
+        "expectedOutput": "Task added: Buy groceries\nTasks:\n1. [ ] Buy groceries\nTask 1 completed\nSaved to tasks.txt"
+      }
+    ],
+    "solvedPercentage": 15,
+    "order": 60
+  }
+]
