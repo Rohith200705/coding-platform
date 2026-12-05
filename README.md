@@ -4,7 +4,7 @@
 
 Coding Platform is a mobile-first competitive coding and developer-growth platform. Write code, see it execute step-by-step, prove your skills, and build a public developer journey.
 
-**Live:** [Frontend (Vercel)](https://coding-platform-wheat-theta.vercel.app) · [Backend (Render)](https://coding-platform-backend-r3m1.onrender.com) · [GitHub](https://github.com/Rohith200705/coding-platform)
+**Live:** [Frontend (Vercel)](https://coding-platform-wheat-theta.vercel.app) · [Backend (Render)](https://coding-platform-backend-r3m1.onrender.com)
 
 ## Features
 
@@ -17,9 +17,7 @@ Coding Platform is a mobile-first competitive coding and developer-growth platfo
 - **Quick Quiz** - Knowledge checks on every viewport
 - **Full-Screen Loading** - Progress overlay on navigation and every action
 - **Web Course** - HTML/CSS/JS/React/TypeScript with live preview
-- **GitHub Automation** - Auto-commit solutions, update README
 - **Achievement System** - Earn XP, streaks, and unlock achievements
-- **LinkedIn Integration** - Auto-publish achievements
 - **Leaderboard** - Compete with other developers
 - **Mobile-First Design** - Liquid morphism glass UI, optimized for 390px
 
@@ -42,8 +40,6 @@ Coding Platform is a mobile-first competitive coding and developer-growth platfo
 
 ### External Services
 - Judge0 (code execution)
-- GitHub API
-- LinkedIn API
 - MongoDB Atlas
 
 ## Project Structure
@@ -169,16 +165,12 @@ The app deploys automatically from the `main` branch:
 | GET | `/api/progress` | Get user progress |
 | GET | `/api/leaderboard` | Get leaderboard |
 | GET | `/api/achievements` | Get achievements |
-| GET/POST | `/api/github/*` | GitHub integration |
-| GET/POST | `/api/linkedin/*` | LinkedIn integration |
 
 ## Demo Mode
 
-All external services (Judge0, GitHub, LinkedIn) work in **demo mode** without real credentials:
+All external services (Judge0) work in **demo mode** without real credentials:
 
 - `JUDGE0_API_KEY=demo` - Returns mock execution results
-- `GITHUB_CLIENT_ID=demo` - Returns mock GitHub connection
-- `LINKEDIN_MODE=demo` - Returns mock LinkedIn posts
 
 ## Deployment
 
