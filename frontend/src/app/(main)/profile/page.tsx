@@ -15,8 +15,6 @@ import {
   Sparkles,
   Award,
   Lock,
-  GitBranch,
-  Share2,
   Edit3,
   X,
   ChevronRight,
@@ -24,8 +22,8 @@ import {
 } from "lucide-react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
 import { cn, getDifficultyBg } from "@/lib/utils";
-import { userApi, progressApi, achievementsApi, githubApi, linkedinApi } from "@/lib/api";
-import type { Progress, Achievement, GitHubStatus, LinkedInStatus } from "@/types";
+import { userApi, progressApi, achievementsApi } from "@/lib/api";
+import type { Progress, Achievement } from "@/types";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import FlipCard from "@/components/ui/FlipCard";
 
@@ -55,15 +53,11 @@ function FadeIn({ children, className, delay = 0 }: { children: React.ReactNode;
 export default function ProfilePage() {
   const [user, setUser] = useState<any>(null);
   const [progress, setProgress] = useState<Progress | null>(null);
-  const [githubStatus, setGithubStatus] = useState<GitHubStatus | null>(null);
-  const [linkedinStatus, setLinkedinStatus] = useState<LinkedInStatus | null>(null);
   const [loading, setLoading] = useState(true);
   const [showEditModal, setShowEditModal] = useState(false);
   const [editName, setEditName] = useState("");
   const [editBio, setEditBio] = useState("");
   const [editCollege, setEditCollege] = useState("");
-  const [editGithub, setEditGithub] = useState("");
-  const [editLinkedin, setEditLinkedin] = useState("");
   const [editTwitter, setEditTwitter] = useState("");
   const [editInstagram, setEditInstagram] = useState("");
   const [avatarPreview, setAvatarPreview] = useState<string | null>(null);
@@ -71,23 +65,17 @@ export default function ProfilePage() {
 
   useEffect(() => {
     let cancelled = false;
-    const urlParams = new URLSearchParams(window.location.search);
-    const linkedinCallback = urlParams.get("linkedin");
 
     (async () => {
       setLoading(true);
       try {
-        const [userRes, progressRes, ghRes, liRes] = await Promise.allSettled([
+        const [userRes, progressRes] = await Promise.allSettled([
           userApi.getProfile(),
           progressApi.get(),
-          githubApi.getStatus(),
-          linkedinApi.getStatus(),
         ]);
         if (!cancelled) {
           setUser(userRes.status === "fulfilled" ? (userRes.value as any).user ?? null : null);
           setProgress(progressRes.status === "fulfilled" ? (progressRes.value as any).progress ?? null : null);
-          setGithubStatus(ghRes.status === "fulfilled" ? (ghRes.value as GitHubStatus) : { connected: false });
-          setLinkedinStatus(liRes.status === "fulfilled" ? (liRes.value as LinkedInStatus) : { connected: false });
         }
       } catch {
         if (!cancelled) {
@@ -96,9 +84,6 @@ export default function ProfilePage() {
         }
       } finally {
         if (!cancelled) setLoading(false);
-        if (linkedinCallback) {
-          window.history.replaceState({}, "", "/profile");
-        }
       }
     })();
     return () => { cancelled = true; };
@@ -115,48 +100,10 @@ export default function ProfilePage() {
     setEditName(user?.name ?? "");
     setEditBio(user?.bio ?? "");
     setEditCollege(user?.college ?? "");
-    setEditGithub(user?.socialLinks?.github ?? "");
-    setEditLinkedin(user?.socialLinks?.linkedin ?? "");
     setEditTwitter(user?.socialLinks?.twitter ?? "");
     setEditInstagram(user?.socialLinks?.instagram ?? "");
     setAvatarPreview(user?.avatar ?? null);
     setShowEditModal(true);
-  };
-
-  const connectGitHub = async () => {
-    try {
-      const { url } = await githubApi.connect();
-      window.location.href = url;
-    } catch (err: any) {
-      console.error("Failed to connect GitHub:", err);
-    }
-  };
-
-  const connectLinkedIn = async () => {
-    try {
-      const { url } = await linkedinApi.connect();
-      window.location.href = url;
-    } catch (err: any) {
-      console.error("Failed to connect LinkedIn:", err);
-    }
-  };
-
-  const disconnectGitHub = async () => {
-    try {
-      await githubApi.disconnect();
-      setGithubStatus({ connected: false });
-    } catch (err: any) {
-      console.error("Failed to disconnect GitHub:", err);
-    }
-  };
-
-  const disconnectLinkedIn = async () => {
-    try {
-      await linkedinApi.disconnect();
-      setLinkedinStatus({ connected: false });
-    } catch (err: any) {
-      console.error("Failed to disconnect LinkedIn:", err);
-    }
   };
 
   if (!user && !loading) {
@@ -318,67 +265,6 @@ export default function ProfilePage() {
         </div>
       </FadeIn>
 
-      <FadeIn delay={0.2}>
-        <div>
-          <h3 className="text-base font-semibold text-gray-900 mb-4">Connected Services</h3>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div className="bg-white border border-gray-200 rounded-2xl p-5 flex items-center gap-4">
-              <div className="w-12 h-12 rounded-xl bg-gray-100 flex items-center justify-center shrink-0">
-                <GitBranch className="w-6 h-6 text-gray-600" />
-              </div>
-              <div className="flex-1 min-w-0">
-                <p className="text-sm font-semibold text-gray-900">GitHub</p>
-                <p className="text-xs text-gray-500 truncate">
-                  {githubStatus?.connected ? "Connected" : "Not connected"}
-                </p>
-              </div>
-              {githubStatus?.connected ? (
-                <button
-                  onClick={disconnectGitHub}
-                  className="shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium bg-red-50 text-red-600 border border-red-200 hover:bg-red-100 transition-all"
-                >
-                  Disconnect
-                </button>
-              ) : (
-                <button
-                  onClick={connectGitHub}
-                  className="shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium bg-blue-50 text-blue-600 border border-blue-200 hover:bg-blue-100 transition-all"
-                >
-                  Connect
-                </button>
-              )}
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-2xl p-5 flex items-center gap-4">
-              <div className="w-12 h-12 rounded-xl bg-gray-100 flex items-center justify-center shrink-0">
-                <Share2 className="w-6 h-6 text-[#0A66C2]" />
-              </div>
-              <div className="flex-1 min-w-0">
-                <p className="text-sm font-semibold text-gray-900">LinkedIn</p>
-                <p className="text-xs text-gray-500 truncate">
-                  {linkedinStatus?.connected ? "Connected" : "Not connected"}
-                </p>
-              </div>
-              {linkedinStatus?.connected ? (
-                <button
-                  onClick={disconnectLinkedIn}
-                  className="shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium bg-red-50 text-red-600 border border-red-200 hover:bg-red-100 transition-all"
-                >
-                  Disconnect
-                </button>
-              ) : (
-                <button
-                  onClick={connectLinkedIn}
-                  className="shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium bg-blue-50 text-blue-600 border border-blue-200 hover:bg-blue-100 transition-all"
-                >
-                  Connect
-                </button>
-              )}
-            </div>
-          </div>
-        </div>
-      </FadeIn>
-
       <AnimatePresence>
         {showEditModal && (
           <motion.div
@@ -459,32 +345,6 @@ export default function ProfilePage() {
                     onChange={(e) => setEditCollege(e.target.value)}
                     className="w-full px-4 py-2.5 rounded-xl bg-gray-50 border border-gray-200 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:border-blue-400 transition-colors"
                   />
-                </div>
-
-                <div className="pt-2 border-t border-gray-200">
-                  <p className="text-xs text-gray-500 font-medium mb-3">Social Links</p>
-                  <div className="space-y-3">
-                    <div className="flex items-center gap-3">
-                      <GitBranch className="w-4 h-4 text-gray-500 shrink-0" />
-                      <input
-                        type="text"
-                        value={editGithub}
-                        onChange={(e) => setEditGithub(e.target.value)}
-                        placeholder="GitHub username"
-                        className="flex-1 px-3 py-2 rounded-lg bg-gray-50 border border-gray-200 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:border-blue-400 transition-colors"
-                      />
-                    </div>
-                    <div className="flex items-center gap-3">
-                      <Share2 className="w-4 h-4 text-[#0A66C2] shrink-0" />
-                      <input
-                        type="text"
-                        value={editLinkedin}
-                        onChange={(e) => setEditLinkedin(e.target.value)}
-                        placeholder="LinkedIn profile URL"
-                        className="flex-1 px-3 py-2 rounded-lg bg-gray-50 border border-gray-200 text-sm text-gray-900 placeholder:text-gray-400 outline-none focus:border-blue-400 transition-colors"
-                      />
-                    </div>
-                  </div>
                 </div>
               </div>
 

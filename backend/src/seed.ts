@@ -6,9 +6,6 @@ import { Challenge } from './models/Challenge';
 import { Progress } from './models/Progress';
 import { Achievement } from './models/Achievement';
 import { Submission } from './models/Submission';
-import { SocialPost } from './models/SocialPost';
-import { GitHubConnection } from './models/GitHubConnection';
-import { LinkedInConnection } from './models/LinkedInConnection';
 import {
   allPythonChallenges,
   allCChallenges,
@@ -133,9 +130,6 @@ async function seed(): Promise<void> {
       Progress.init(),
       Achievement.init(),
       Submission.init(),
-      SocialPost.init(),
-      GitHubConnection.init(),
-      LinkedInConnection.init(),
     ]);
     // Legacy unique index on userId was replaced by the compound userId+course index.
     try {
@@ -160,7 +154,6 @@ async function seed(): Promise<void> {
     await Progress.deleteMany({});
     await Achievement.deleteMany({});
     await Submission.deleteMany({});
-    await SocialPost.deleteMany({});
     console.log('Cleared all existing data (no filler/leaderboard users)');
 
     console.log('Seeding challenges...');

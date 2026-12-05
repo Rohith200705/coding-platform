@@ -69,7 +69,9 @@ export const codeApi = {
 
 export const submissionsApi = {
   submit: (data: { challengeId: string; language: string; code: string }) =>
-    api.post('/api/submissions/submit', data),
+    // Submission compiles and runs every test case (C/C++ cold compiles can
+    // take 10s+), so allow much more headroom than the default 8s timeout.
+    api.postLong('/api/submissions/submit', data, 60000),
 };
 
 export const aiApi = {
@@ -93,24 +95,6 @@ export const userApi = {
 
 export const achievementsApi = {
   getAll: () => api.get('/api/achievements'),
-};
-
-export const githubApi = {
-  getStatus: () => api.get<{ status: { connected: boolean; repoUrl?: string; repoName?: string; connectedAt?: string } }>('/api/github/status').then(r => r.status),
-  connect: () => api.get<{ url: string; mode: string }>('/api/github/connect'),
-  callback: (code: string) => api.get<{ connection: { connected: boolean; repoUrl?: string } }>(`/api/github/callback?code=${code}`),
-  commit: (data: { day: number; challengeTitle: string; code: string; language: string }) =>
-    api.post<{ commit: { commitSha: string; commitUrl: string } }>('/api/github/commit', data),
-  disconnect: () => api.post<{ disconnected: boolean }>('/api/github/disconnect', {}),
-};
-
-export const linkedinApi = {
-  getStatus: () => api.get('/api/linkedin/status'),
-  connect: () => api.get<{ url: string; mode: string }>('/api/linkedin/connect'),
-  callback: (code: string) => api.get<{ connection: any }>(`/api/linkedin/callback?code=${code}`),
-  publish: (data: { achievementId: string }) => api.post('/api/linkedin/publish', data),
-  share: (data: { title: string; text: string }) => api.post('/api/linkedin/share', data),
-  disconnect: () => api.post('/api/linkedin/disconnect', {}),
 };
 
 export const authApi = {

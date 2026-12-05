@@ -1,26 +1,22 @@
 ﻿"use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef } from "react";
 import {
   Settings as SettingsIcon,
   User,
   Bell,
   Palette,
-  GitBranch,
-  Share2,
   Shield,
   Info,
   Save,
   Moon,
   Sun,
   ChevronRight,
-  ExternalLink,
   CheckCircle2,
   AlertTriangle,
 } from "lucide-react";
 import { motion, useInView } from "framer-motion";
 import { cn } from "@/lib/utils";
-import { githubApi, linkedinApi } from "@/lib/api";
 
 /* ------------------------------------------------------------------ */
 /*  Animation wrapper                                                  */
@@ -102,55 +98,6 @@ export default function SettingsPage() {
   const [streakAlert, setStreakAlert] = useState(true);
   const [weeklyReport, setWeeklyReport] = useState(false);
   const [achievementNotifs, setAchievementNotifs] = useState(true);
-
-  // Connected accounts
-  const [githubConnected, setGithubConnected] = useState(false);
-  const [linkedinConnected, setLinkedinConnected] = useState(false);
-
-  useEffect(() => {
-    githubApi.getStatus().then((res: any) => {
-      setGithubConnected(res?.status?.connected ?? false);
-    }).catch(() => {});
-    linkedinApi.getStatus().then((res: any) => {
-      setLinkedinConnected(res?.status?.connected ?? false);
-    }).catch(() => {});
-  }, []);
-
-  const connectGitHub = async () => {
-    try {
-      const { url } = await githubApi.connect();
-      window.location.href = url;
-    } catch (err: any) {
-      console.error("Failed to connect GitHub:", err);
-    }
-  };
-
-  const disconnectGitHub = async () => {
-    try {
-      await githubApi.disconnect();
-      setGithubConnected(false);
-    } catch (err: any) {
-      console.error("Failed to disconnect GitHub:", err);
-    }
-  };
-
-  const connectLinkedIn = async () => {
-    try {
-      const { url } = await linkedinApi.connect();
-      window.location.href = url;
-    } catch (err: any) {
-      console.error("Failed to connect LinkedIn:", err);
-    }
-  };
-
-  const disconnectLinkedIn = async () => {
-    try {
-      await linkedinApi.disconnect();
-      setLinkedinConnected(false);
-    } catch (err: any) {
-      console.error("Failed to disconnect LinkedIn:", err);
-    }
-  };
 
   // Toast
   const [showToast, setShowToast] = useState(false);
@@ -292,77 +239,6 @@ export default function SettingsPage() {
               label="Achievement Notifications"
               description="Get notified when you unlock achievements"
             />
-          </div>
-        </div>
-      </FadeIn>
-
-      {/* ============================================================ */}
-      {/*  CONNECTED ACCOUNTS                                           */}
-      {/* ============================================================ */}
-      <FadeIn delay={0.13}>
-        <div className="glass-card p-6">
-          <SectionHeader icon={<ExternalLink className="w-5 h-5 text-blue-400" />} title="Connected Accounts" />
-
-          <div className="space-y-3">
-            {/* GitHub */}
-            <div className="flex items-center justify-between py-3 border-b border-border last:border-0">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-gray-50 flex items-center justify-center">
-                  <GitBranch className="w-5 h-5" />
-                </div>
-                <div>
-                  <p className="text-sm font-medium">GitHub</p>
-                  <p className="text-xs text-muted">
-                    {githubConnected ? "Connected" : "Not connected"}
-                  </p>
-                </div>
-              </div>
-              {githubConnected ? (
-                <button
-                  onClick={disconnectGitHub}
-                  className="px-3 py-1.5 rounded-lg text-xs font-medium bg-red-500/10 text-red-400 border border-red-500/20 hover:bg-red-500/20 transition-all"
-                >
-                  Disconnect
-                </button>
-              ) : (
-                <button
-                  onClick={connectGitHub}
-                  className="px-3 py-1.5 rounded-lg text-xs font-medium bg-primary/20 text-primary border border-primary/30 hover:bg-primary/30 transition-all"
-                >
-                  Connect
-                </button>
-              )}
-            </div>
-
-            {/* LinkedIn */}
-            <div className="flex items-center justify-between py-3">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-gray-50 flex items-center justify-center">
-                  <Share2 className="w-5 h-5 text-[#0A66C2]" />
-                </div>
-                <div>
-                  <p className="text-sm font-medium">LinkedIn</p>
-                  <p className="text-xs text-muted">
-                    {linkedinConnected ? "Connected" : "Not connected"}
-                  </p>
-                </div>
-              </div>
-              {linkedinConnected ? (
-                <button
-                  onClick={disconnectLinkedIn}
-                  className="px-3 py-1.5 rounded-lg text-xs font-medium bg-red-500/10 text-red-400 border border-red-500/20 hover:bg-red-500/20 transition-all"
-                >
-                  Disconnect
-                </button>
-              ) : (
-                <button
-                  onClick={connectLinkedIn}
-                  className="px-3 py-1.5 rounded-lg text-xs font-medium bg-primary/20 text-primary border border-primary/30 hover:bg-primary/30 transition-all"
-                >
-                  Connect
-                </button>
-              )}
-            </div>
           </div>
         </div>
       </FadeIn>

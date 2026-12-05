@@ -1,24 +1,20 @@
 "use client";
 
-import { useEffect, useCallback, useState } from "react";
+import { useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   X,
   Sparkles,
   Trophy,
   Flame,
-  GitBranch,
-  Share2,
   ChevronRight,
   Star,
   Award,
   ExternalLink,
-  Check,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
-import { githubApi, linkedinApi } from "@/lib/api";
 
 interface CompletionModalProps {
   isOpen: boolean;
@@ -26,8 +22,6 @@ interface CompletionModalProps {
   result: {
     xpEarned: number;
     newStreak: number;
-    githubStatus: string;
-    linkedinStatus: string;
     achievements: { title: string; description: string; xp: number }[];
     code?: string;
     language?: string;
@@ -80,11 +74,6 @@ export function CompletionModal({
   day = 12,
   challengeTitle = "Two Sum",
 }: CompletionModalProps) {
-  const [pushing, setPushing] = useState(false);
-  const [pushed, setPushed] = useState(false);
-  const [sharing, setSharing] = useState(false);
-  const [shared, setShared] = useState(false);
-
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
@@ -101,58 +90,6 @@ export function CompletionModal({
       document.body.style.overflow = "";
     };
   }, [isOpen, result, onClose]);
-
-  if (!result) return null;
-
-  const isLinkedInConnected =
-    result.linkedinStatus === "connected" ||
-    result.linkedinStatus?.startsWith("demo") ||
-    result.linkedinStatus === "published" ||
-    result.linkedinStatus === "demo_published";
-
-  const handlePushToGitHub = async () => {
-    if (!result?.code || !result?.language) {
-      alert("Unable to push to GitHub because the submitted code is unavailable.");
-      return;
-    }
-
-    setPushing(true);
-    try {
-      await githubApi.commit({
-        day: day ?? 0,
-        challengeTitle: challengeTitle ?? "",
-        code: result.code,
-        language: result.language,
-      });
-      setPushed(true);
-    } catch (err: any) {
-      console.error("GitHub push failed:", err);
-      alert(err?.message || "Unable to push to GitHub. Please connect your account first.");
-    } finally {
-      setPushing(false);
-    }
-  };
-
-  const handleShareLinkedIn = async () => {
-    if (!isLinkedInConnected) {
-      alert("Please connect your LinkedIn account first before sharing.");
-      return;
-    }
-
-    setSharing(true);
-    try {
-      await linkedinApi.share({
-        title: `Day ${day} Complete: ${challengeTitle}`,
-        text: `I just completed Day ${day} of the ABTalks 60-day coding challenge! 🎉 Solved: ${challengeTitle}`,
-      });
-      setShared(true);
-    } catch (err: any) {
-      console.error("LinkedIn share failed:", err);
-      alert(err?.message || "Unable to share to LinkedIn. Please try again later.");
-    } finally {
-      setSharing(false);
-    }
-  };
 
   if (!result) return null;
 
@@ -240,59 +177,6 @@ export function CompletionModal({
                 <span className="text-sm font-bold text-orange-600">
                   {result.newStreak} Day Streak
                 </span>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.5 }}
-                className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6"
-              >
-                <button
-                  onClick={handlePushToGitHub}
-                  disabled={pushing || pushed}
-                  className={cn(
-                    "rounded-xl border p-4 flex flex-col items-center gap-2 transition-all",
-                    pushed
-                      ? "bg-emerald-50 border-emerald-200"
-                      : "bg-gray-50 border-gray-200 hover:bg-gray-100 hover:border-gray-300"
-                  )}
-                >
-                  {pushed ? (
-                    <Check className="w-6 h-6 text-emerald-500" />
-                  ) : (
-                    <GitBranch className="w-6 h-6 text-gray-500" />
-                  )}
-                  <span className={cn("text-sm font-semibold", pushed ? "text-emerald-600" : "text-gray-900")}>
-                    {pushed ? "Pushed to GitHub" : pushing ? "Pushing..." : "Push to GitHub"}
-                  </span>
-                  {!pushed && !pushing && (
-                    <span className="text-[10px] text-gray-400">Save your solution</span>
-                  )}
-                </button>
-
-                <button
-                  onClick={handleShareLinkedIn}
-                  disabled={sharing || shared}
-                  className={cn(
-                    "rounded-xl border p-4 flex flex-col items-center gap-2 transition-all",
-                    shared
-                      ? "bg-emerald-50 border-emerald-200"
-                      : "bg-gray-50 border-gray-200 hover:bg-gray-100 hover:border-[#0A66C2]/30"
-                  )}
-                >
-                  {shared ? (
-                    <Check className="w-6 h-6 text-emerald-500" />
-                  ) : (
-                    <Share2 className="w-6 h-6 text-[#0A66C2]" />
-                  )}
-                  <span className={cn("text-sm font-semibold", shared ? "text-emerald-600" : "text-gray-900")}>
-                    {shared ? "Shared on LinkedIn" : sharing ? "Sharing..." : "Share on LinkedIn"}
-                  </span>
-                  {!shared && !sharing && (
-                    <span className="text-[10px] text-gray-400">Post your achievement</span>
-                  )}
-                </button>
               </motion.div>
 
               {result.achievements && result.achievements.length > 0 && (

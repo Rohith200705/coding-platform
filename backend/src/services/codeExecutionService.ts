@@ -38,6 +38,28 @@ function getTmpDir(): string {
 }
 import { mkdirSync } from 'fs';
 
+function refreshEnv(): Record<string, string> {
+  const env: Record<string, string> = {};
+  for (const [k, v] of Object.entries(process.env)) {
+    if (v !== undefined) env[k] = v;
+  }
+
+  if (process.platform === 'win32') {
+    try {
+      const machinePath = execSync('powershell -Command "[System.Environment]::GetEnvironmentVariable(\'Path\',\'Machine\')"', { windowsHide: true, timeout: 5000 }).toString().trim();
+      const userPath = execSync('powershell -Command "[System.Environment]::GetEnvironmentVariable(\'Path\',\'User\')"', { windowsHide: true, timeout: 5000 }).toString().trim();
+      env.Path = machinePath + ';' + userPath;
+    } catch {}
+  }
+
+  return env;
+}
+
+// Fresh Machine+User PATH, used for tool detection: the backend process often
+// inherits a stale PATH that predates gcc/g++/gdb installs, which would make
+// us fall back to the far slower MSVC (vcvarsall) toolchain.
+const FRESH_ENV = refreshEnv();
+
 function detectPythonCommand(): string {
   for (const cmd of ['py', 'python3', 'python']) {
     try {
@@ -51,7 +73,7 @@ function detectPythonCommand(): string {
 function detectCommand(commands: string[], args: string[] = ['--version']): string {
   for (const cmd of commands) {
     try {
-      execSync(`${cmd} ${args.join(' ')}`, { windowsHide: true, timeout: 5000, stdio: ['pipe', 'pipe', 'pipe'] });
+      execSync(`${cmd} ${args.join(' ')}`, { windowsHide: true, timeout: 5000, stdio: ['pipe', 'pipe', 'pipe'], env: FRESH_ENV });
       return cmd;
     } catch {}
   }
@@ -81,7 +103,7 @@ function findJavaHome(): string {
 export const PYTHON_CMD = detectPythonCommand();
 const C_COMPILER = detectCommand(['gcc', 'clang', 'cc']);
 const CPP_COMPILER = detectCommand(['g++', 'clang++', 'c++']);
-const JAVA_HOME = findJavaHome();
+export const JAVA_HOME = findJavaHome();
 function findVcVarsAll(): string {
   const candidates: string[] = [];
   const roots = [
@@ -105,25 +127,6 @@ function findVcVarsAll(): string {
 
 const VCVARSALL = process.platform === 'win32' ? findVcVarsAll() : '';
 const HAS_MSVC = !!VCVARSALL && existsSync(VCVARSALL);
-
-function refreshEnv(): Record<string, string> {
-  const env: Record<string, string> = {};
-  for (const [k, v] of Object.entries(process.env)) {
-    if (v !== undefined) env[k] = v;
-  }
-
-  if (process.platform === 'win32') {
-    try {
-      const machinePath = execSync('powershell -Command "[System.Environment]::GetEnvironmentVariable(\'Path\',\'Machine\')"', { windowsHide: true, timeout: 5000 }).toString().trim();
-      const userPath = execSync('powershell -Command "[System.Environment]::GetEnvironmentVariable(\'Path\',\'User\')"', { windowsHide: true, timeout: 5000 }).toString().trim();
-      env.Path = machinePath + ';' + userPath;
-    } catch {}
-  }
-
-  return env;
-}
-
-const FRESH_ENV = refreshEnv();
 
 async function runCommand(
   command: string,

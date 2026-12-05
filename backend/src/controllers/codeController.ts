@@ -86,9 +86,9 @@ export const visualizeCode = async (req: Request, res: Response) => {
     }
 
     const { code, language, challengeSlug } = parsed.data;
-    if (!['python', 'c', 'cpp'].includes(language)) {
+    if (!['python', 'c', 'cpp', 'java'].includes(language)) {
       return res.status(400).json({
-        error: 'Step-by-step execution visualization currently supports Python, C and C++.',
+        error: 'Step-by-step execution visualization currently supports Python, C, C++ and Java.',
       });
     }
 

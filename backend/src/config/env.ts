@@ -10,13 +10,6 @@ export const env = {
   FRONTEND_URL: frontendUrl,
   JUDGE0_URL: process.env.JUDGE0_URL || '',
   JUDGE0_API_KEY: process.env.JUDGE0_API_KEY || 'demo',
-  GITHUB_CLIENT_ID: process.env.GITHUB_CLIENT_ID || '',
-  GITHUB_CLIENT_SECRET: process.env.GITHUB_CLIENT_SECRET || '',
-  GITHUB_REDIRECT_URI: process.env.GITHUB_REDIRECT_URI || 'http://localhost:3000/github/callback',
-  LINKEDIN_CLIENT_ID: process.env.LINKEDIN_CLIENT_ID || '',
-  LINKEDIN_CLIENT_SECRET: process.env.LINKEDIN_CLIENT_SECRET || '',
-  LINKEDIN_REDIRECT_URI: process.env.LINKEDIN_REDIRECT_URI || 'http://localhost:5000/api/linkedin/callback',
-  LINKEDIN_MODE: process.env.LINKEDIN_MODE || 'demo',
   ENCRYPTION_KEY: process.env.ENCRYPTION_KEY || 'defaultencryptionkey123456789012',
   // AI (OpenAI-compatible chat completions API - OpenRouter by default,
   // but any compatible provider works via AI_BASE_URL)

@@ -8,7 +8,6 @@ import {
   CheckCircle2,
   Trophy,
   ArrowRight,
-  GitBranch,
   Award,
   Sparkles,
   TrendingUp,
@@ -19,9 +18,9 @@ import {
 import { motion, useInView } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { getDifficultyBg } from "@/lib/utils";
-import { progressApi, userApi, challengesApi, achievementsApi, githubApi } from "@/lib/api";
+import { progressApi, userApi, challengesApi, achievementsApi } from "@/lib/api";
 import { showLoading, updateLoading, hideLoading } from "@/lib/loadingStore";
-import type { Progress, Challenge, Achievement, GitHubStatus, Enrollment } from "@/types";
+import type { Progress, Challenge, Achievement, Enrollment } from "@/types";
 
 const courseNames: Record<string, string> = {
   python: "Python",
@@ -104,7 +103,6 @@ export default function DashboardPage() {
   const [todayChallenge, setTodayChallenge] = useState<Challenge | null>(null);
   const [activeCourse, setActiveCourse] = useState<string>("");
   const [achievements, setAchievements] = useState<Achievement[]>([]);
-  const [githubStatus, setGithubStatus] = useState<GitHubStatus | null>(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -116,11 +114,10 @@ export default function DashboardPage() {
       timers.push(setTimeout(() => { if (!cancelled) updateLoading(undefined, 55); }, 400));
       timers.push(setTimeout(() => { if (!cancelled) updateLoading(undefined, 80); }, 1200));
       try {
-        const [enrolledRes, userRes, achievementsRes, githubRes] = await Promise.allSettled([
+        const [enrolledRes, userRes, achievementsRes] = await Promise.allSettled([
           progressApi.getEnrolled(),
           userApi.getProfile(),
           achievementsApi.getAll(),
-          githubApi.getStatus(),
         ]);
         if (cancelled) return;
         updateLoading(undefined, 90);
@@ -135,11 +132,6 @@ export default function DashboardPage() {
           achievementsRes.status === "fulfilled"
             ? (achievementsRes.value as Achievement[])
             : []
-        );
-        setGithubStatus(
-          githubRes.status === "fulfilled"
-            ? (githubRes.value as GitHubStatus)
-            : { connected: false }
         );
 
         if (enrollmentsData.length > 0) {
@@ -328,28 +320,6 @@ export default function DashboardPage() {
             value={`${longestStreak} days`}
             color="bg-orange-50"
           />
-        </div>
-      </FadeIn>
-
-      <FadeIn delay={0.14}>
-        <div className="bg-white border border-gray-200 rounded-2xl p-6">
-          <h3 className="text-lg font-semibold text-gray-900 mb-4 flex items-center gap-2">
-            <GitBranch className="w-5 h-5" />
-            GitHub Status
-          </h3>
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gray-100 flex items-center justify-center">
-              <GitBranch className="w-5 h-5 text-gray-400" />
-            </div>
-            <div>
-              <p className="text-sm font-medium text-gray-600">
-                {githubStatus?.connected ? "Connected" : "Not connected"}
-              </p>
-              <p className="text-xs text-gray-400">
-                Connect GitHub to auto-commit solutions
-              </p>
-            </div>
-          </div>
         </div>
       </FadeIn>
 

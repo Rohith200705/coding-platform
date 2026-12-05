@@ -24,7 +24,6 @@ interface Progress {
   currentStreak: number;
   longestStreak: number;
   totalXp: number;
-  githubCommits: number;
   completedChallenges: number;
 }
 
@@ -37,18 +36,6 @@ const ACHIEVEMENT_DEFINITIONS: Record<string, (submission: Submission, progress:
       description: 'Completed your first coding challenge',
       icon: '🎯',
       xpReward: 100,
-      unlockedAt: new Date(),
-    };
-  },
-  first_commit: (submission, progress, existing) => {
-    if (existing.includes('first_commit')) return null;
-    if (progress.githubCommits < 1) return null;
-    return {
-      type: 'first_commit',
-      title: 'Code Commited',
-      description: 'Made your first GitHub commit',
-      icon: '📦',
-      xpReward: 50,
       unlockedAt: new Date(),
     };
   },
@@ -123,30 +110,6 @@ const ACHIEVEMENT_DEFINITIONS: Record<string, (submission: Submission, progress:
       description: 'Maintained a 30-day coding streak',
       icon: '🌟',
       xpReward: 500,
-      unlockedAt: new Date(),
-    };
-  },
-  '10_github_commits': (submission, progress, existing) => {
-    if (existing.includes('10_github_commits')) return null;
-    if (progress.githubCommits < 10) return null;
-    return {
-      type: '10_github_commits',
-      title: 'Open Source Hero',
-      description: 'Made 10 GitHub commits',
-      icon: '🐙',
-      xpReward: 200,
-      unlockedAt: new Date(),
-    };
-  },
-  '25_github_commits': (submission, progress, existing) => {
-    if (existing.includes('25_github_commits')) return null;
-    if (progress.githubCommits < 25) return null;
-    return {
-      type: '25_github_commits',
-      title: 'Code Contributor',
-      description: 'Made 25 GitHub commits',
-      icon: '💻',
-      xpReward: 300,
       unlockedAt: new Date(),
     };
   },

@@ -178,7 +178,7 @@ export default function DayPage() {
     try {
       if (isTheory) {
         setTrace([]);
-        setVizError("Step-by-step execution visualization is currently available for Python, C and C++ programs.");
+        setVizError("Step-by-step execution visualization is currently available for Python, C, C++ and Java programs.");
       } else {
         const result = await codeApi.visualize({ code, language, challengeSlug: challenge.slug }) as {
           trace?: ExecutionStep[];
@@ -208,8 +208,6 @@ export default function DayPage() {
       setCompletionResult({
         xpEarned: result.xp?.xpEarned ?? result.xpEarned ?? 50,
         newStreak: result.streak?.current ?? result.streak ?? result.newStreak ?? 1,
-        githubStatus: result.github?.status ?? result.githubStatus ?? "connected",
-        linkedinStatus: result.linkedin?.status ?? result.linkedinStatus ?? "connected",
         achievements: result.achievements ?? [],
         code,
         language,

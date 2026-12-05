@@ -12,7 +12,6 @@ export interface ISubmission {
   runtime?: number;
   memory?: number;
   executionTrace?: any;
-  githubCommitId?: string;
   submittedAt: Date;
 }
 
@@ -58,9 +57,6 @@ const submissionSchema = new mongoose.Schema<ISubmission>({
   },
   executionTrace: {
     type: mongoose.Schema.Types.Mixed,
-  },
-  githubCommitId: {
-    type: String,
   },
   submittedAt: {
     type: Date,

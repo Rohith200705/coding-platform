@@ -81,7 +81,6 @@ export interface Submission {
   runtime: number;
   memory: number;
   executionTrace: ExecutionStep[];
-  githubCommitId: string;
   submittedAt: string;
 }
 
@@ -133,17 +132,4 @@ export interface Achievement {
   xp: number;
   imageUrl: string;
   unlockedAt: string;
-}
-
-export interface GitHubStatus {
-  connected: boolean;
-  repoUrl?: string;
-  repoName?: string;
-  connectedAt?: string;
-}
-
-export interface LinkedInStatus {
-  connected: boolean;
-  mode?: string;
-  profileUrl?: string;
 }

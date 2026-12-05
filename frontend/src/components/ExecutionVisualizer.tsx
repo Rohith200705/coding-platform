@@ -213,7 +213,7 @@ export function ExecutionVisualizer({ trace, code, language, error }: ExecutionV
           {error ? "Could not visualize this program" : "No execution trace available"}
         </p>
         <p className="text-xs text-gray-400">
-          {error || "Step-by-step execution visualization is currently available for Python, C and C++ programs."}
+          {error || "Step-by-step execution visualization is currently available for Python, C, C++ and Java programs."}
         </p>
       </Card>
     );

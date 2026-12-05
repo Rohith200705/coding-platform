@@ -14,8 +14,6 @@ import submissionsRouter from './routes/submissions';
 import progressRouter from './routes/progress';
 import userRouter from './routes/user';
 import achievementsRouter from './routes/achievements';
-import githubRouter from './routes/github';
-import linkedinRouter from './routes/linkedin';
 import authRouter from './routes/auth';
 import aiRouter from './routes/ai';
 
@@ -83,8 +81,6 @@ app.use('/api/submissions', submissionsRouter);
 app.use('/api/progress', progressRouter);
 app.use('/api/user', userRouter);
 app.use('/api/achievements', achievementsRouter);
-app.use('/api/github', githubRouter);
-app.use('/api/linkedin', linkedinRouter);
 app.use('/api/auth', authRouter);
 app.use('/api/ai', aiRouter);
 

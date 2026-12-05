@@ -9,7 +9,6 @@ export interface IAchievement {
   xp: number;
   imageUrl?: string;
   unlockedAt: Date;
-  linkedinPostId?: string;
 }
 
 const achievementSchema = new mongoose.Schema<IAchievement>({
@@ -42,9 +41,6 @@ const achievementSchema = new mongoose.Schema<IAchievement>({
   unlockedAt: {
     type: Date,
     default: Date.now,
-  },
-  linkedinPostId: {
-    type: String,
   },
 });
 

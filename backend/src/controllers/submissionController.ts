@@ -6,8 +6,6 @@ import { runExecution } from '../services/codeExecutionService';
 import { updateProgressAfterSubmission, getOrCreateProgress } from '../services/progressService';
 import { checkAndCreateAchievements } from '../services/achievementService';
 import { generateAchievementImage } from '../services/achievementImageService';
-import * as githubService from '../services/githubService';
-import * as linkedinService from '../services/linkedinService';
 import { requireUserId } from '../middleware/requireUserId';
 
 const submitSchema = z.object({
@@ -87,11 +85,9 @@ export const submitSolution = async (req: Request, res: Response) => {
       xp: { status: 'pending', xpEarned: 0 },
       streak: { status: 'pending', current: 0 },
       achievements: [],
-      github: { status: 'pending' },
-      linkedin: { status: 'pending' },
     };
 
-    // If all test cases passed, update progress, check achievements, attempt social integrations
+    // If all test cases passed, update progress and check achievements
     if (allPassed) {
       const difficulty = challenge.difficulty.toLowerCase();
       const xpValues: Record<string, number> = { easy: 50, medium: 100, hard: 200 };
@@ -124,7 +120,6 @@ export const submitSolution = async (req: Request, res: Response) => {
           currentStreak: progress.streak || 0,
           longestStreak: progress.longestStreak || 0,
           totalXp: progress.xp || 0,
-          githubCommits: 0,
           completedChallenges: progress.totalSolved || 0,
         };
 
@@ -142,54 +137,6 @@ export const submitSolution = async (req: Request, res: Response) => {
         );
 
         result.achievements = newAchievements;
-
-        // Attempt GitHub commit
-        try {
-          const githubResult = await githubService.commitSolution(
-            userId,
-            challenge.day,
-            challenge.title,
-            code,
-            language
-          );
-          result.github = { status: 'committed', ...githubResult };
-          submission.githubCommitId = githubResult.commitSha;
-          await submission.save();
-
-          // Update README after successful commit
-          try {
-            const progressData = {
-              completedDays: progress.completedDays || [],
-              totalXp: progress.xp || 0,
-              currentStreak: progress.streak || 0,
-              longestStreak: progress.longestStreak || 0,
-              easyCount: progress.easySolved || 0,
-              mediumCount: progress.mediumSolved || 0,
-              hardCount: progress.hardSolved || 0,
-            };
-            await githubService.updateReadme(userId, progressData);
-          } catch (readmeError) {
-            console.log('README update failed:', readmeError);
-          }
-        } catch (githubError: any) {
-          result.github = { status: 'failed', error: githubError.message };
-        }
-
-        // Attempt LinkedIn publish
-        try {
-          const linkedinResult = await linkedinService.publishAchievement(userId, {
-            day: challenge.day,
-            challengeTitle: challenge.title,
-            difficulty: challenge.difficulty,
-            xpEarned,
-            streak: progress.streak || 0,
-            totalXp: progress.xp || 0,
-            language,
-          });
-          result.linkedin = { ...linkedinResult, status: 'published' as string };
-        } catch (linkedinError: any) {
-          result.linkedin = { status: 'failed', error: linkedinError.message };
-        }
       } catch (progressError: any) {
         result.xp = { status: 'failed', error: progressError.message };
         result.streak = { status: 'failed', error: progressError.message };

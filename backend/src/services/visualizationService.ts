@@ -6,6 +6,7 @@ import { tmpdir } from 'os';
 import { randomBytes } from 'crypto';
 import { PYTHON_CMD } from './codeExecutionService';
 import { traceNative } from './nativeTracer';
+import { traceJava } from './javaTracer';
 
 export interface TraceStep {
   step: number;
@@ -197,8 +198,12 @@ export const generateExecutionTrace = async (
     // GDB line tracer (gcc -g + gdb batch mode) — see nativeTracer.ts
     return traceNative(code, language, input);
   }
+  if (language === 'java') {
+    // JDI line tracer (breakpoints on every source line) — see javaTracer.ts
+    return traceJava(code, input);
+  }
 
   throw new Error(
-    'Step-by-step execution visualization currently supports Python, C and C++.'
+    'Step-by-step execution visualization currently supports Python, C, C++ and Java.'
   );
 };
